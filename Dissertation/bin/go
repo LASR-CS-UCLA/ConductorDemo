@@ -79,7 +79,21 @@ for FILE in UserPrefs NodeInfo LinkInfo; do
    fi
 done
 
-/etc/rc.d/init.d/conductor restart
+/etc/rc.d/init.d/conductor stop
+if [ -f /var/log/conductor.log.3 ]; then
+   mv /var/log/conductor.log.3 /var/log/conductor.log.4
+fi
+if [ -f /var/log/conductor.log.2 ]; then
+   mv /var/log/conductor.log.2 /var/log/conductor.log.3
+fi
+if [ -f /var/log/conductor.log.1 ]; then
+   mv /var/log/conductor.log.1 /var/log/conductor.log.2
+fi
+if [ -f /var/log/conductor.log ]; then
+   mv /var/log/conductor.log /var/log/conductor.log.1
+fi
+sleep 1
+/etc/rc.d/init.d/conductor.start
 
 ###################
 # double check
