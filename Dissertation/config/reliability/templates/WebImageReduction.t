@@ -7,3 +7,5 @@ NumNodes=2
 Node.1.DownAdaptor.0=FMG.ConductorExt.adaptors.http.ReduceJpeg
 
 Link.0.Effect.0="bw*=2"
+
+Value=-1000
