@@ -359,8 +359,10 @@ Idle(void) {
 	}
 	printf("establishing connection id--%d\n", sockId);
 	sIsWelcome = FALSE;
+	/*
 	sprintf(line, "Welcome to UCLA Image Database!\n");
 	WriteToClient(newSockFd[sockId], line, strlen(line));
+	*/
 	break;
       }
     }
