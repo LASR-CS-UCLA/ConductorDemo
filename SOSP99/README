@@ -12,7 +12,7 @@ First, you have to install the OpenGL library by doing the following
 steps:
 
    Copy the Mesa OpenGL/include/ directory to /usr/local/include:
-	cp -r OpenGL/include/* /usr/local/include
+	cp -r OpenGL/include/* /usr/local/include/GL/
 
    Copy the Mesa library files to /usr/local/lib:
 	cp -d OpenGL/lib/* /usr/local/lib
