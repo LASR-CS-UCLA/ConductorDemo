@@ -1,0 +1,17 @@
+NumEntries=4
+
+0.LocalNode=192.168.1.2/32
+0.NextNode=192.168.2.2/32
+0.LocalInterface=0.0.0.0/0
+0.File=config/LinkInfo.modem
+
+1.LocalNode=192.168.2.2/32
+1.NextNode=192.168.3.2/32
+1.LocalInterface=0.0.0.0/0
+1.File=config/LinkInfo.internet
+
+2.LocalNode=192.168.3.2/32
+2.NextNode=192.168.4.2/32
+2.LocalInterface=0.0.0.0/0
+2.File=config/LinkInfo.modem
+
