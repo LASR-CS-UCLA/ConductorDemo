@@ -1,0 +1,2 @@
+UserPrefs.LinkRequirement.0="bw.min>=100K"
+UserPrefs.LinkRequirement.1="power_consumption.sum<=20"
