@@ -31,12 +31,11 @@ Second, type 'make' to generate two executables:  'Client' and 'Server'
 
 For start the server, type 'Server <port number>' to start.  
 
-For the client, type 'Client <IP address of the server> <port number>' 
-to connect to the server.  The IP address is in the numeric form.  
-Currently, a server allows 5 clients to connect to the server.  This 
-setting can be changed by modifying MAXLOGIN in INet.h.
+For the client, type 'Client <name of the server> <port number>' to
+connect to the server.  Currently, a server allows 5 clients to connect to
+the server.  This setting can be changed by modifying MAXLOGIN in INet.h.
 
-For benchmarking, type 'Client -b <IP address of the server> <port number>.
+For benchmarking, type 'Client -b <name of the server> <port number>.
 
 
 4.  Communication protocol
