@@ -194,6 +194,10 @@ Key(unsigned char key, int x, int y) {
       if (!sIsQuerySet) {
 	break;
       }
+      if (sIsBenchMark) {
+	gettimeofday(&tv, NULL);
+	printf("send start time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+      }
       for (i = 0; i < N_QUERY; i++) {
 	sprintf(sendLine, "query\n");
 	if (WriteN(sockFd, sendLine, strlen(sendLine)) != strlen(sendLine)) {
@@ -234,7 +238,7 @@ Key(unsigned char key, int x, int y) {
       }
       if (sIsBenchMark) {
 	gettimeofday(&tv, NULL);
-	printf("send time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+	printf("send end time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
       }
       break;
     case 27:  case 'q':  case 'Q':
@@ -286,6 +290,11 @@ ReceiveResult(int sockFd) {
   int i;
   struct timeval tv;
   
+  if (sIsBenchMark) {
+    gettimeofday(&tv, NULL);
+    printf("receive start time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+  }
+
   /* get the number of image query images */
   readVal = ReadLine(sockFd, recvLine, MAXLINE);
   sscanf(recvLine, "%d\n", &nSample);
@@ -315,10 +324,10 @@ ReceiveResult(int sockFd) {
     /*    printf("result image %d received\n", i);*/
     Reshape(gWinX, gWinY);
     Display();
-    if (i == 0 && sIsBenchMark) {
-      gettimeofday(&tv, NULL);
-      printf("receive time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
-    }
+  }
+  if (sIsBenchMark) {
+    gettimeofday(&tv, NULL);
+    printf("receive end time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
   }
 }
 
