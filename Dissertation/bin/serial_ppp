@@ -1,0 +1,59 @@
+#!/bin/sh
+
+. /etc/rc.d/init.d/functions
+
+DEV_FILE=/var/run/ppp-serial.dev
+
+case "$1" in
+   start)
+      echo -n "Starting ppp: "
+
+      if [ -f /var/run/ppp0.pid ]; then
+         echo "already running"
+         exit 1;
+      fi
+
+      touch /var/lock/subsys/serial_ppp
+      /usr/sbin/pppd /dev/ttyS0 57600 mru 1500 crtscts \
+                     netmask 255.255.255.0 $2: lock asyncmap 0 \
+                     passive local persist \
+                     ipparam serial noauth \
+                     nobsdcomp nodeflate \
+                     ### -detach debug > /tmp/ppp.out
+      if [ $? -ne 0 ]; then
+         echo_failure;
+         echo
+         exit 1
+      fi
+
+      for tenths in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20; do
+         if [ -f $DEV_FILE ]; then
+            echo_success;
+            echo
+            exit 0
+         fi
+         sleep 1
+      done
+      echo_failure;
+      echo
+      exit 1
+      ;;
+
+   stop)
+      echo -n "Stopping ppp: "
+      killproc ppp0
+      echo
+      rm -f $DEV_FILE
+      rm -f /var/lock/subsys/serial_ppp
+      ;;
+   restart)
+      $0 stop
+      $0 start
+      ;;
+
+   *)
+      echo "Usage: $0 {start|stop|restart}"
+      ;;
+esac
+
+exit 0
