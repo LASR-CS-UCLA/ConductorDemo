@@ -1,0 +1,17 @@
+#!/bin/sh
+
+echo "Interfaces are:"
+for dev in eth1 eth2 wvlan0 ppp0; do
+   if ifconfig $dev > /dev/null 2>&1 && \
+      ifconfig $dev | grep " UP " > /dev/null 2>&1; then
+      ADDRESS=`ifconfig $dev | \
+        perl -e 'while (<STDIN>) {if (/inet addr:(\S*)/) {printf("%s\n",$1)}}'`
+      echo $dev has address $ADDRESS
+   fi
+done
+
+echo ""
+echo "Routes are:"
+
+netstat -rn | egrep '(eth1|eth2|wvlan0|ppp0)' | \
+        awk '{printf("%s (%s) -> %s\t\t%s\n", $1, $3, $2, $8)}'
