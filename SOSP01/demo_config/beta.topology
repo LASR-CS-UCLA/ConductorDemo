@@ -1,0 +1,50 @@
+#!/bin/sh
+SCHEME=`cat /var/run/conductor-scheme 2>/dev/null`
+echo Starting $SCHEME scheme.
+
+case "$SCHEME" in
+useruser)
+hostname beta.sosp
+/etc/rc.d/init.d/serial_ppp restart
+echo Make sure ethernet card is in place.
+ifdown left
+ifdown right
+ifup right
+echo 1 >> /proc/sys/net/ipv4/ip_forward
+route add -host delta gw gamma
+route del default
+    ;;
+homeuser)
+hostname beta1.sosp
+/etc/rc.d/init.d/serial_ppp restart
+echo Make sure the wireless card is in place.
+ifup eth0
+echo 1 >> /proc/sys/net/ipv4/ip_forward
+route add -host delta gw gamma
+route del default
+hostname beta.sosp
+    ;;
+internet)
+hostname beta.sosp
+/etc/rc.d/init.d/serial_ppp stop
+echo Make sure the ethernet cards are in place.
+ifdown left
+ifdown right
+ifup left
+ifup right
+echo 1 >> /proc/sys/net/ipv4/ip_forward
+route add -host delta gw gamma
+route del default
+    ;;
+outside)
+/etc/rc.d/init.d/serial_ppp stop
+echo Make sure eth0 is plugged in to outside world.
+ifdown left
+ifdown right
+ifconfig eth0 131.179.192.151 netmask 255.255.255.0 up
+route add default gw 131.179.192.1
+    ;;
+*)
+echo "Not sure what to do."
+    ;;
+esac
