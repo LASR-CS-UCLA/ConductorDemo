@@ -1,0 +1,6 @@
+#!/usr/bin/perl
+
+($name, $ext) = (split('\.', $ARGV[0]));
+`djpeg $ARGV[0] | ppmquant 256 | ppmtogif -transparent rgbi:0/0/0 > $name.gif`;
+`gif2tiff $name.gif $name.tiff`;
+`pal2rgb $name.tiff $name.rgb`;
