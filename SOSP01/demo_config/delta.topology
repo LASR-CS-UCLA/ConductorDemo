@@ -1,0 +1,47 @@
+#!/bin/sh
+SCHEME=`cat /var/run/conductor-scheme 2>/dev/null`
+echo Starting $SCHEME scheme.
+
+case "$SCHEME" in
+useruser)
+echo Make sure serial link is in place.
+/etc/rc.d/init.d/serial_ppp restart
+echo Make sure ethernet card is in place.
+ifdown eth0
+ifup eth0
+echo 1 >> /proc/sys/net/ipv4/ip_forward
+route add -host alpha gw gamma
+route add -host beta gw gamma
+route del default
+    ;;
+homeuser)
+/etc/rc.d/init.d/serial_ppp stop
+echo Make sure the ethernet card is in place.
+ifdown eth0
+ifup eth0
+echo 1 >> /proc/sys/net/ipv4/ip_forward
+route add -host alpha gw gamma
+route add -host beta gw gamma
+route del default
+    ;;
+internet)
+/etc/rc.d/init.d/serial_ppp stop
+echo Make sure the ethernet card is in place.
+ifdown eth0
+ifup eth0
+echo 1 >> /proc/sys/net/ipv4/ip_forward
+route add -host alpha gw gamma
+route add -host beta gw gamma
+route del default
+    ;;
+outside)
+/etc/rc.d/init.d/serial_ppp stop
+echo Make sure the ethernet card is in and plugged into the outside world.
+ifdown eth0
+ifconfig eth0 131.179.192.151 netmask 255.255.255.0 up
+route add default gw 131.179.192.1
+    ;;
+*)
+echo "Not sure what to do."
+    ;;
+esac
