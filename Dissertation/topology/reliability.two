@@ -1,3 +1,5 @@
+rm -f /etc/ppp/ip-up.local
+
 echo "  Enabling eth1 ..."
 ifconfig eth1 192.168.1.2 broadcast 192.168.1.255 netmask 255.255.255.0
 echo "  Enabling ppp0 ..."
