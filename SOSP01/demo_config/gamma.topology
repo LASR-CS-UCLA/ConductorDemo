@@ -4,7 +4,6 @@ echo Starting $SCHEME scheme.
 
 case "$SCHEME" in
 useruser)
-hostname gamma
 /etc/rc.d/init.d/serial_ppp restart
 echo Make sure ethernet card is in place.
 ifdown left
@@ -15,7 +14,6 @@ route add -host alpha gw beta
 route del default
     ;;
 homeuser)
-hostname gamma1
 /etc/rc.d/init.d/serial_ppp restart
 echo Make sure the ethernet card is in place.
 ifdown left
@@ -24,10 +22,8 @@ ifup right
 echo 1 >> /proc/sys/net/ipv4/ip_forward
 route add -host alpha gw beta
 route del default
-hostname gamma
     ;;
 internet)
-hostname gamma
 /etc/rc.d/init.d/serial_ppp stop
 echo Make sure the ethernet cards are in place.
 ifdown left
