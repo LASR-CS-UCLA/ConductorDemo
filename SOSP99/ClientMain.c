@@ -357,9 +357,9 @@ Idle(void) {
 	  printf("end time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
 	  exit(0);
 	} 
+	Key('c', 0, 0);
+	Key('s', 0, 0);
       }
-      Key('c', 0, 0);
-      Key('s', 0, 0);
     } else {
       fputs("\n<<<", stdout);
       fputs(recvLine, stdout);
