@@ -1,0 +1,117 @@
+984547142056(ms): Starting new job http://delta/webs/www.apple.com/index.html
+984547144735(ms): Starting new job http://delta/webs/www.apple.com/1.gif
+984547144786(ms): Starting new job http://delta/webs/www.apple.com/10day.gif
+984547144795(ms): Ending job http://delta/webs/www.apple.com/index.html(876bytes)
+Job (http://delta/webs/www.apple.com/index.html) took 2739ms
+984547144795(ms): Starting new job http://delta/webs/www.apple.com/1a.gif
+984547146658(ms): Ending job http://delta/webs/www.apple.com/1.gif(1918bytes)
+Job (http://delta/webs/www.apple.com/1.gif) took 1923ms
+984547146658(ms): Starting new job http://delta/webs/www.apple.com/1b.gif
+984547148907(ms): Ending job http://delta/webs/www.apple.com/1b.gif(1923bytes)
+Job (http://delta/webs/www.apple.com/1b.gif) took 2249ms
+984547148908(ms): Starting new job http://delta/webs/www.apple.com/1bg.gif
+984547150878(ms): Ending job http://delta/webs/www.apple.com/1bg.gif(1925bytes)
+Job (http://delta/webs/www.apple.com/1bg.gif) took 1970ms
+984547150878(ms): Starting new job http://delta/webs/www.apple.com/1c.gif
+984547153628(ms): Ending job http://delta/webs/www.apple.com/1c.gif(1919bytes)
+Job (http://delta/webs/www.apple.com/1c.gif) took 2750ms
+984547153629(ms): Starting new job http://delta/webs/www.apple.com/1d.gif
+984547155233(ms): Ending job http://delta/webs/www.apple.com/10day.gif(7123bytes)
+Job (http://delta/webs/www.apple.com/10day.gif) took 10447ms
+984547155233(ms): Starting new job http://delta/webs/www.apple.com/1e.gif
+984547155388(ms): Ending job http://delta/webs/www.apple.com/1a.gif(1923bytes)
+Job (http://delta/webs/www.apple.com/1a.gif) took 10593ms
+984547155388(ms): Starting new job http://delta/webs/www.apple.com/1f.gif
+984547156568(ms): Ending job http://delta/webs/www.apple.com/1d.gif(1924bytes)
+Job (http://delta/webs/www.apple.com/1d.gif) took 2939ms
+984547156569(ms): Starting new job http://delta/webs/www.apple.com/1g.gif
+984547157758(ms): Ending job http://delta/webs/www.apple.com/1e.gif(1923bytes)
+Job (http://delta/webs/www.apple.com/1e.gif) took 2525ms
+984547157758(ms): Starting new job http://delta/webs/www.apple.com/1h.gif
+984547158168(ms): Ending job http://delta/webs/www.apple.com/1f.gif(1923bytes)
+Job (http://delta/webs/www.apple.com/1f.gif) took 2780ms
+984547158168(ms): Starting new job http://delta/webs/www.apple.com/1i.gif
+984547159358(ms): Ending job http://delta/webs/www.apple.com/1g.gif(1919bytes)
+Job (http://delta/webs/www.apple.com/1g.gif) took 2789ms
+984547159358(ms): Starting new job http://delta/webs/www.apple.com/1left.gif
+984547160558(ms): Ending job http://delta/webs/www.apple.com/1h.gif(1923bytes)
+Job (http://delta/webs/www.apple.com/1h.gif) took 2800ms
+984547160559(ms): Starting new job http://delta/webs/www.apple.com/1right.gif
+984547160967(ms): Ending job http://delta/webs/www.apple.com/1i.gif(1924bytes)
+Job (http://delta/webs/www.apple.com/1i.gif) took 2799ms
+984547160967(ms): Starting new job http://delta/webs/www.apple.com/2.gif
+984547162167(ms): Ending job http://delta/webs/www.apple.com/1left.gif(1935bytes)
+Job (http://delta/webs/www.apple.com/1left.gif) took 2809ms
+984547162168(ms): Starting new job http://delta/webs/www.apple.com/3.gif
+984547162838(ms): Ending job http://delta/webs/www.apple.com/1right.gif(1939bytes)
+Job (http://delta/webs/www.apple.com/1right.gif) took 2279ms
+984547162839(ms): Starting new job http://delta/webs/www.apple.com/4.gif
+984547163248(ms): Ending job http://delta/webs/www.apple.com/2.gif(1921bytes)
+Job (http://delta/webs/www.apple.com/2.gif) took 2281ms
+984547163248(ms): Starting new job http://delta/webs/www.apple.com/5.gif
+984547164698(ms): Ending job http://delta/webs/www.apple.com/3.gif(1917bytes)
+Job (http://delta/webs/www.apple.com/3.gif) took 2530ms
+984547164699(ms): Starting new job http://delta/webs/www.apple.com/6.gif
+984547165367(ms): Ending job http://delta/webs/www.apple.com/4.gif(1921bytes)
+Job (http://delta/webs/www.apple.com/4.gif) took 2528ms
+984547165368(ms): Starting new job http://delta/webs/www.apple.com/7.gif
+984547165768(ms): Ending job http://delta/webs/www.apple.com/5.gif(1917bytes)
+Job (http://delta/webs/www.apple.com/5.gif) took 2520ms
+984547165768(ms): Starting new job http://delta/webs/www.apple.com/countdown.js
+984547166967(ms): Ending job http://delta/webs/www.apple.com/6.gif(1921bytes)
+Job (http://delta/webs/www.apple.com/6.gif) took 2268ms
+984547166967(ms): Starting new job http://delta/webs/www.apple.com/countdownbottom.gif
+984547167377(ms): Ending job http://delta/webs/www.apple.com/7.gif(1922bytes)
+Job (http://delta/webs/www.apple.com/7.gif) took 2009ms
+984547167377(ms): Starting new job http://delta/webs/www.apple.com/countdownleft.gif
+984547167455(ms): Ending job http://delta/webs/www.apple.com/countdown.js(33bytes)
+Job (http://delta/webs/www.apple.com/countdown.js) took 1687ms
+984547167456(ms): Starting new job http://delta/webs/www.apple.com/countdownright.gif
+984547168648(ms): Ending job http://delta/webs/www.apple.com/countdownbottom.gif(1979bytes)
+Job (http://delta/webs/www.apple.com/countdownbottom.gif) took 1681ms
+984547168649(ms): Starting new job http://delta/webs/www.apple.com/countdowntop.gif
+984547169327(ms): Ending job http://delta/webs/www.apple.com/countdownleft.gif(1968bytes)
+Job (http://delta/webs/www.apple.com/countdownleft.gif) took 1950ms
+984547169328(ms): Starting new job http://delta/webs/www.apple.com/hotnews.gif
+984547169737(ms): Ending job http://delta/webs/www.apple.com/countdownright.gif(1972bytes)
+Job (http://delta/webs/www.apple.com/countdownright.gif) took 2281ms
+984547169738(ms): Starting new job http://delta/webs/www.apple.com/imacdal1-02222001.jpg
+984547170667(ms): Ending job http://delta/webs/www.apple.com/countdowntop.gif(1967bytes)
+Job (http://delta/webs/www.apple.com/countdowntop.gif) took 2018ms
+984547170668(ms): Starting new job http://delta/webs/www.apple.com/imacdal2-02212001.jpg
+984547171348(ms): Ending job http://delta/webs/www.apple.com/hotnews.gif(1931bytes)
+Job (http://delta/webs/www.apple.com/hotnews.gif) took 2020ms
+984547171348(ms): Starting new job http://delta/webs/www.apple.com/imactitle02212001.gif
+984547172028(ms): Ending job http://delta/webs/www.apple.com/imacdal1-02222001.jpg(1990bytes)
+Job (http://delta/webs/www.apple.com/imacdal1-02222001.jpg) took 2290ms
+984547172028(ms): Starting new job http://delta/webs/www.apple.com/index.orig.html.gif
+984547173218(ms): Ending job http://delta/webs/www.apple.com/imacdal2-02212001.jpg(1988bytes)
+Job (http://delta/webs/www.apple.com/imacdal2-02212001.jpg) took 2550ms
+984547173219(ms): Starting new job http://delta/webs/www.apple.com/new-ads_extended.gif
+984547173638(ms): Ending job http://delta/webs/www.apple.com/imactitle02212001.gif(1990bytes)
+Job (http://delta/webs/www.apple.com/imactitle02212001.gif) took 2290ms
+984547173638(ms): Starting new job http://delta/webs/www.apple.com/powerbookg4-flat-02212001.jpg
+984547175858(ms): Ending job http://delta/webs/www.apple.com/new-ads_extended.gif(1979bytes)
+Job (http://delta/webs/www.apple.com/new-ads_extended.gif) took 2639ms
+984547175858(ms): Starting new job http://delta/webs/www.apple.com/poweredbymacosxserver.gif
+984547176548(ms): Ending job http://delta/webs/www.apple.com/powerbookg4-flat-02212001.jpg(2022bytes)
+Job (http://delta/webs/www.apple.com/powerbookg4-flat-02212001.jpg) took 2910ms
+984547176548(ms): Starting new job http://delta/webs/www.apple.com/powermac733ships-02212001.jpg
+984547178777(ms): Ending job http://delta/webs/www.apple.com/poweredbymacosxserver.gif(1988bytes)
+Job (http://delta/webs/www.apple.com/poweredbymacosxserver.gif) took 2919ms
+984547178778(ms): Starting new job http://delta/webs/www.apple.com/search.gif
+984547179459(ms): Ending job http://delta/webs/www.apple.com/powermac733ships-02212001.jpg(2022bytes)
+Job (http://delta/webs/www.apple.com/powermac733ships-02212001.jpg) took 2911ms
+984547179459(ms): Starting new job http://delta/webs/www.apple.com/singlegraypixel.gif
+984547180376(ms): Ending job http://delta/webs/www.apple.com/index.orig.html.gif(16317bytes)
+Job (http://delta/webs/www.apple.com/index.orig.html.gif) took 8348ms
+984547180376(ms): Starting new job http://delta/webs/www.apple.com/spacer.gif
+984547181047(ms): Ending job http://delta/webs/www.apple.com/search.gif(1931bytes)
+Job (http://delta/webs/www.apple.com/search.gif) took 2269ms
+984547181047(ms): Starting new job http://delta/webs/www.apple.com/ticker03092001.gif
+984547181738(ms): Ending job http://delta/webs/www.apple.com/singlegraypixel.gif(1995bytes)
+Job (http://delta/webs/www.apple.com/singlegraypixel.gif) took 2279ms
+984547182938(ms): Ending job http://delta/webs/www.apple.com/spacer.gif(2007bytes)
+Job (http://delta/webs/www.apple.com/spacer.gif) took 2562ms
+984547183618(ms): Ending job http://delta/webs/www.apple.com/ticker03092001.gif(1981bytes)
+Job (http://delta/webs/www.apple.com/ticker03092001.gif) took 2571ms

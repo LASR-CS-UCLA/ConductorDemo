@@ -1,0 +1,5 @@
+#!/bin/sh
+rm /tmp/$i.tmp
+head -n 1 $1 | grep "(ms)" | cut -d'(' -f 1 > /tmp/$i.tmp
+tail -n 2 $1 | grep "(ms)" | cut -d'(' -f 1 >> /tmp/$i.tmp
+perl -ne 'chomp; $h=$_$_=<>;chomp;$u=$_;print $h-$u "\n";' /tmp/$i.tmp

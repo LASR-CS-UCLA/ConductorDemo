@@ -1,0 +1,25 @@
+984559739307(ms): Starting new job http://delta/webs/www.slashdot.org/index.html
+984559741598(ms): Starting new job http://delta/webs/www.slashdot.org/camera.html.gif
+984559741601(ms): Ending job http://delta/webs/www.slashdot.org/index.html(211bytes)
+Job (http://delta/webs/www.slashdot.org/index.html) took 2294ms
+984559741602(ms): Starting new job http://delta/webs/www.slashdot.org/banner.gif
+984559741603(ms): Starting new job http://delta/webs/www.slashdot.org/topictransmeta.gif
+984559749650(ms): Ending job http://delta/webs/www.slashdot.org/topictransmeta.gif(1035bytes)
+Job (http://delta/webs/www.slashdot.org/topictransmeta.gif) took 8047ms
+984559749651(ms): Starting new job http://delta/webs/www.slashdot.org/topicprivacy.gif
+984559752831(ms): Ending job http://delta/webs/www.slashdot.org/topicprivacy.gif(1405bytes)
+Job (http://delta/webs/www.slashdot.org/topicprivacy.gif) took 3180ms
+984559752887(ms): Starting new job http://delta/webs/www.slashdot.org/topicgnome.gif
+984559755615(ms): Ending job http://delta/webs/www.slashdot.org/topicgnome.gif(1913bytes)
+Job (http://delta/webs/www.slashdot.org/topicgnome.gif) took 2728ms
+984559755616(ms): Starting new job http://delta/webs/www.slashdot.org/topicdoj.gif
+Error reading: http://delta/webs/www.slashdot.org/topicdoj.gif
+984559757806(ms): Ending job http://delta/webs/www.slashdot.org/topicdoj.gif(0bytes)
+Job (http://delta/webs/www.slashdot.org/topicdoj.gif) took 2190ms
+984559757807(ms): Starting new job http://delta/webs/www.slashdot.org/slc.gif
+984559761825(ms): Ending job http://delta/webs/www.slashdot.org/slc.gif(139bytes)
+Job (http://delta/webs/www.slashdot.org/slc.gif) took 4018ms
+984559796550(ms): Ending job http://delta/webs/www.slashdot.org/camera.html.gif(165498bytes)
+Job (http://delta/webs/www.slashdot.org/camera.html.gif) took 54952ms
+984559836131(ms): Ending job http://delta/webs/www.slashdot.org/banner.gif(11852bytes)
+Job (http://delta/webs/www.slashdot.org/banner.gif) took 94529ms

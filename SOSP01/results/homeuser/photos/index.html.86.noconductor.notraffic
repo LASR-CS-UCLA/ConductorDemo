@@ -1,0 +1,33 @@
+984697231254(ms): Starting new job http://delta/webs/photos/index.html
+984697231578(ms): Starting new job http://delta/webs/photos/p8180052.med.jpg
+984697231582(ms): Ending job http://delta/webs/photos/index.html(269bytes)
+Job (http://delta/webs/photos/index.html) took 328ms
+984697231583(ms): Starting new job http://delta/webs/photos/p8180057.med.jpg
+984697231584(ms): Starting new job http://delta/webs/photos/p8180060.med.jpg
+984697258989(ms): Ending job http://delta/webs/photos/p8180060.med.jpg(56474bytes)
+Job (http://delta/webs/photos/p8180060.med.jpg) took 27405ms
+984697258989(ms): Starting new job http://delta/webs/photos/p8180061.med.jpg
+984697271649(ms): Ending job http://delta/webs/photos/p8180052.med.jpg(80733bytes)
+Job (http://delta/webs/photos/p8180052.med.jpg) took 40071ms
+984697271650(ms): Starting new job http://delta/webs/photos/p8200076.med.jpg
+984697276861(ms): Ending job http://delta/webs/photos/p8180057.med.jpg(66040bytes)
+Job (http://delta/webs/photos/p8180057.med.jpg) took 45278ms
+984697276862(ms): Starting new job http://delta/webs/photos/p8200077.med.jpg
+984697281791(ms): Ending job http://delta/webs/photos/p8180061.med.jpg(60468bytes)
+Job (http://delta/webs/photos/p8180061.med.jpg) took 22802ms
+984697281791(ms): Starting new job http://delta/webs/photos/p8200081.med.jpg
+984697298360(ms): Ending job http://delta/webs/photos/p8200076.med.jpg(64826bytes)
+Job (http://delta/webs/photos/p8200076.med.jpg) took 26710ms
+984697298360(ms): Starting new job http://delta/webs/photos/p8200083.med.jpg
+984697300866(ms): Ending job http://delta/webs/photos/p8200081.med.jpg(26727bytes)
+Job (http://delta/webs/photos/p8200081.med.jpg) took 19075ms
+984697300866(ms): Starting new job http://delta/webs/photos/p8200088.med.jpg
+984697311511(ms): Ending job http://delta/webs/photos/p8200088.med.jpg(30323bytes)
+Job (http://delta/webs/photos/p8200088.med.jpg) took 10645ms
+984697311511(ms): Starting new job http://delta/webs/photos/p8200089.med.jpg
+984697317334(ms): Ending job http://delta/webs/photos/p8200077.med.jpg(48210bytes)
+Job (http://delta/webs/photos/p8200077.med.jpg) took 40472ms
+984697327168(ms): Ending job http://delta/webs/photos/p8200089.med.jpg(35447bytes)
+Job (http://delta/webs/photos/p8200089.med.jpg) took 15657ms
+984697344520(ms): Ending job http://delta/webs/photos/p8200083.med.jpg(80920bytes)
+Job (http://delta/webs/photos/p8200083.med.jpg) took 46160ms
