@@ -1,14 +1,14 @@
 #!/usr/bin/perl
 
-# you need to add root to .rhost of the following hosts
+# you need to add root to .rhost of the following hosts, and don't
+# forget the carriage return
 
-$port = 1234;
+$port = $ARGV[0];
 
-$host1 = "spaulding.cs.ucla.edu";
+$host1 = "litke.cs.ucla.edu";
 $host2 = "crockett.cs.ucla.edu";
 $host3 = "ericthered.cs.ucla.edu";
 $host4 = "magellan.cs.ucla.edu";
-
 
 $cmd = "rsh $host4 \"(
 cd /tmp;
@@ -16,7 +16,7 @@ ps auxwww | grep Conductor | grep root | grep -v grep > ConductorPID;
 /home/conductor/Conductor/Demo/SOSP99/cleanConductor < ConductorPID;
 rm Conductor*;
 cd /home/conductor/Conductor/Demo/SOSP99; 
-./runConductor -vvv;
+./runConductor -m -vvv;
 )\" &";
 system($cmd);
 
@@ -26,7 +26,7 @@ ps auxwww | grep Conductor | grep root | grep -v grep > ConductorPID;
 /home/conductor/Conductor/Demo/SOSP99/cleanConductor < ConductorPID;
 rm Conductor*;
 cd /home/conductor/Conductor/Demo/SOSP99; 
-./runConductor -vvv;
+./runConductor -m -vvv;
 )\" &";
 system($cmd);
 
@@ -36,7 +36,7 @@ ps auxwww | grep Conductor | grep root | grep -v grep > ConductorPID;
 /home/conductor/Conductor/Demo/SOSP99/cleanConductor < ConductorPID;
 rm Conductor*;
 cd /home/conductor/Conductor/Demo/SOSP99; 
-./runConductor -vvv;
+./runConductor -m -vvv;
 )\" &";
 system($cmd);
 
@@ -48,7 +48,7 @@ rm Conductor*;
 cd /home/conductor/Conductor/IPcept;
 make start;
 cd /home/conductor/Conductor/Demo/SOSP99; 
-./runConductor -vvv $port;
+./runConductor -m -vvv $port;
 ) &";
 system($cmd);
 

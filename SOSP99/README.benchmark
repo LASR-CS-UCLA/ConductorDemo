@@ -1,0 +1,117 @@
+=================
+Benchmark Senario
+=================
+
+The benchmark senario emulates an archaeologist application that involves
+four nodes.  An untethered handheld device communicated to a base
+station, which in turn connected to an ISP through an expensive modem link.
+The ISP then forwards the traffic to the desired destination.  We will
+use the following topology and notation for the remaining document.
+
+	node 1 <-> node 2 <-> node 3 <-> node 4
+		node 1:  client
+		node 2:  base station
+		node 3:  gateway
+		node 4:  server
+
+		link 1:  WaveLAN link between node 1 and 2
+		link 2:  PPP serial link between node 2 and 3
+		link 3:  LAN between node 3 and 4
+
+====================
+Setting up Benchmark
+====================
+
+Step 1:  Setup the physical connections for WaveLAN, PPP serial link
+	and the Ethernet connection.  Use null modem cable for the 
+	PPP serial link.  For direction Ethernet connection
+	between two machines, a null transceiver is needed.
+
+Step 2: Login as root to do the remaining steps
+
+Step 3:  Setup IP forwarding for node 2 and 3
+	For node 2 and 3, we need to turn on the IP forwarding by doing the
+	following:
+
+		node 2: echo 1 > /proc/sys/net/ipv4/ip_forward
+		node 3: echo 1 > /proc/sys/net/ipv4/ip_forward
+
+	To set up the IP forwarding at boot time, we need to change 
+	/etc/sysconfig/network.
+
+Step 4:  For the first time setup, do the following:
+		node 3:  cp ./Conductor/Demo/SOSP99/Login.null /etc/ppp/Login.null
+		node 2:  cp ./Conductor/Demo/SOSP99/ppp_on /root/ppp_on
+
+	Setup PPP connection by doing the following in order:
+
+		node 3:  /etc/ppp/Login.null
+		node 2:  /root/ppp_on
+
+Step 5:  For the first time setup, modify the routeHost script 
+	./Conductor/Demo/SOSP99/routeHost*		
+		routeHost4:  
+			/sbin/route add <node 2> gw <node 3>
+			/sbin/route add <node 1> gw <node 3>
+		routeHost3:  
+			/sbin/route add <node 1> gw <node 2>
+		routeHost2:  
+			/sbin route add <node 4> gw <node 3>
+		routeHost1:  
+			/sbin/route add <node 3> gw <node 2>
+			/sbin/route add <node 4> gw <node 2>
+ 
+	Setup routing table at four nodes in order:
+
+		node 4:  ./Conductor/Demo/SOSP99/routeHost4
+		node 3:	 ./Conductor/Demo/SOSP99/routeHost3
+		node 2:  ./Conductor/Demo/SOSP99/routeHost2
+		node 1:  ./Conductor/Demo/SOSP99/routeHost1
+
+	Run 'traceroute <name of node 1>' on node 4 to see if the
+	packets are traveling through the intermediate nodes.
+	Run 'traceroute <name of node 4>' on node 1 to see if the
+	packets are traveling through the intermediate nodes.
+
+Step 6:  Change the /root/.rhosts on all four machines.  Add the following
+	to the end of .rhosts file:
+
+		<name of node 1> root
+
+	Remeber to do a carriage return after the inserted line.
+
+Step 7:  To use Conductor planner, make sure ./Conductor/Conductor.properties is
+	present on all four machines.  If not, you can copy the 
+	./Conductor/Conductor.properties.example.  
+
+	Modify ./Conductor/ProblemVector to make sure that the IP address 
+	corresponds to the four nodes.  The first listed node is node 1, and the
+	last listed node is node 4.
+
+	Make sure that ./Conductor/AdaptorDB is the same on all four machines.	
+
+	To run static Conductor planner, make sure ./Conductor/Conductor.properites
+	is absent on all four machines.  The static configuration is specified in
+	./Conductor/adaptor.cfg at node 4.
+
+Step 8:  Modify the ./Conductor/Demo/SOSP99/benchmark script to make sure that 
+	the machine names corresponds to the four machines.
+
+Step 9:  Make sure that node 1 and 4 are running x-windows. 
+	Run './Conductor/Demo/SOSP99/benchmark <port number> at node 1.
+	The transmission information should be printed on the screen of node 1.  Power
+	saving measurements are located at /tmp/Conductor.<process number> on node 1.
+	You can 'tail -f /tmp/Conductor.*' on all four machines to see if the
+	benchmark is working properly.  
+
+Step 10:  The first run of benchmark (after each reboot) is slower due to Conductor
+	one time setup cost.  Kill the benchmark and ./Client process on node 1.  
+	Kill ./Server process on node 4.  Use 'ps auxwww' to locate the processes.
+
+Step 11:  Repeat Step 8.  Remeber to copy the /tmp/Conductor.<process number>
+	for Conductor internal measurement outputs after each benchmark run.
+
+
+
+
+

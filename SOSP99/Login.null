@@ -1,0 +1,26 @@
+#!/bin/sh
+
+PATH=/usr/bin:/usr/sbin:/usr/etc:/usr/ucb:/etc:/bin
+
+#
+# Remove any pending lock file.
+# This hack added 950221 by johnh to get around
+# invoking Login from flexfax.
+#
+#date >>/tmp/Login
+/etc/ppp/Unlock
+
+mesg n
+stty -tostop
+echo Starting PPP
+#date >>/tmp/starting_ppp
+#sleep 1
+#echo Starting PPP
+#if [ `tty` = "/dev/ttyS0" ]
+#then
+	REMOTE="131.179.192.185"
+#elif [ `tty` = "/dev/ttyS1" ]
+#then
+#	REMOTE="131.179.192.186"
+#fi
+exec pppd /dev/ttyS0 57600 -detach `hostname`:$REMOTE ipcp-accept-remote asyncmap 0 proxyarp lock crtscts debug passive local
