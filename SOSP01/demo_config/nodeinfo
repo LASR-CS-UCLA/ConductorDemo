@@ -1,0 +1,24 @@
+#!/bin/sh
+
+PATH_TO_CONFIG=/usr/local/Conductor/config
+PATH_TO_NODEINFO=${PATH_TO_CONFIG}/`hostname`
+
+if [ -z "$1" ]; then 
+echo Must specify configuration.
+exit
+fi
+
+if [ -z "$2" ]; then
+	FILENAME=${PATH_TO_NODEINFO}/NodeInfo.$1
+else 
+	FILENAME=${PATH_TO_NODEINFO}/NodeInfo.$1.$2
+fi
+
+if [ -e "$FILENAME" ]; then 
+	ln -sf $FILENAME $PATH_TO_CONFIG/NodeInfo
+else 
+	echo Specified configuration file $FILENAME does not exist.
+fi
+
+
+if [ -z "$1" ]; then echo 1; fi

@@ -1,0 +1,4 @@
+#!/bin/tcsh
+echo $1 >! /var/run/conductor-scheme
+~/topology
+~/nodeinfo $1 $2
