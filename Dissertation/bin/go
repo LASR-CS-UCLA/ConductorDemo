@@ -7,11 +7,18 @@ TOPOLOGY=$1
 CASE=$2
 
 ###################
+# make sure I'm root
+###################
+if [ `whoami` != "root" ]; then
+   exec sudo $0 $*
+fi
+
+###################
 # getting started
 ###################
 HOSTNAME=`hostname`
 
-TOPO_DIR=~/ConductorDemo/topology
+TOPO_DIR=~conductor/ConductorDemo/topology
 
 TOPO_SCRIPT=${TOPO_DIR}/${1}.${HOSTNAME}
 
