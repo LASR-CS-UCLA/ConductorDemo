@@ -1,0 +1,68 @@
+#!/usr/bin/perl
+
+# you need to add root to .rhost of the following hosts
+
+$port = 1234;
+
+$host1 = "spaulding.cs.ucla.edu";
+$host2 = "crockett.cs.ucla.edu";
+$host3 = "ericthered.cs.ucla.edu";
+$host4 = "magellan.cs.ucla.edu";
+
+
+$cmd = "rsh $host4 \"(
+cd /tmp;
+ps auxwww | grep Conductor | grep root | grep -v grep > ConductorPID;
+/home/conductor/Conductor/Demo/SOSP99/cleanConductor < ConductorPID;
+rm Conductor*;
+cd /home/conductor/Conductor/Demo/SOSP99; 
+./runConductor -vvv;
+)\" &";
+system($cmd);
+
+$cmd = "rsh $host3 \"(
+cd /tmp;
+ps auxwww | grep Conductor | grep root | grep -v grep > ConductorPID;
+/home/conductor/Conductor/Demo/SOSP99/cleanConductor < ConductorPID;
+rm Conductor*;
+cd /home/conductor/Conductor/Demo/SOSP99; 
+./runConductor -vvv;
+)\" &";
+system($cmd);
+
+$cmd = "rsh $host2 \"(
+cd /tmp;
+ps auxwww | grep Conductor | grep root | grep -v grep > ConductorPID;
+/home/conductor/Conductor/Demo/SOSP99/cleanConductor < ConductorPID;
+rm Conductor*;
+cd /home/conductor/Conductor/Demo/SOSP99; 
+./runConductor -vvv;
+)\" &";
+system($cmd);
+
+$cmd = "(
+cd /tmp;
+ps auxwww | grep Conductor | grep root | grep -v grep > ConductorPID;
+/home/conductor/Conductor/Demo/SOSP99/cleanConductor < ConductorPID;
+rm Conductor*;
+cd /home/conductor/Conductor/IPcept;
+make start;
+cd /home/conductor/Conductor/Demo/SOSP99; 
+./runConductor -vvv $port;
+) &";
+system($cmd);
+
+sleep(3);
+
+$cmd = "rsh $host4 \"(
+export DISPLAY=$host4:0.0;
+cd /home/conductor/Conductor/Demo/SOSP99; 
+./Server $port)\" &";
+system($cmd);
+
+sleep(3);
+
+$cmd = "(
+cd /home/conductor/Conductor/Demo/SOSP99; 
+./Client -b $host4 $port &)";
+system($cmd);
