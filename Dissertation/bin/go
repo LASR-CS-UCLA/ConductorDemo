@@ -9,9 +9,10 @@ CASE=$2
 ###################
 # params
 ###################
-TOPO_DIR=~conductor/ConductorDemo/Dissertation/topology
+BASE=~conductor/ConductorDemo/Dissertation
+TOPO_DIR=${BASE}/topology
 PPP_UP=/etc/ppp/ip-up.local
-SERIAL_PPP=~conductor/ConductorDemo/Dissertation/bin/serial_ppp
+SERIAL_PPP=${BASE}/bin/serial_ppp
 IWCONFIG_CMD="iwconfig wvlan0 rate 2M channel 5"
 
 ###################
@@ -63,7 +64,16 @@ echo "Turning on interfaces ..."
 # configure and restart conductor
 ###################
 
-# add symlink magic here
+for FILE in UserPrefs NodeInfo LinkInfo; do
+   rm -f /usr/local/Conductor/config/$FILE
+   f1=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${HOSTNAME}.${CASE}
+   f1=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${HOSTNAME}
+   if [ -f $f1 ]; then
+      ln -s $f1 /usr/local/Conductor/config/$FILE
+   else if [ -f $f2 ]; then
+      ln -s $f2 /usr/local/Conductor/config/$FILE
+   fi
+done
 
 /etc/rc.d/init.d/conductor restart
 
