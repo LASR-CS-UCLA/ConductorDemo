@@ -1,0 +1,8 @@
+Protocol.0=80
+
+NumNodes=4
+
+Node.0.Requirement.0="x1a==1"
+
+Node.2.DownAdaptor.0=FMG.ConductorExt.adaptors.NullAdaptor
+Node.2.Requirement.0="X==1"

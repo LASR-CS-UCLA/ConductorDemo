@@ -1,5 +1,7 @@
 Protocol.0=80
 
+DataMod.0=ResLoss
+
 NumNodes=2
 
 Node.1.DownAdaptor.0=FMG.ConductorExt.adaptors.http.JpegAscii
