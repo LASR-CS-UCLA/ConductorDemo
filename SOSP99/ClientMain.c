@@ -232,6 +232,7 @@ Key(unsigned char key, int x, int y) {
       }
       break;
     case 27:  case 'q':  case 'Q':
+      close(sockFd);
       exit(0);
       break;
    }
@@ -395,7 +396,8 @@ main(int argc, char *argv[]) {
 
   bzero((char *) &servAddr, sizeof(servAddr));
   servAddr.sin_family = AF_INET;
-  servAddr.sin_addr.s_addr = inet_addr(hostname);
+  memcpy(&(servAddr.sin_addr.s_addr), 
+         hostInfo->h_addr, hostInfo->h_length);
   servAddr.sin_port = htons(port);
   
   if ((sockFd = socket(AF_INET, SOCK_STREAM, 0)) < 0) {
@@ -403,7 +405,7 @@ main(int argc, char *argv[]) {
   }
   if (connect(sockFd, (struct sockaddr *) &servAddr, 
 	      sizeof(servAddr)) < 0) {
-    ErrDump("Client:  can't bind local address");
+    ErrDump("Client:  can't connect to server");
   }
 
   /* graphics initializations */
