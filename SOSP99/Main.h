@@ -3,6 +3,7 @@
 
 #include <GL/glut.h>
 #include <math.h>
+#include <netdb.h>
 #include <netinet/in.h>
 #include <netdb.h>
 #include <stdio.h>

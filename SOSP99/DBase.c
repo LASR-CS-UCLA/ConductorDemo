@@ -91,9 +91,9 @@ LoadDBase() {
       gDBase[i].shape = EncodeString(shape);
       gDBase[i].color = EncodeString(color);
       gDBase[i].texture = EncodeString(texture);
-      printf("%s %d %s %d %s %d %s %d\n", 
+      /*      printf("%s %d %s %d %s %d %s %d\n", 
 	     gDBase[i].fName, gDBase[i].fileId, shape, gDBase[i].shape, 
-	     color, gDBase[i].color, texture, gDBase[i].texture);
+	     color, gDBase[i].color, texture, gDBase[i].texture);*/
     } else {
       break;
     } 
