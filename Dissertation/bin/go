@@ -67,7 +67,7 @@ echo "Turning on interfaces ..."
 ###################
 
 for FILE in UserPrefs NodeInfo LinkInfo templates Conductor.properties capture_ports; do
-   rm -f /usr/local/Conductor/config/$FILE
+   rm -fr /usr/local/Conductor/config/$FILE
    f1=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${HOSTNAME}.${CASE}
    f2=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${HOSTNAME}
    f3=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${CASE}
