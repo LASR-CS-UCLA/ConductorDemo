@@ -1,0 +1,45 @@
+#!/bin/sh
+
+###################
+# args
+###################
+TOPOLOGY=$1
+CASE=$2
+
+###################
+# getting started
+###################
+HOSTNAME=`hostname`
+
+TOPO_DIR=~/ConductorDemo/topology
+
+TOPO_SCRIPT=${TOPO_DIR}/${1}.${HOSTNAME}
+
+if [ ! -x $TOPO_SCRIPT ]; then
+   echo "Unknown topology: $TOPOLOGY"
+   exit 1
+fi
+
+###################
+# turn off other interfaces
+###################
+for dev in eth1 eth2 wvlan0; do
+   ifconfig $dev down
+done
+
+if ifconfig ppp0 > /dev/null; then
+   /etc/rc.d/inet.d/serial_ppp stop
+fi
+
+###################
+# run the topology script
+###################
+$TOPO_SCRIPT
+
+###################
+# configure and restart conductor
+###################
+
+# add symlink magic here
+
+/etc/rc.d/inet.d/conductor restart
