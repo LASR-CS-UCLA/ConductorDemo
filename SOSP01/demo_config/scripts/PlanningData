@@ -1,0 +1,4 @@
+#!/bin/sh
+grep formulation $1 | cut -d' ' -f8 > /tmp/$i.out.tmp
+perl -ne 'chomp; $h=$_;$_=<>;chomp;$u=$_;$d=$u-$h;print "$d\n";' /tmp/$i.out.tmp 
+rm /tmp/$i.out.tmp
