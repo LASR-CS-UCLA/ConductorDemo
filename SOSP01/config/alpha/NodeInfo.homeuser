@@ -3,4 +3,4 @@ UserPrefs.DataMods.Preferred.0=Prioritized
 UserPrefs.LinkRequirement.0="secure.min==1"
 
 NextLinkProps.Quality.0="secure=0"
-NextLinkProps.Quality.1="bw=2000000"
+NextLinkProps.Quality.1="bw=2M"
