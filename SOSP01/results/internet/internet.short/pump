@@ -1,0 +1,4 @@
+#!/bin/sh
+grep Start pumper.internet.${1}.conductor | cut -d' ' -f 4 > p.c.${1}.s
+grep End pumper.internet.${1}.conductor | cut -d' ' -f 4 > p.c.${1}.e
+

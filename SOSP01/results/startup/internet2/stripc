@@ -1,0 +1,5 @@
+#!/bin/sh
+
+grep at $1 | cut -d' ' -f4 > ${1}.connect
+if [ -e $1.logfile ]; then grep Data $1.logfile | cut -d' ' -f8 > ${1}.data
+fi

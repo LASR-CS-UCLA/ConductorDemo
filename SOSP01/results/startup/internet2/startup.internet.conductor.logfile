@@ -1,0 +1,305 @@
+Sat Mar 17 16:48:55 PST 2001: Starting Conductor
+intercepting UDP path finder messages (port 4444)
+Debugging not enabled, verbosity not set!
+Measurement mode is ON
+Conductor is ready for connections
+MEASUREMENT (984876536531 ms): Path: Planning started
+MEASUREMENT (984876536784 ms): Path: Planning completed after 253 ms
+MEASUREMENT (984876536806 ms): Data flow started at 984876536.804604
+MEASUREMENT (984876547491 ms): Path: Planning started
+MEASUREMENT (984876547547 ms): Path: Planning completed after 56 ms
+MEASUREMENT (984876547563 ms): Data flow started at 984876547.562848
+MEASUREMENT (984876558513 ms): Path: Planning started
+MEASUREMENT (984876558563 ms): Path: Planning completed after 50 ms
+MEASUREMENT (984876558568 ms): Data flow started at 984876558.567854
+MEASUREMENT (984876569551 ms): Path: Planning started
+MEASUREMENT (984876569620 ms): Path: Planning completed after 69 ms
+MEASUREMENT (984876569622 ms): Data flow started at 984876569.622181
+MEASUREMENT (984876580628 ms): Path: Planning started
+MEASUREMENT (984876580797 ms): Path: Planning completed after 169 ms
+MEASUREMENT (984876580801 ms): Data flow started at 984876580.801389
+MEASUREMENT (984876591660 ms): Path: Planning started
+MEASUREMENT (984876591719 ms): Path: Planning completed after 59 ms
+MEASUREMENT (984876591722 ms): Data flow started at 984876591.722051
+MEASUREMENT (984876602680 ms): Path: Planning started
+MEASUREMENT (984876602737 ms): Path: Planning completed after 57 ms
+MEASUREMENT (984876602741 ms): Data flow started at 984876602.741231
+MEASUREMENT (984876613707 ms): Path: Planning started
+MEASUREMENT (984876613792 ms): Path: Planning completed after 85 ms
+MEASUREMENT (984876613796 ms): Data flow started at 984876613.796313
+MEASUREMENT (984876624740 ms): Path: Planning started
+MEASUREMENT (984876624882 ms): Path: Planning completed after 142 ms
+MEASUREMENT (984876624884 ms): Data flow started at 984876624.883946
+MEASUREMENT (984876635760 ms): Path: Planning started
+MEASUREMENT (984876635826 ms): Path: Planning completed after 66 ms
+MEASUREMENT (984876635831 ms): Data flow started at 984876635.830922
+MEASUREMENT (984876646780 ms): Path: Planning started
+MEASUREMENT (984876646837 ms): Path: Planning completed after 57 ms
+MEASUREMENT (984876646841 ms): Data flow started at 984876646.841176
+MEASUREMENT (984876657810 ms): Path: Planning started
+MEASUREMENT (984876657878 ms): Path: Planning completed after 68 ms
+MEASUREMENT (984876657881 ms): Data flow started at 984876657.881276
+MEASUREMENT (984876668830 ms): Path: Planning started
+MEASUREMENT (984876668900 ms): Path: Planning completed after 70 ms
+MEASUREMENT (984876668904 ms): Data flow started at 984876668.904661
+MEASUREMENT (984876679873 ms): Path: Planning started
+MEASUREMENT (984876679966 ms): Path: Planning completed after 93 ms
+MEASUREMENT (984876679994 ms): Data flow started at 984876679.994233
+MEASUREMENT (984876690910 ms): Path: Planning started
+MEASUREMENT (984876690983 ms): Path: Planning completed after 73 ms
+MEASUREMENT (984876690985 ms): Data flow started at 984876690.984995
+MEASUREMENT (984876701944 ms): Path: Planning started
+MEASUREMENT (984876701996 ms): Path: Planning completed after 52 ms
+MEASUREMENT (984876702001 ms): Data flow started at 984876702.000977
+MEASUREMENT (984876712980 ms): Path: Planning started
+MEASUREMENT (984876713027 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984876713031 ms): Data flow started at 984876713.031254
+MEASUREMENT (984876724000 ms): Path: Planning started
+MEASUREMENT (984876724046 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984876724068 ms): Data flow started at 984876724.068559
+MEASUREMENT (984876735020 ms): Path: Planning started
+MEASUREMENT (984876735071 ms): Path: Planning completed after 51 ms
+MEASUREMENT (984876735085 ms): Data flow started at 984876735.085360
+MEASUREMENT (984876746050 ms): Path: Planning started
+MEASUREMENT (984876746098 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984876746101 ms): Data flow started at 984876746.101055
+MEASUREMENT (984876757070 ms): Path: Planning started
+MEASUREMENT (984876757132 ms): Path: Planning completed after 62 ms
+MEASUREMENT (984876757134 ms): Data flow started at 984876757.134605
+MEASUREMENT (984876768090 ms): Path: Planning started
+MEASUREMENT (984876768142 ms): Path: Planning completed after 52 ms
+MEASUREMENT (984876768146 ms): Data flow started at 984876768.146625
+MEASUREMENT (984876779120 ms): Path: Planning started
+MEASUREMENT (984876779167 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984876779171 ms): Data flow started at 984876779.171146
+MEASUREMENT (984876790140 ms): Path: Planning started
+MEASUREMENT (984876790177 ms): Path: Planning completed after 37 ms
+MEASUREMENT (984876790181 ms): Data flow started at 984876790.181456
+MEASUREMENT (984876801160 ms): Path: Planning started
+MEASUREMENT (984876801207 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984876801211 ms): Data flow started at 984876801.211485
+MEASUREMENT (984876812190 ms): Path: Planning started
+MEASUREMENT (984876812239 ms): Path: Planning completed after 49 ms
+MEASUREMENT (984876812246 ms): Data flow started at 984876812.246784
+MEASUREMENT (984876823210 ms): Path: Planning started
+MEASUREMENT (984876823256 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984876823260 ms): Data flow started at 984876823.260760
+MEASUREMENT (984876834241 ms): Path: Planning started
+MEASUREMENT (984876834317 ms): Path: Planning completed after 76 ms
+MEASUREMENT (984876834333 ms): Data flow started at 984876834.333550
+MEASUREMENT (984876845290 ms): Path: Planning started
+MEASUREMENT (984876845365 ms): Path: Planning completed after 75 ms
+MEASUREMENT (984876845367 ms): Data flow started at 984876845.367499
+MEASUREMENT (984876856320 ms): Path: Planning started
+MEASUREMENT (984876856366 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984876856370 ms): Data flow started at 984876856.370838
+MEASUREMENT (984876867350 ms): Path: Planning started
+MEASUREMENT (984876867398 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984876867401 ms): Data flow started at 984876867.401104
+MEASUREMENT (984876878383 ms): Path: Planning started
+MEASUREMENT (984876878444 ms): Path: Planning completed after 61 ms
+MEASUREMENT (984876878448 ms): Data flow started at 984876878.448439
+MEASUREMENT (984876889425 ms): Path: Planning started
+MEASUREMENT (984876889469 ms): Path: Planning completed after 44 ms
+MEASUREMENT (984876889472 ms): Data flow started at 984876889.472058
+MEASUREMENT (984876900460 ms): Path: Planning started
+MEASUREMENT (984876900507 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984876900523 ms): Data flow started at 984876900.523669
+MEASUREMENT (984876911480 ms): Path: Planning started
+MEASUREMENT (984876911531 ms): Path: Planning completed after 51 ms
+MEASUREMENT (984876911535 ms): Data flow started at 984876911.535287
+MEASUREMENT (984876922520 ms): Path: Planning started
+MEASUREMENT (984876922569 ms): Path: Planning completed after 49 ms
+MEASUREMENT (984876922572 ms): Data flow started at 984876922.572202
+MEASUREMENT (984876933550 ms): Path: Planning started
+MEASUREMENT (984876933628 ms): Path: Planning completed after 78 ms
+MEASUREMENT (984876933629 ms): Data flow started at 984876933.628862
+MEASUREMENT (984876944580 ms): Path: Planning started
+MEASUREMENT (984876944626 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984876944630 ms): Data flow started at 984876944.630593
+MEASUREMENT (984876955600 ms): Path: Planning started
+MEASUREMENT (984876955646 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984876955650 ms): Data flow started at 984876955.650629
+MEASUREMENT (984876966630 ms): Path: Planning started
+MEASUREMENT (984876966679 ms): Path: Planning completed after 49 ms
+MEASUREMENT (984876966681 ms): Data flow started at 984876966.681430
+MEASUREMENT (984876977650 ms): Path: Planning started
+MEASUREMENT (984876977697 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984876977714 ms): Data flow started at 984876977.713974
+MEASUREMENT (984876988670 ms): Path: Planning started
+MEASUREMENT (984876988730 ms): Path: Planning completed after 60 ms
+MEASUREMENT (984876988734 ms): Data flow started at 984876988.734711
+MEASUREMENT (984876999700 ms): Path: Planning started
+MEASUREMENT (984876999751 ms): Path: Planning completed after 51 ms
+MEASUREMENT (984876999755 ms): Data flow started at 984876999.755536
+MEASUREMENT (984877010720 ms): Path: Planning started
+MEASUREMENT (984877010789 ms): Path: Planning completed after 69 ms
+MEASUREMENT (984877010805 ms): Data flow started at 984877010.805531
+MEASUREMENT (984877021740 ms): Path: Planning started
+MEASUREMENT (984877021803 ms): Path: Planning completed after 63 ms
+MEASUREMENT (984877021805 ms): Data flow started at 984877021.804992
+MEASUREMENT (984877032770 ms): Path: Planning started
+MEASUREMENT (984877032820 ms): Path: Planning completed after 50 ms
+MEASUREMENT (984877032833 ms): Data flow started at 984877032.833026
+MEASUREMENT (984877043799 ms): Path: Planning started
+MEASUREMENT (984877043853 ms): Path: Planning completed after 54 ms
+MEASUREMENT (984877043856 ms): Data flow started at 984877043.856830
+MEASUREMENT (984877054830 ms): Path: Planning started
+MEASUREMENT (984877054883 ms): Path: Planning completed after 53 ms
+MEASUREMENT (984877054885 ms): Data flow started at 984877054.885212
+MEASUREMENT (984877065850 ms): Path: Planning started
+MEASUREMENT (984877065892 ms): Path: Planning completed after 42 ms
+MEASUREMENT (984877065894 ms): Data flow started at 984877065.893990
+MEASUREMENT (984877076870 ms): Path: Planning started
+MEASUREMENT (984877076921 ms): Path: Planning completed after 51 ms
+MEASUREMENT (984877076933 ms): Data flow started at 984877076.933726
+MEASUREMENT (984877087900 ms): Path: Planning started
+MEASUREMENT (984877087951 ms): Path: Planning completed after 51 ms
+MEASUREMENT (984877087955 ms): Data flow started at 984877087.955026
+MEASUREMENT (984877098920 ms): Path: Planning started
+MEASUREMENT (984877098966 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984877098971 ms): Data flow started at 984877098.971053
+MEASUREMENT (984877109940 ms): Path: Planning started
+MEASUREMENT (984877109991 ms): Data flow started at 984877109.991224
+MEASUREMENT (984877109986 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984877120969 ms): Path: Planning started
+MEASUREMENT (984877121020 ms): Path: Planning completed after 51 ms
+MEASUREMENT (984877121021 ms): Data flow started at 984877121.021405
+MEASUREMENT (984877132000 ms): Path: Planning started
+MEASUREMENT (984877132066 ms): Path: Planning completed after 66 ms
+MEASUREMENT (984877132070 ms): Data flow started at 984877132.070840
+MEASUREMENT (984877143029 ms): Path: Planning started
+MEASUREMENT (984877143092 ms): Path: Planning completed after 63 ms
+MEASUREMENT (984877143094 ms): Data flow started at 984877143.094459
+MEASUREMENT (984877154060 ms): Path: Planning started
+MEASUREMENT (984877154115 ms): Path: Planning completed after 55 ms
+MEASUREMENT (984877154118 ms): Data flow started at 984877154.118374
+MEASUREMENT (984877165080 ms): Path: Planning started
+MEASUREMENT (984877165126 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984877165132 ms): Data flow started at 984877165.132742
+MEASUREMENT (984877176492 ms): Path: Planning started
+MEASUREMENT (984877177663 ms): Path: Planning completed after 1171 ms
+MEASUREMENT (984877177666 ms): Data flow started at 984877177.666688
+MEASUREMENT (984877187510 ms): Path: Planning started
+MEASUREMENT (984877187557 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984877187573 ms): Data flow started at 984877187.572989
+MEASUREMENT (984877198540 ms): Path: Planning started
+MEASUREMENT (984877198597 ms): Path: Planning completed after 57 ms
+MEASUREMENT (984877198601 ms): Data flow started at 984877198.601827
+MEASUREMENT (984877209580 ms): Path: Planning started
+MEASUREMENT (984877209627 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984877209631 ms): Data flow started at 984877209.631375
+MEASUREMENT (984877220600 ms): Path: Planning started
+MEASUREMENT (984877220656 ms): Path: Planning completed after 56 ms
+MEASUREMENT (984877220673 ms): Data flow started at 984877220.673112
+MEASUREMENT (984877231620 ms): Path: Planning started
+MEASUREMENT (984877231666 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984877231671 ms): Data flow started at 984877231.671293
+MEASUREMENT (984877242651 ms): Path: Planning started
+MEASUREMENT (984877242697 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984877242701 ms): Data flow started at 984877242.701715
+MEASUREMENT (984877253682 ms): Path: Planning started
+MEASUREMENT (984877253736 ms): Path: Planning completed after 54 ms
+MEASUREMENT (984877253755 ms): Data flow started at 984877253.754945
+MEASUREMENT (984877264710 ms): Path: Planning started
+MEASUREMENT (984877264756 ms): Path: Planning completed after 46 ms
+MEASUREMENT (984877264761 ms): Data flow started at 984877264.761381
+MEASUREMENT (984877275739 ms): Path: Planning started
+MEASUREMENT (984877275807 ms): Path: Planning completed after 68 ms
+MEASUREMENT (984877275811 ms): Data flow started at 984877275.811370
+MEASUREMENT (984877286789 ms): Path: Planning started
+MEASUREMENT (984877286840 ms): Path: Planning completed after 51 ms
+MEASUREMENT (984877286846 ms): Data flow started at 984877286.845885
+MEASUREMENT (984877297819 ms): Path: Planning started
+MEASUREMENT (984877297867 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984877297874 ms): Data flow started at 984877297.874118
+MEASUREMENT (984877308840 ms): Path: Planning started
+MEASUREMENT (984877308887 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984877308891 ms): Data flow started at 984877308.891522
+MEASUREMENT (984877319869 ms): Path: Planning started
+MEASUREMENT (984877319943 ms): Path: Planning completed after 74 ms
+MEASUREMENT (984877319946 ms): Data flow started at 984877319.946537
+MEASUREMENT (984877330889 ms): Path: Planning started
+MEASUREMENT (984877330936 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984877330941 ms): Data flow started at 984877330.941380
+MEASUREMENT (984877341909 ms): Path: Planning started
+MEASUREMENT (984877341956 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984877341961 ms): Data flow started at 984877341.961373
+MEASUREMENT (984877352939 ms): Path: Planning started
+MEASUREMENT (984877352987 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984877352991 ms): Data flow started at 984877352.991453
+MEASUREMENT (984877363969 ms): Path: Planning started
+MEASUREMENT (984877364007 ms): Path: Planning completed after 38 ms
+MEASUREMENT (984877364012 ms): Data flow started at 984877364.012163
+MEASUREMENT (984877375001 ms): Path: Planning started
+MEASUREMENT (984877375102 ms): Path: Planning completed after 101 ms
+MEASUREMENT (984877375118 ms): Data flow started at 984877375.118278
+MEASUREMENT (984877386029 ms): Path: Planning started
+MEASUREMENT (984877386087 ms): Path: Planning completed after 58 ms
+MEASUREMENT (984877386091 ms): Data flow started at 984877386.091568
+MEASUREMENT (984877397049 ms): Path: Planning started
+MEASUREMENT (984877397096 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984877397113 ms): Data flow started at 984877397.112909
+MEASUREMENT (984877408079 ms): Path: Planning started
+MEASUREMENT (984877408126 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984877408131 ms): Data flow started at 984877408.131174
+MEASUREMENT (984877419109 ms): Path: Planning started
+MEASUREMENT (984877419166 ms): Path: Planning completed after 57 ms
+MEASUREMENT (984877419171 ms): Data flow started at 984877419.171553
+MEASUREMENT (984877430139 ms): Path: Planning started
+MEASUREMENT (984877430187 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984877430204 ms): Data flow started at 984877430.203891
+MEASUREMENT (984877441159 ms): Path: Planning started
+MEASUREMENT (984877441216 ms): Path: Planning completed after 57 ms
+MEASUREMENT (984877441221 ms): Data flow started at 984877441.221368
+MEASUREMENT (984877452199 ms): Path: Planning started
+MEASUREMENT (984877452252 ms): Path: Planning completed after 53 ms
+MEASUREMENT (984877452256 ms): Data flow started at 984877452.256528
+MEASUREMENT (984877463230 ms): Path: Planning started
+MEASUREMENT (984877463277 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984877463281 ms): Data flow started at 984877463.281706
+MEASUREMENT (984877474259 ms): Path: Planning started
+MEASUREMENT (984877474307 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984877474312 ms): Data flow started at 984877474.311906
+MEASUREMENT (984877485289 ms): Path: Planning started
+MEASUREMENT (984877485337 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984877485341 ms): Data flow started at 984877485.341596
+MEASUREMENT (984877496309 ms): Path: Planning started
+MEASUREMENT (984877496356 ms): Path: Planning completed after 47 ms
+MEASUREMENT (984877496361 ms): Data flow started at 984877496.361558
+MEASUREMENT (984877507339 ms): Path: Planning started
+MEASUREMENT (984877507388 ms): Path: Planning completed after 49 ms
+MEASUREMENT (984877507404 ms): Data flow started at 984877507.404601
+MEASUREMENT (984877518359 ms): Path: Planning started
+MEASUREMENT (984877518407 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984877518411 ms): Data flow started at 984877518.411612
+MEASUREMENT (984877529389 ms): Path: Planning started
+MEASUREMENT (984877529438 ms): Path: Planning completed after 49 ms
+MEASUREMENT (984877529456 ms): Data flow started at 984877529.456422
+MEASUREMENT (984877540409 ms): Path: Planning started
+MEASUREMENT (984877540457 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984877540462 ms): Data flow started at 984877540.461991
+MEASUREMENT (984877551429 ms): Path: Planning started
+MEASUREMENT (984877551477 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984877551481 ms): Data flow started at 984877551.481616
+MEASUREMENT (984877562449 ms): Path: Planning started
+MEASUREMENT (984877562499 ms): Path: Planning completed after 50 ms
+MEASUREMENT (984877562516 ms): Data flow started at 984877562.515931
+MEASUREMENT (984877573479 ms): Path: Planning started
+MEASUREMENT (984877573537 ms): Path: Planning completed after 58 ms
+MEASUREMENT (984877573541 ms): Data flow started at 984877573.541361
+MEASUREMENT (984877584499 ms): Path: Planning started
+MEASUREMENT (984877584607 ms): Path: Planning completed after 108 ms
+MEASUREMENT (984877584613 ms): Data flow started at 984877584.613106
+MEASUREMENT (984877595519 ms): Path: Planning started
+MEASUREMENT (984877595567 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984877595571 ms): Data flow started at 984877595.571721
+MEASUREMENT (984877606549 ms): Path: Planning started
+MEASUREMENT (984877606617 ms): Path: Planning completed after 68 ms
+MEASUREMENT (984877606634 ms): Data flow started at 984877606.634151
+MEASUREMENT (984877617569 ms): Path: Planning started
+MEASUREMENT (984877617619 ms): Path: Planning completed after 50 ms
+MEASUREMENT (984877617624 ms): Data flow started at 984877617.624641
+MEASUREMENT (984877628589 ms): Path: Planning started
+MEASUREMENT (984877628637 ms): Path: Planning completed after 48 ms
+MEASUREMENT (984877628643 ms): Data flow started at 984877628.643024

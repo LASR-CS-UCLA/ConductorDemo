@@ -1,0 +1,99 @@
+984727905894(ms): Starting new job http://delta/PhotoGallery/small.html
+984727906910(ms): Starting new job http://delta/PhotoGallery/p8180052.thumb.jpg
+984727906926(ms): Starting new job http://delta/PhotoGallery/p8180055.thumb.jpg
+984727906974(ms): Ending job http://delta/PhotoGallery/small.html(927bytes)
+Job (http://delta/PhotoGallery/small.html) took 1080ms
+984727906975(ms): Starting new job http://delta/PhotoGallery/p8180057.thumb.jpg
+984727908100(ms): Ending job http://delta/PhotoGallery/p8180052.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8180052.thumb.jpg) took 1190ms
+984727908101(ms): Starting new job http://delta/PhotoGallery/p8180058.thumb.jpg
+984727909734(ms): Ending job http://delta/PhotoGallery/p8180057.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8180057.thumb.jpg) took 2759ms
+984727909734(ms): Starting new job http://delta/PhotoGallery/p8180059.thumb.jpg
+984727910041(ms): Ending job http://delta/PhotoGallery/p8180055.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8180055.thumb.jpg) took 3115ms
+984727910041(ms): Starting new job http://delta/PhotoGallery/p8180060.thumb.jpg
+984727910246(ms): Ending job http://delta/PhotoGallery/p8180058.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8180058.thumb.jpg) took 2145ms
+984727910246(ms): Starting new job http://delta/PhotoGallery/p8180061.thumb.jpg
+984727911609(ms): Ending job http://delta/PhotoGallery/p8180060.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8180060.thumb.jpg) took 1568ms
+984727911609(ms): Starting new job http://delta/PhotoGallery/p8200074.thumb.jpg
+984727912556(ms): Ending job http://delta/PhotoGallery/p8180061.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8180061.thumb.jpg) took 2310ms
+984727912556(ms): Starting new job http://delta/PhotoGallery/p8200075.thumb.jpg
+984727912626(ms): Ending job http://delta/PhotoGallery/p8180059.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8180059.thumb.jpg) took 2892ms
+984727912626(ms): Starting new job http://delta/PhotoGallery/p8200076.thumb.jpg
+984727913750(ms): Ending job http://delta/PhotoGallery/p8200074.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200074.thumb.jpg) took 2141ms
+984727913750(ms): Starting new job http://delta/PhotoGallery/p8200077.thumb.jpg
+984727914343(ms): Ending job http://delta/PhotoGallery/p8200076.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200076.thumb.jpg) took 1717ms
+984727914344(ms): Starting new job http://delta/PhotoGallery/p8200078.thumb.jpg
+984727914836(ms): Ending job http://delta/PhotoGallery/p8200075.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200075.thumb.jpg) took 2280ms
+984727914836(ms): Starting new job http://delta/PhotoGallery/p8200080.thumb.jpg
+984727917156(ms): Ending job http://delta/PhotoGallery/p8200080.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200080.thumb.jpg) took 2320ms
+984727917156(ms): Starting new job http://delta/PhotoGallery/p8200081.thumb.jpg
+984727917209(ms): Ending job http://delta/PhotoGallery/p8200077.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200077.thumb.jpg) took 3459ms
+984727917210(ms): Starting new job http://delta/PhotoGallery/p8200083.thumb.jpg
+984727917258(ms): Ending job http://delta/PhotoGallery/p8200078.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200078.thumb.jpg) took 2914ms
+984727917259(ms): Starting new job http://delta/PhotoGallery/p8200086.thumb.jpg
+984727919626(ms): Ending job http://delta/PhotoGallery/p8200081.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200081.thumb.jpg) took 2470ms
+984727919626(ms): Starting new job http://delta/PhotoGallery/p8200087.thumb.jpg
+984727919729(ms): Ending job http://delta/PhotoGallery/p8200083.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200083.thumb.jpg) took 2519ms
+984727919730(ms): Starting new job http://delta/PhotoGallery/p8200088.thumb.jpg
+984727919826(ms): Ending job http://delta/PhotoGallery/p8200086.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200086.thumb.jpg) took 2567ms
+984727919826(ms): Starting new job http://delta/PhotoGallery/p8200089.thumb.jpg
+984727920974(ms): Ending job http://delta/PhotoGallery/p8200087.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200087.thumb.jpg) took 1348ms
+984727920975(ms): Starting new job http://delta/PhotoGallery/p8200090.thumb.jpg
+984727921466(ms): Ending job http://delta/PhotoGallery/p8200088.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200088.thumb.jpg) took 1736ms
+984727921466(ms): Starting new job http://delta/PhotoGallery/p8200091.thumb.jpg
+984727922026(ms): Ending job http://delta/PhotoGallery/p8200089.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200089.thumb.jpg) took 2200ms
+984727922026(ms): Starting new job http://delta/PhotoGallery/p8200093.thumb.jpg
+984727923956(ms): Ending job http://delta/PhotoGallery/p8200091.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200091.thumb.jpg) took 2490ms
+984727923956(ms): Starting new job http://delta/PhotoGallery/p8200095.thumb.jpg
+984727924446(ms): Ending job http://delta/PhotoGallery/p8200093.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200093.thumb.jpg) took 2420ms
+984727924446(ms): Starting new job http://delta/PhotoGallery/p8200098.thumb.jpg
+984727924506(ms): Ending job http://delta/PhotoGallery/p8200090.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200090.thumb.jpg) took 3531ms
+984727924506(ms): Starting new job http://delta/PhotoGallery/p8200099.thumb.jpg
+984727926836(ms): Ending job http://delta/PhotoGallery/p8200095.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200095.thumb.jpg) took 2880ms
+984727926836(ms): Starting new job http://delta/PhotoGallery/p8200100.thumb.jpg
+984727926846(ms): Ending job http://delta/PhotoGallery/p8200099.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200099.thumb.jpg) took 2340ms
+984727926846(ms): Starting new job http://delta/PhotoGallery/p8200101.thumb.jpg
+984727926918(ms): Ending job http://delta/PhotoGallery/p8200098.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200098.thumb.jpg) took 2472ms
+984727926919(ms): Starting new job http://delta/PhotoGallery/p8200102.thumb.jpg
+984727928266(ms): Ending job http://delta/PhotoGallery/p8200101.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200101.thumb.jpg) took 1420ms
+984727928266(ms): Starting new job http://delta/PhotoGallery/p8200103.thumb.jpg
+984727928696(ms): Ending job http://delta/PhotoGallery/p8200100.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200100.thumb.jpg) took 1860ms
+984727928696(ms): Starting new job http://delta/PhotoGallery/p8200104.thumb.jpg
+984727929370(ms): Ending job http://delta/PhotoGallery/p8200102.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200102.thumb.jpg) took 2451ms
+984727929371(ms): Starting new job http://delta/PhotoGallery/p8200105.thumb.jpg
+984727930380(ms): Ending job http://delta/PhotoGallery/p8200103.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200103.thumb.jpg) took 2114ms
+984727930380(ms): Starting new job http://delta/PhotoGallery/p8200106.thumb.jpg
+984727930940(ms): Ending job http://delta/PhotoGallery/p8200104.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200104.thumb.jpg) took 2244ms
+984727931728(ms): Ending job http://delta/PhotoGallery/p8200105.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200105.thumb.jpg) took 2357ms
+984727932788(ms): Ending job http://delta/PhotoGallery/p8200106.thumb.jpg(4204bytes)
+Job (http://delta/PhotoGallery/p8200106.thumb.jpg) took 2408ms

@@ -1,0 +1,6 @@
+984716635125(ms): Starting new job http://delta/PhotoGallery/big.html
+984716636192(ms): Ending job http://delta/PhotoGallery/big.html(17bytes)
+Job (http://delta/PhotoGallery/big.html) took 1067ms
+984716636193(ms): Starting new job http://delta/PhotoGallery/big.jpg
+984716665327(ms): Ending job http://delta/PhotoGallery/big.jpg(430549bytes)
+Job (http://delta/PhotoGallery/big.jpg) took 29134ms
