@@ -29,8 +29,8 @@ echo Make sure the ethernet card is in place.
 ifdown eth0
 ifup eth0
 echo 1 >> /proc/sys/net/ipv4/ip_forward
-route add -host alpha gw gamma
-route add -host beta gw gamma
+route add -host alpha gw gamma1
+route add -host beta gw gamma1
 route del default
     ;;
 outside)
