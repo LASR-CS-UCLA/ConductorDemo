@@ -67,13 +67,13 @@ echo "Turning on interfaces ..."
 for FILE in UserPrefs NodeInfo LinkInfo; do
    rm -f /usr/local/Conductor/config/$FILE
    f1=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${HOSTNAME}.${CASE}
-   f1=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${HOSTNAME}
+   f2=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${HOSTNAME}
    if [ -f $f1 ]; then
       ln -s $f1 /usr/local/Conductor/config/$FILE
-      echo "linking $f1 for $FILE"
-   else if [ -f $f2 ]; then
+      echo "Linking $f1 for $FILE"
+   elif [ -f $f2 ]; then
       ln -s $f2 /usr/local/Conductor/config/$FILE
-      echo "linking $f2 for $FILE"
+      echo "Linking $f2 for $FILE"
    else
       echo "No $FILE found for this topology, case, and host"
    fi
