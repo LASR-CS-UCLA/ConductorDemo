@@ -70,8 +70,12 @@ for FILE in UserPrefs NodeInfo LinkInfo; do
    f1=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${HOSTNAME}
    if [ -f $f1 ]; then
       ln -s $f1 /usr/local/Conductor/config/$FILE
+      echo "linking $f1 for $FILE"
    else if [ -f $f2 ]; then
       ln -s $f2 /usr/local/Conductor/config/$FILE
+      echo "linking $f2 for $FILE"
+   else
+      echo "No $FILE found for this topology, case, and host"
    fi
 done
 
