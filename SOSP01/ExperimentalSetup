@@ -1,0 +1,130 @@
+** General notes:
+
+   * Be sure to pause at least 5 seconds between each client run
+   * Clients:
+	browser - Java program in Conductor/Measure/browser
+	startup - C program in Conductor/Measure
+   * Note: there are no "data sets" for startup measurements
+
+** Experiment 1:  Prioritization of web traffic
+   setup: homeuser
+   data set: three real web pages of varying number and size of images, 
+             frames, etc
+
+   * Run 1: optimal case
+	No Conductor
+	No background traffic
+	client: browser
+	Save results from browser output
+
+   * Run 2: worst case
+	No Conductor
+	Use wget to generate background traffic
+	client: browser
+	Save results from browser output
+
+   * Run 3: conductor case
+	Conductor on all nodes
+	Use wget to generate background traffic
+	client: browser
+	Save results from browser output
+
+   * Run 4: startup costs (1)
+	No Conductor
+	No background traffic
+	client: startup
+	Save results from startup output
+
+   * Run 5: startup costs (2)
+	Conductor on all nodes
+	No background traffic
+	client: startup
+	Save results from startup output AND Conductor logs
+
+
+** Experiment 2:  Reduction of data fidelity
+   setup: useruser
+   data sets: various sized images from a digital camera
+
+   * Run 1: without conductor
+	No Conductor
+	client: browser
+	Save results from browser
+
+   * Run 2: with conductor
+	Conductor on all nodes
+	client: browser
+	Save results from browser
+
+   * Run 3: startup costs (1)
+	No Conductor
+	client: startup
+	Save results from startup
+
+   * Run 4: startup costs (2)
+	Conductor on all nodes
+	client: startup
+	Save results from startup AND Conductor logs
+
+** Overhead:
+   data set: one data set from Experiment 2
+   base setup: internet
+
+   * Run 1: 0 conductor nodes
+	client setup: internet
+	No conductor
+	client: browser
+	Save results from browser
+
+   * Run 2: 2 conductor nodes (no adaptors)
+	client setup: internet 2n
+	Conductor on client and server ONLY
+	client: browser
+	Save results from browser
+
+   * Run 3: 3 conductor nodes (no adaptors)
+	client setup: internet 3n
+	Conductor on client, server, and one other node ONLY
+	client: browser
+	Save results from browser
+
+   * Run 4: 4 conductor nodes (no adaptors)
+	client setup: internet
+	Conductor on all nodes
+	client: browser
+	Save results from browser
+
+   * Run 5: 1 adaptor
+	client setup: internet 1a
+	Conductor on all nodes
+	client: browser
+	Save results from browser
+
+   * Run 6: 2 adaptors
+	client setup: internet 2a
+	Conductor on all nodes
+	client: browser
+	Save results from browser
+
+   * Run 7: 3 adaptors
+	client setup: internet 3a
+	Conductor on all nodes
+	client: browser
+	Save results from browser
+
+   * Run 8: 4 adaptors
+	client setup: internet 4a
+	Conductor on all nodes
+	client: browser
+	Save results from browser
+
+   * Run 9: startup costs (1)
+	No Conductor
+	client: startup
+	Save results from startup
+
+   * Run 10: startup costs (2)
+	Conductor on all nodes
+	client: startup
+	Save results from startup AND Conductor logs
+
