@@ -1,7 +1,9 @@
-#!/bin/sh
-export PATH=$PATH:.:/usr/local/sbin:/usr/local/java/bin
-export CLASSPATH=~conductor/JavaClasses
-export LD_LIBRARY_PATH=~conductor/Conductor/lib
+#!/usr/bin/perl
 
-cd ~conductor/Conductor
-./Conductor $* > /tmp/Conductor.$$ 2>&1 &
+`export PATH=$PATH:.:/usr/local/sbin:/usr/local/java/bin`;
+`export CLASSPATH=~conductor/JavaClasses`;
+`export LD_LIBRARY_PATH=~conductor/Conductor/lib`;
+
+chdir("/home/conductor/Conductor");
+`./Conductor $ARGV[0] > /tmp/Conductor.$$ 2>&1 &`;
+
