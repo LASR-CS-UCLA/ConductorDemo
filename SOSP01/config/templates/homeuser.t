@@ -11,7 +11,7 @@ Link.1.Effect.0="secure=1"
 Node.1.DownAdaptor.0=FMG.ConductorExt.security.adaptors.DecryptAdaptor
 Node.1.DownAdaptor.1=FMG.ConductorExt.adaptors.http.HttpPrioritizer
 Node.1.DownAdaptor.2=FMG.ConductorExt.security.adaptors.EncryptAdaptor
-Node.1.Requirement.0="InternetEdge=true"
+Node.1.Requirement.0="InternetEdge==true"
 
 Link.0.Effect.0="secure=1"
 
