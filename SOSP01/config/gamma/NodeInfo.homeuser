@@ -1,0 +1,4 @@
+NextLinkProps.Quality.0="secure=0"
+NextLinkProps.Quality.1="bw=100M"  
+
+Nodeprops.Resource.0="InternetEdge=true"

@@ -1,0 +1,11 @@
+#!/bin/sh
+
+rm -f HugeFile
+
+for a in 0 1 2 3 4 5 6 7 8 9; do
+   for b in 0 1 2 3 4 5 6 7 8 9; do
+      for c in 0 1 2; do
+         cat /usr/share/dict/words >> HugeFile
+      done
+   done
+done
