@@ -8,7 +8,6 @@ echo Make sure serial link is in place.
 /etc/rc.d/init.d/serial_ppp restart
 echo Make sure ethernet card is in place.
 ifdown eth0
-ifup eth0
 echo 1 >> /proc/sys/net/ipv4/ip_forward
 route add -host alpha gw gamma
 route add -host beta gw gamma
