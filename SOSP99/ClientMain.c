@@ -10,8 +10,9 @@
 #include "Routine.h"
 #include "Util.h"
 
-static char isBenchMark = FALSE;
-static char isQuerySet = FALSE;
+static char sIsBenchMark = FALSE;
+static int sNQuery = 20;
+static char sIsQuerySet = FALSE;
 
 /* network variables */
 int sockFd;
@@ -158,6 +159,7 @@ static void
 Key(unsigned char key, int x, int y) {
   int i, j, n;
   char file[MAX_FILE_NAME_LENGTH];
+  struct timeval tv;
 
   switch (key) {
     case ' ':
@@ -185,11 +187,11 @@ Key(unsigned char key, int x, int y) {
 	  Display();
 	}
       }
-      isQuerySet = TRUE;
+      sIsQuerySet = TRUE;
       break;
     case 's':  case 'S':
       /* send query information */
-      if (!isQuerySet) {
+      if (!sIsQuerySet) {
 	break;
       }
       for (i = 0; i < N_QUERY; i++) {
@@ -229,6 +231,10 @@ Key(unsigned char key, int x, int y) {
 	  }
 	  /*	  printf("query %d image %d sent\n", i, j);*/
 	}
+      }
+      if (sIsBenchMark) {
+	gettimeofday(&tv, NULL);
+	printf("send time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
       }
       break;
     case 27:  case 'q':  case 'Q':
@@ -278,6 +284,7 @@ ReceiveResult(int sockFd) {
   struct timeval to;
   int nSample, width, height, format;
   int i;
+  struct timeval tv;
   
   /* get the number of image query images */
   readVal = ReadLine(sockFd, recvLine, MAXLINE);
@@ -308,6 +315,10 @@ ReceiveResult(int sockFd) {
     /*    printf("result image %d received\n", i);*/
     Reshape(gWinX, gWinY);
     Display();
+    if (i == 0 && sIsBenchMark) {
+      gettimeofday(&tv, NULL);
+      printf("receive time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+    }
   }
 }
 
@@ -315,7 +326,7 @@ static void
 Idle(void) {
   int n;
   fd_set ready;
-  struct timeval to;
+  struct timeval to, tv;
 
   FD_ZERO(&ready);
   FD_SET(sockFd, &ready);
@@ -339,6 +350,14 @@ Idle(void) {
       exit(0);
     } else if (strcmp(resultCmd, recvLine) == 0) {
       ReceiveResult(sockFd);
+      if (sIsBenchMark) {
+	sNQuery--;
+	if (sNQuery == 0) {
+	  gettimeofday(&tv, NULL);
+	  printf("end time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+	  exit(0);
+	} 
+      }
       Key('c', 0, 0);
       Key('s', 0, 0);
     } else {
@@ -366,13 +385,14 @@ main(int argc, char *argv[]) {
   struct sockaddr_in servAddr;
   char str[50];
   char *hostname, *portNum;
+  struct timeval tv;
 
   /* quick hack on parsing the input options */
   switch (argc) {
     case 4:
       hostname = argv[2];
       portNum = argv[3];
-      isBenchMark = TRUE;
+      sIsBenchMark = TRUE;
       break;
     case 3:
       hostname = argv[1];
@@ -422,9 +442,13 @@ main(int argc, char *argv[]) {
   glutIdleFunc(Idle);
   glutDisplayFunc(Display);
 
-  if (isBenchMark) {
+  if (sIsBenchMark) {
     Key(' ', 0, 0);
     Key('c', 0, 0);
+    if (sIsBenchMark) {
+	gettimeofday(&tv, NULL);
+	printf("start time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+    }
     Key('s', 0, 0);
   }
   
