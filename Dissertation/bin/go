@@ -18,11 +18,13 @@ fi
 ###################
 HOSTNAME=`hostname`
 
-TOPO_DIR=~conductor/ConductorDemo/topology
+TOPO_DIR=~conductor/ConductorDemo/Dissertation/topology
 
 TOPO_SCRIPT=${TOPO_DIR}/${1}.${HOSTNAME}
 
-if [ ! -x $TOPO_SCRIPT ]; then
+echo "Using topology file:  $TOPO_SCRIPT"
+
+if [ ! -f $TOPO_SCRIPT ]; then
    echo "Unknown topology: $TOPOLOGY"
    exit 1
 fi
@@ -30,18 +32,22 @@ fi
 ###################
 # turn off other interfaces
 ###################
+echo "Turning off interfaces ..."
+
 for dev in eth1 eth2 wvlan0; do
-   ifconfig $dev down
+   ifconfig $dev down > /dev/null 2>&1
 done
 
-if ifconfig ppp0 > /dev/null; then
+if ifconfig ppp0 > /dev/null 2>&1; then
    /etc/rc.d/inet.d/serial_ppp stop
 fi
 
 ###################
 # run the topology script
 ###################
-$TOPO_SCRIPT
+echo "Turning on interfaces ..."
+
+/bin/sh $TOPO_SCRIPT
 
 ###################
 # configure and restart conductor
@@ -49,4 +55,4 @@ $TOPO_SCRIPT
 
 # add symlink magic here
 
-/etc/rc.d/inet.d/conductor restart
+/etc/rc.d/init.d/conductor restart
