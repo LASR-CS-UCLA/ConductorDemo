@@ -1,0 +1,6 @@
+To use Cryptix, make sure it's in your classpath (source utils/classpath),
+and make sure
+
+security.provider.2=cryptix.provider.Cryptix
+
+is added to /usr/local/java/lib/security/java.security.
