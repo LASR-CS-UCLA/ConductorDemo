@@ -1,0 +1,12 @@
+#!/usr/bin/perl
+
+#$cmd = "/root/ppp_on";
+#system($cmd);
+
+$cmd = "/sbin/route add magellan gw ericthered";
+system($cmd);
+
+#chdir("/home/conductor/Conductor");
+
+#$cmd = "Conductor -vvv";
+#system($cmd);
