@@ -1,0 +1,63 @@
+This demo consists of three nodes connected as follows:
+
+	      Ethernet        56Kbps
+	crank -------- boone -------- caboose
+
+Crank is the server and runs an apache web serber.  Caboose is the client
+and runs netscape.  The demo is run in three phases.
+
+Phase 1: No Conductor
+
+	Step 1: Start the background traffic
+
+		caboose: wget crank/demo/bigfile
+		wait for the traffic to start
+
+	Step 2: Start the slide show
+
+		On caboose, in netscape, load crank/demo
+		Click on "Start the slide show"
+
+		Notice the slides should typically load only half
+		way before the next slide loads.
+
+	Step 3: Stop the slide show
+
+		Kill the wget
+		In the current slide, click "stop"
+
+Phase 2: Conductor prioritization
+
+	Step 1: Start conductor
+
+		caboose: sudo /usr/local/sbin/Conductor -vvv 80
+		boone: sudo /usr/local/sbin/Conductor -vvv
+		crank: sudo /usr/local/sbin/Conductor -vvv
+
+	Step 2: Start the background traffic
+
+		caboose: wget crank/demo/bigfile
+		wait for the traffic to start
+
+	Step 3: Start the slide show
+
+		On caboose, in netscape, load crank/demo
+		Click on "Start the slide show"
+
+		Notice the background traffic should stop when slides
+		are loading.  So, the slides will typically load completely.
+
+Phase 3: Failure and new adaptation
+
+	Step 1: Cause a failure
+
+		Kill conductor on boone by hitting control-c.
+
+		Notice that this is where the adaptation was occurring.  In
+		addition, it's the only place where prioritization can occur.
+		So a different adaptation is loaded.
+
+		The slide show and background traffic will continue.  Now,
+		however, the quality of the JPEG images will be reduced.
+		Because the image size is reduced, the images will be able
+		to load within the slide viewing time.
