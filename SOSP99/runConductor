@@ -1,5 +1,5 @@
 #!/bin/sh
-export PATH=$PATH:.:/usr/local/java/bin
+export PATH=$PATH:.:/usr/local/sbin:/usr/local/java/bin
 export CLASSPATH=~conductor/JavaClasses
 export LD_LIBRARY_PATH=~conductor/Conductor/lib
 
