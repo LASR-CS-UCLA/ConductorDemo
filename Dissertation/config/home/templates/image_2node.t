@@ -4,7 +4,7 @@ NumNodes=2
 
 Node.1.UpAdaptor.0=FMG.ConductorExt.sosp.adaptors.SOSPDecompress power
 Node.1.UpAdaptor.1=FMG.ConductorExt.sosp.adaptors.SOSPPower2
-Node.1.DownAdaptor.1=FMG.ConductorExt.sosp.adaptors.SOSPPower3
+Node.1.DownAdaptor.0=FMG.ConductorExt.sosp.adaptors.SOSPPower3
 Node.1.DownAdaptor.1=FMG.ConductorExt.sosp.adaptors.SOSPCompress power
 
 Link.0.Effect.0="bw*=4"
