@@ -1,0 +1,12 @@
+#!/usr/bin/perl
+
+$cmd = "/sbin/route add crockett gw ericthered";
+system($cmd);
+
+$cmd = "/sbin/route add spaulding gw ericthered";
+system($cmd);
+
+#chdir("/home/conductor/Conductor");
+
+#$cmd = "Conductor -vvv";
+#system($cmd);
