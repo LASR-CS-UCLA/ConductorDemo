@@ -6,6 +6,17 @@ This demo consists of three nodes connected as follows:
 Crank is the server and runs an Apache web server.  Caboose is the client
 and runs Netscape.  The demo is run in three phases.
 
+Setup:
+
+	Log in as conductor and start X on all machines.
+
+	On crank and boone, open a terminal window (one each).
+
+	On caboose, open two terminal windows and start Netscape.
+	On caboose, load the IPcept module:
+		sudo /sbin/insmod /usr/local/lib/IPcept.o
+
+
 Phase 1: No Conductor
 
 	Step 1: Start the background traffic
@@ -21,7 +32,7 @@ Phase 1: No Conductor
 		Notice the slides should typically load only half
 		way before the next slide loads.
 
-	Step 3: Stop the slide show
+	Step 3: Stop the traffic
 
 		Kill the wget
 		In the current slide, click "stop"
