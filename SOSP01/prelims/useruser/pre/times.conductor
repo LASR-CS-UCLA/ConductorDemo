@@ -1,0 +1,9 @@
+984098298661(ms): Starting new job http://delta/PhotoGallery/big.jpg
+984098327431(ms): Ending job http://delta/PhotoGallery/big.jpg
+Job (http://delta/PhotoGallery/big.jpg) took 28770ms
+984098370570(ms): Starting new job http://delta/PhotoGallery/p8180052.med.jpg
+984098380158(ms): Ending job http://delta/PhotoGallery/p8180052.med.jpg
+Job (http://delta/PhotoGallery/p8180052.med.jpg) took 9588ms
+984098386782(ms): Starting new job http://delta/PhotoGallery/p8180052.thumb.jpg
+984098388394(ms): Ending job http://delta/PhotoGallery/p8180052.thumb.jpg
+Job (http://delta/PhotoGallery/p8180052.thumb.jpg) took 1612ms
