@@ -1,5 +1,7 @@
 UserPrefs.DataMods.Preferred.0=three
 UserPrefs.DataMods.Bad.0=none
-UserPrefs.DataMods.Bad.1=two
-UserPrefs.DataMods.Bad.2=three
+UserPrefs.DataMods.Bad.1=one
+UserPrefs.DataMods.Bad.2=two
 UserPrefs.DataMods.Bad.3=four
+UserPrefs.DataMods.Bad.4=Prioritized
+UserPrefs.DataMods.Bad.5=ResLoss
