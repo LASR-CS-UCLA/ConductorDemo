@@ -1,0 +1,5 @@
+REMOTE_IP=$5
+
+echo "1" > /proc/sys/net/ipv4/ip_forward
+
+route add default gw $REMOTE_IP

@@ -1,0 +1,8 @@
+REMOTE_IP=$5
+
+echo "1" > /proc/sys/net/ipv4/ip_forward
+
+if [ "$REMOTE_IP" = "131.179.185.1" ]; then
+   route add -net 131.179.185.0 gw 131.179.185.1 netmask 255.255.255.0
+fi
+
