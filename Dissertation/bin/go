@@ -39,7 +39,7 @@ for dev in eth1 eth2 wvlan0; do
 done
 
 if ifconfig ppp0 > /dev/null 2>&1; then
-   /etc/rc.d/inet.d/serial_ppp stop
+   ~conductor/ConductorDemo/Dissertation/bin/serial_ppp stop
 fi
 
 ###################
