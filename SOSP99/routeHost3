@@ -1,0 +1,7 @@
+#!/usr/bin/perl
+
+#$cmd = "/etc/ppp/Login.null";
+#system($cmd);
+
+$cmd = "/sbin/route add spaulding gw crockett";
+system($cmd);
