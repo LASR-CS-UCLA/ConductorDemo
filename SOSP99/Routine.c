@@ -7,6 +7,7 @@ ReadN(int fd, char *ptr, int nBytes) {
 
   for (nLeft = nBytes; nLeft > 0; nLeft -= nRead, ptr += nRead) {
     nRead = read(fd, ptr, nLeft);
+    /*    printf("read %d\n", nRead);*/
     if (nRead < 0) {
       ErrDump("Server:  ReadLine error");
       return(nRead);
@@ -27,6 +28,7 @@ WriteN(fd, ptr, nBytes)
 
   for (nLeft = nBytes; nLeft > 0; nLeft -= nWritten, ptr += nWritten) {
     nWritten = write(fd, ptr, nLeft);
+    /* printf("write %d\n", nWritten);*/
     if (nWritten <= 0) {
       return(nWritten);
     }

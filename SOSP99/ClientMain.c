@@ -339,6 +339,8 @@ Idle(void) {
       exit(0);
     } else if (strcmp(resultCmd, recvLine) == 0) {
       ReceiveResult(sockFd);
+      Key('c', 0, 0);
+      Key('s', 0, 0);
     } else {
       fputs("\n<<<", stdout);
       fputs(recvLine, stdout);
@@ -354,13 +356,6 @@ Idle(void) {
     }
   }
   Display();
-
-  /* benchmark loop */
-  if (isBenchMark) {
-    Key(' ', 0, 0);
-    Key('c', 0, 0);
-    Key('s', 0, 0);
-  }
 }
 
 int 
@@ -426,6 +421,12 @@ main(int argc, char *argv[]) {
   glutSpecialFunc(SpecialKey);
   glutIdleFunc(Idle);
   glutDisplayFunc(Display);
+
+  if (isBenchMark) {
+    Key(' ', 0, 0);
+    Key('c', 0, 0);
+    Key('s', 0, 0);
+  }
   
   glutMainLoop();
   return 0;
