@@ -12,6 +12,7 @@ if [ -z "$2" ]; then
 	FILENAME=${PATH_TO_NODEINFO}/NodeInfo.$1
 else 
 	FILENAME=${PATH_TO_NODEINFO}/NodeInfo.$1.$2
+	/etc/rc.d/init.d/conductor restart
 fi
 
 if [ -e "$FILENAME" ]; then 
@@ -20,5 +21,3 @@ else
 	echo Specified configuration file $FILENAME does not exist.
 fi
 
-
-if [ -z "$1" ]; then echo 1; fi
