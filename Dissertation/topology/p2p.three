@@ -1,3 +1,6 @@
+echo "route add -net 192.168.1.0 netmask 255.255.255.0 gw 192.168.2.1 metric 1" > /etc/ppp/ip-up.local
+chmod u+x /etc/ppp/ip-up.local
+
 echo "  Enabling ppp0 ..."
 ~conductor/ConductorDemo/Dissertation/bin/serial_ppp start 192.168.2.2
 echo "  Enabling eth2 ..."

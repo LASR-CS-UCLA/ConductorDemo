@@ -1,4 +1,5 @@
-echo "route add -net 192.168.2.0 netmask 255.255.255.0 gw 192.168.4.1 metric 1" > /etc/ppp/ip-up.local
+echo "route add -net 192.168.1.0 netmask 255.255.255.0 gw 192.168.4.1 metric 1" > /etc/ppp/ip-up.local
+echo "route add -net 192.168.2.0 netmask 255.255.255.0 gw 192.168.4.1 metric 1" >> /etc/ppp/ip-up.local
 echo "route add -net 192.168.3.0 netmask 255.255.255.0 gw 192.168.4.1 metric 1" >> /etc/ppp/ip-up.local
 chmod u+x /etc/ppp/ip-up.local
 

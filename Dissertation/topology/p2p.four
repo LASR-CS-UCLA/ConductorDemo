@@ -5,3 +5,4 @@ echo "  Enabling ppp0 ..."
 
 echo "  Setting up routes ..."
 route add -net 192.168.2.0 netmask 255.255.255.0 gw 192.168.3.1 metric 1
+route add -net 192.168.1.0 netmask 255.255.255.0 gw 192.168.3.1 metric 1
