@@ -18,4 +18,4 @@ NumEntries=4
 3.LocalNode=192.168.1.1/32
 3.NextNode=192.168.3.2/32
 3.LocalInterface=0.0.0.0/0
-3.File=config/LinkInfo.wavelan-modem-interent
+3.File=config/LinkInfo.wavelan-modem-internet
