@@ -10,6 +10,7 @@ fi
 
 if [ -z "$2" ]; then
 	FILENAME=${PATH_TO_NODEINFO}/NodeInfo.$1
+	/etc/rc.d/init.d/conductor restart
 else 
 	FILENAME=${PATH_TO_NODEINFO}/NodeInfo.$1.$2
 	/etc/rc.d/init.d/conductor restart
