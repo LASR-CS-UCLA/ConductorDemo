@@ -1,0 +1,8 @@
++ FMG.Conductor.extensions.security.adaptors.EncryptAdaptor
++ FMG.Conductor.extensions.security.adaptors.DecryptAdaptor
++ FMG.Conductor.extensions.security.adaptors.EncryptAdaptor
++ FMG.Conductor.extensions.security.adaptors.DecryptAdaptor
+- FMG.Conductor.extensions.security.adaptors.DecryptAdaptor
+- FMG.Conductor.extensions.security.adaptors.EncryptAdaptor
+- FMG.Conductor.extensions.security.adaptors.DecryptAdaptor FMG.Conductor.extensions.osdi.adaptors.WebPrioritizer
+- FMG.Conductor.extensions.security.adaptors.EncryptAdaptor

@@ -1,0 +1,54 @@
+#!/bin/sh
+
+#   HOST1 ----- HOST2 ----- HOST3 ----- HOST4 ----- HOST 5
+#         0   0       1   0       1   0       1     0
+
+HOST1=yeager
+HOST2=chester
+HOST3=armstrong
+HOST4=polo
+# for a 4 host experiment, leave host 5 blank!
+HOST5=crank
+
+echo "1" > /proc/sys/net/ipv4/ip_forward
+
+hostname=`hostname`
+
+if [ "$hostname" = "$HOST1" ]; then
+   route add $HOST2 dev eth0   # for paranoia
+   route add $HOST3 gw $HOST2
+   route add $HOST4 gw $HOST2
+   if [ ! -z "$HOST5" ]; then
+      route add $HOST5 gw $HOST2
+   fi
+elif [ "$hostname" = "$HOST2" ]; then
+   route add $HOST1 dev eth0   # for paranoia
+   route add $HOST3 dev eth1
+   route add $HOST4 gw $HOST3
+   if [ ! -z "$HOST5" ]; then
+      route add $HOST5 gw $HOST3
+   fi
+elif [ "$hostname" = "$HOST3" ]; then
+   route add $HOST2 dev eth0   # for paranoia
+   route add $HOST4 dev eth1
+   route add $HOST1 gw $HOST2
+   if [ ! -z "$HOST5" ]; then
+      route add $HOST5 gw $HOST4
+   fi
+elif [ "$hostname" = "$HOST4" ]; then
+   if [ -z "$HOST5" ]; then
+      route add $HOST3 dev eth0   # for paranoia
+      route add $HOST1 gw $HOST3
+      route add $HOST2 gw $HOST3
+   else
+      route add $HOST5 dev eth1
+      route add $HOST3 dev eth0   # for paranoia
+      route add $HOST1 gw $HOST3
+      route add $HOST2 gw $HOST3
+   fi
+elif [ "$hostname" = "$HOST5" ]; then
+   route add $HOST4 dev eth0   # for paranoia
+   route add $HOST1 gw $HOST4
+   route add $HOST2 gw $HOST4
+   route add $HOST3 gw $HOST4
+fi

@@ -1,0 +1,5 @@
+These cases were fetched during April 2000.
+
+The easy way to get them is to use httpspy to watch the request parts
+of the http traffic while fetching a web page, run the output through
+"getit" and run the resulting commands.

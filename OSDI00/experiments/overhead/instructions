@@ -1,0 +1,89 @@
+The goal here is to measure the overheads of Conductor in terms of latency
+and throughput under various conditions.  We want to know what happens
+over several nodes, what happens when adaptors are deployed and what happens
+when reliability is disabled.
+
+The "application" code used for these measurements is in
+Conductor/Measure.  The "pingpong" program measures latency by sending
+one byte from the client to the server and back.  It includes a warmup
+period and a bunch of measurements.  The "pumper" program measures
+throughput by sending one byte and then sending a bunch of bytes.  The
+time between the first byte and the last byte is measured at the
+server end.
+
+To run the pingpong program, first start the server process on the server
+	pingpong -s <port>
+Then run the client
+	pingpong -c <server> <port>
+The results will come up on the client end.  Be sure to redirect to a file
+or the results will be affected!  The server does NOT need to be restarted
+between runs of the client.
+
+The pumper program is run in the same manner except that the results are
+reported on the server side.  You may be best off letting the results appear
+on the screen and cutting and pasting ... otherwise you may end up starting
+a new run before the previous one is finished.  You only get one result per
+run ... if you want to script it, make sure you put sufficient sleep time
+in between to make sure the server is finished receiving before you start
+another run.
+
+I'm not entirely sure how many runs to make.  It's probably worth making
+about three runs of the pingpong program, since it's very fast.  The other
+one is slower.  Get some initial results and then check with Andy to see
+how many runs he thinks he will need for statistical accuracy.
+
+Part 0:  No Conductor
+
+	Set up the hardware in a chain:
+
+	Node 1 ---- Node 2 ---- Node 3 ---- Node 4 --- Node 5
+
+	Nodes 2-4 should have two ethernet interfaces and each ethernet link
+	should be physically independent.  Ethernets should be 10Mb (use
+	one 10Mb card per link to force this)!
+
+	Do not run Conductor.
+
+	Measure throughput and latency from 1 to 2, 1 to 3, 1 to 4,
+	and 1 to 5.
+
+	You should see about 400 microseconds latency and about 825 KB/sec
+	throughput.
+
+Part 1:  Conductor, no adaptors
+
+	Same hardware setup as above.
+
+	Run Conductor on all nodes with Conductor.properties.part1+2
+	and adaptors.cfg.none.
+
+	IMPORTANT: after starting Conductor, be sure to warm it up by running
+	one experiment and throwing away the results.
+
+	Measure as above.
+
+	You should see about 1200 microseconds of latency and about 810
+	KB/sec throughput.
+
+Part 2:  Conductor, null adaptors
+
+	Same as above, but run with ONLY TWO NODES.  Use 
+	Condutor.properties.part1+2.
+
+	Run the throughput and latency experiments with each of
+	adaptors.cfg.null1, adaptors.cfg.null2, ..., adaptors.cfg.null5
+
+	The results should vary only slightly from part 1.
+
+Part 3:  Conductor, no reliability
+
+	Same as part 1 (!), but use Conductor.properties.part3
+
+	The results should be similar to part 1.
+
+	If you're short on time, you can just run this once, with two
+	nodes.  If we have lots of time, run with a variable number
+	of nodes, up to 5.
+
+	Note: I've not run with this configuration in a while, so it may not
+	work ... let me know!

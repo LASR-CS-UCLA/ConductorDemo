@@ -1,0 +1,484 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+<!-- Server 3 -->
+<!-- browser.asp v 1.1 -->
+
+
+<html>
+<head>
+
+<!-- Copyright ©2000 TV Guide Online Inc. - All Rights Reserved -->
+
+<meta name="description" content="from TV Guide Online">
+<meta name="keywords" content="tv guide, tv listings, tv schedules, tv lineups, channel listings, channel lineups, channel schedules, ppv, ppv on now, ppv this week, premium channels, basic cable movies, search listings, video, sports listings, ppv movies ppv listings, video clips, real player, netshow, TV Guide Online, 1999, 2000, cable, tv, magazine, website, web, listings, family, soaps, soap operas, kids, teens, aol">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+<script language="javascript">
+//<!--
+function mouseOver(strText)
+{
+	window.status = strText;
+	return true;
+}
+function mouseOut()
+{
+	window.status = '';
+	return true;
+}
+function popup(url, name, height, width, scrollbars)
+{
+	var popwin;
+	var opts = "toolbar=no,status=no,location=no,menubar=no,resizable=no";
+	opts += ",height=" + height + ",width=" + width + ",scrollbars=" + scrollbars;
+	
+	popwin = window.open("", name, opts);
+	
+	popwin.focus();
+	
+	popwin.location = url;
+	
+}
+
+
+function verifyEmail(email)
+{
+	if(email.length > 7)
+	{
+		var at = email.indexOf("@");	
+		if((at > 1) && (at==email.lastIndexOf("@")))
+		{
+			var dot = email.lastIndexOf(".");
+			if ((dot>4) && ((dot-at)>2) && ((email.length-dot)>2))
+			{
+				return true; // valid!
+			}
+		}		
+	}
+	return false;
+}
+//-->
+</script>
+
+
+<title>TV Guide Online</title>
+<!--
+<script language="javascript">
+// public script area
+</script>
+--><style type="text/css">
+BODY
+{
+    FONT-FAMILY: arial, helvetica, sans;
+    FONT-SIZE: 12px
+}
+.tvgdate
+{
+    FONT-FAMILY: arial, helvetica, sans;
+    FONT-SIZE: 11px;
+    FONT-WEIGHT: bold;
+    LINE-HEIGHT: 30px;
+    TEXT-ALIGN: left
+}
+TD
+{
+    FONT-FAMILY: arial, helvetica, sans;
+    FONT-SIZE: 12px;
+    TEXT-DECORATION: none
+}
+A
+{
+    FONT-SIZE: 12px;
+    TEXT-DECORATION: underline
+}
+.smalltext
+{
+    FONT-SIZE: 10px
+}
+.photocredit
+{
+    FONT-FAMILY: arial, helvetica, sans;
+    FONT-SIZE: 10px;
+    LINE-HEIGHT: 12px;
+    TEXT-ALIGN: center
+}
+A
+{
+    TEXT-DECORATION: underline
+}
+.headline
+{
+    FONT-FAMILY: Arial, helvetica, sans;
+    FONT-SIZE: 16px;
+    FONT-WEIGHT: bold
+}
+
+</style>
+
+</head>
+
+
+
+<body marginheight=0 marginwidth=0 leftmargin=0 rightmargin=0 topmargin=0 bottommargin=0 
+background="/include/template/images/bkgnd/front.gif" bgcolor="#FCF9F9"
+text="#000000" alink="#FF0000" vlink="" link="">
+
+<basefont face="arial,helvetica,sans" size=2>
+<a name=top></a>
+
+<table width=132 height="100%" align=left valign=top border=0 cellpadding=0 cellspacing=0>
+	<tr><td valign=top align=left height=100%><!-- navbar.asp -->
+
+<a href="/"><img border="0" src="/include/template/images/logo/logo_3.gif"></a>
+
+
+<table cellpadding="0" cellspacing="0" border="0" width="132" align="left">
+	<tr>
+		<td valign="center" height="50" align="left"><span class="tvgdate">&nbsp;&nbsp;
+		<font color="#000000" style="font-family:arial,helvetica,sans;font-size:11px;font-weight:bold;"><b><nobr>April&nbsp;18,&nbsp;2000</nobr></b></font></span></td>
+	</tr>
+	<tr>
+		<td valign="top"><img border="0" src="/include/navbar/images/front.gif" usemap="#sidenavmap"></td>
+	</tr>
+	
+	
+	<tr>
+		<td valign="top"><img border="0" src="/include/navbar/images/frontstore.gif" usemap="#storemap"></td>
+	</tr>
+	<map NAME="storemap">
+		<area SHAPE="RECT" COORDS="0,1,101,16" HREF="/store" ALT="TV Guide Store" OnMouseOut="window.status=''; return true" OnMouseOver="window.status='TV Guide Store'; return true">
+	</map>
+	
+	<tr>
+		<td valign="top"><br><img border="0" src="/include/navbar/images/related.gif" usemap="#relatedmap" WIDTH="132" HEIGHT="100"></td>
+		<map NAME="relatedmap">
+			<area SHAPE="RECT" COORDS="0,24,111,41" HREF="http://www.tvguideinc.com/" ALT="TV Guide Inc." OnMouseOut="window.status=''; return true" OnMouseOver="window.status='TV Guide Inc.'; return true">
+			<area SHAPE="RECT" COORDS="0,59,111,76" HREF="http://www.tvgnetwork.com" ALT="TVG Network" OnMouseOut="window.status=''; return true" OnMouseOver="window.status='TVG Network'; return true">
+			<area SHAPE="RECT" COORDS="0,42,111,58" HREF="http://www.celebdish.com/" ALT="Celebrity Dish" OnMouseOut="window.status=''; return true" OnMouseOver="window.status='TV Guide Inc.'; return true">
+			<area SHAPE="RECT" COORDS="0,77,111,93" href="http://tvguide.digitalcity.com/incoming.dci?area=entertainment&amp;brand=tvguide&amp;zip=" target="_new" ALT="Local City Guide" OnMouseOut="window.status=''; return true" OnMouseOver="window.status='Local City Guide'; return true">
+		</map>		
+	</tr>
+	
+	<tr>
+		<td valign="top"><br><img border="0" src="/images/advertisement.gif" WIDTH="117" HEIGHT="21"></td>
+	</tr>
+	
+	<tr>
+		<td align="top" align="center"><center><br><a href="http://ads.web.aol.com/link/7014684/63297/tvg" target=_top><img 
+src="http://ads.web.aol.com/image/7014684/63297/tvg" width=120 height=60 border=0 hspace=0 vspace=0></a><br><img src="/images/common/space.gif" width="132" height="8" border="0"><br><a href="http://ads.web.aol.com/link/7014685/63297/tvg" target=_top><img 
+src="http://ads.web.aol.com/image/7014685/63297/tvg" width=120 height=60 border=0 hspace=0 vspace=0></a></center></td>
+	</tr>
+	
+	<tr>
+		<td><!-- public navbar insert -->
+
+
+</td>
+	</tr>
+	
+</table>
+
+	<MAP NAME="sidenavmap">
+  <AREA SHAPE=RECT COORDS="0,0,108,15" HREF="/listings/"  ALT="TV Listings"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='TV Listings'; return true">
+  <AREA SHAPE=RECT COORDS="0,17,108,32" HREF="/tv/"  ALT="Todays TV"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Todays TV'; return true">
+  <AREA SHAPE=RECT COORDS="0,34,108,49" HREF="/newsgossip/"  ALT="News & Gossip"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='News & Gossip'; return true">
+  <AREA SHAPE=RECT COORDS="0,51,108,66" HREF="/movies/"  ALT="Movies"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Movies'; return true">
+  <AREA SHAPE=RECT COORDS="0,68,108,83" HREF="/features/"  ALT="Features"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Features'; return true">
+  <AREA SHAPE=RECT COORDS="0,85,108,100" HREF="/soaps/"  ALT="Soaps"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Soaps'; return true">
+  <AREA SHAPE=RECT COORDS="0,102,108,117" HREF="/games/"  ALT="Fun & Games"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Fun & Games'; return true">
+  <AREA SHAPE=RECT COORDS="0,119,108,134" HREF="/ask/"  ALT="Ask The Experts"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Ask The Experts'; return true">
+  <AREA SHAPE=RECT COORDS="0,136,108,151" HREF="/family/"  ALT="Family TV"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Family TV'; return true">
+  <AREA SHAPE=RECT COORDS="0,153,108,168" HREF="/live/"  ALT="Live Events"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Live Events'; return true">
+  <AREA SHAPE=RECT COORDS="0,170,108,185" HREF="/magazine/"  ALT="TV Guide Magazine"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='TV Guide Magazine'; return true">
+  <AREA SHAPE=RECT COORDS="0,187,108,202" HREF="/channel/"  ALT="TV Guide Channel"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='TV Guide Channel'; return true">
+</MAP>
+</td></tr>
+</table>
+
+<table align=left valign=top width=468 cellpadding=0 cellspacing=0 border=0>
+	<tr>
+		<td colspan=2 valign=top><table width="468" border="0" cellpadding="0" cellspacing="0" valign="top">
+	<tr>
+		<td valign="top" align="left">
+			<table border="0" cellpadding="0" cellspacing="0" width="367">
+				<tr>
+					<td valign="top" width="7"><img src="/images/left.gif" height="15" width="7"></td>
+					<td valign="top" height="15" width="353">
+						<table border="0" cellpadding="0" cellspacing="0">
+							<tr><td><nobr>
+<applet code="mflip.class" codebase="include/applets/ticker/" height="14" width="353">
+
+<param name="Notice" value="Message Flipper, Copyright (c) 1998, OpenCube Inc.">
+
+<param name="bgcolor" value="0,0,0">
+<param name="pausetime" value="3000">
+<param name="scrolldelay" value="35">
+<param name="startshowing" value="true">
+<param name="yoffset" value="-1">
+<param name="jumpsize" value="1">
+
+<param name="hlunderline" value="true">
+
+<param name="onsbtext" value="TV Guide Online">
+<param name="offsbtext" value="TV Guide Online">
+
+<param name="bordercolor" value="#666666">
+<param name="borderhlcolor" value="#666666">
+<param name="bordersize" value="0">
+
+<param name="hdbgcolor" value="#DBCFCF">
+<param name="hdfont" value="Helvetica, bold, 11">
+<param name="hdhlcolor" value="0,0,0">
+
+<param name="hdtextcolor" value="#666666">
+<param name="hdunderline" value="false">
+<param name="hdmargin" value="7">
+
+<param name="heading0" value="News & Gossip:">
+<param name="heading1" value="Fun & Games:">
+<param name="heading2" value="Features:">
+<param name="heading3" value="Live Events:">
+<param name="heading4" value="Channel:">
+<param name="heading5" value="Robins Report:">
+<param name="heading6" value="Ask the Experts:">
+<param name="heading7" value="Today's Movie Picks:">
+<param name="heading8" value="Today's Family TV:">
+
+<param name="msgbgcolor" value="#DBCFCF">
+
+<param name="msgtextcolor" value="0,0,0">
+
+<param name="msghlcolor" value="204,0,0">
+<param name="msgfont" value="Helvetica, plain, 11">
+<param name="msgunderline" value="false">
+
+<param name="msg0-0" value="Anne Heche Leaps Lesbian Hurdles">
+<param name="msgdesturl0-0" value="http://www.tvguide.com/newsgossip">
+<param name="msg0-1" value="Cindy Crawford Hits the Mother Lode">
+<param name="msgdesturl0-1" value="http://www.tvguide.com/newsgossip">
+
+<param name="msgloadwhere0-2" value="_blank">
+
+<param name="msg1-0" value="Tackle Our TV Sleuths FotoFlip">
+<param name="msgdesturl1-0" value="http://www.tvguide.com/games/">
+<param name="msg1-1" value="Horoscopes, Crossword, Trivia Quiz">
+<param name="msgdesturl1-1" value="http://www.tvguide.com/games/">
+
+<param name="msg2-0" value="Go on Location With New York Movies">
+<param name="msgdesturl2-0" value="http://www.tvguide.com/features/">
+
+
+<param name="msg3-0" value="Monty Python's Eric Idle, Thu., 8&nbsp;pm/ET">
+<param name="msgdesturl3-0" value="http://www.tvguide.com/live">
+<param name="msg3-1" value="Billy Campbell, James Marsters, Chad Lowe">
+<param name="msgdesturl3-1" value="http://www.tvguide.com/live">
+
+
+
+<param name="msg4-0" value="Video Clips of Kyra Sedgwick, Craig Kilborn">
+<param name="msgdesturl4-0" value="http://www.tvguide.com/channel/">
+
+<param name="msg5-0" value="How Much Did The Sopranos Help HBO?">
+<param name="msgdesturl5-0" value="http://www.tvguide.com/magazine/">
+
+<param name="msg6-0" value="Will Patrick Stewart Make a Trek Movie?">
+<param name="msgdesturl6-0" value="http://www.tvguide.com/movies/flickchick/">
+<param name="msg6-1" value="What Kind of Bike Did the Fonz Ride?">
+<param name="msgdesturl6-1" value="http://www.tvguide.com/tv/televisionary/">
+<param name="msg6-2" value="Did B&B's Amber Appear on Full House?">
+<param name="msgdesturl6-2" value="http://www.tvguide.com/soaps/ask/">
+
+<param name="msg7-0" value="Superfly, Laura, Norma Rae">
+<param name="msgdesturl7-0" value="http://www.tvguide.com/movies/ontv/">
+
+<param name="msg8-0" value="Happily Ever After, Prince of Egypt">
+<param name="msgdesturl8-0" value="http://www.tvguide.com/family/">
+
+
+</applet></nobr></td></tr>
+							<tr><td><img src="/images/shadow.gif" WIDTH="353" HEIGHT="1"></td></tr>
+						</table>
+					</td>
+					<td valign="top" width="7"><img src="/images/right.gif" height="15" width="7"></td>
+				</tr>
+			</table>		
+		</td>
+		<td valign="top" align="right"><img src="/include/template/images/search/front.gif" border="0" usemap="#searchmap"></td>
+	</tr>	
+</table>
+<map NAME="searchmap">
+	<area SHAPE="RECT" COORDS="3,1,62,13" HREF="javascript:popup('/Listings/search/MultiSearchPopup.asp', 'search', 180, 446, 'no')" ALT OnMouseOut="window.status=''; return true" OnMouseOver="window.status=''; return true">
+</map>
+
+</td>
+	</tr>
+	<tr>
+		<td width=13><img src="/images/common/space.gif" border=0 width=13></td>
+		<td width=455 valign=top align=left>
+
+<!-- ============================================================================================================================ -->								
+
+
+<table cellpadding="0" cellspacing="0" border="0" height="13"><tr><td></td></tr></table>
+
+
+<table cellpadding="0" cellspacing="0" border="0" width="468">
+	<tr>
+	<td>	
+
+<table cellpadding="0" cellspacing="0" border="0" width="250">
+	<tr>
+	
+		<!-- left column -->
+		<td valign="top" width="250">
+			<!-- MAIN FEATURE TABLE -->
+			<table cellpadding="0" cellspacing="0" border="0">
+				<tr><td valign="top"><a href="/games/yst/"><img src="images/000418main.jpg" border="0"></a>
+				</td></tr>
+				<tr><td valign="top"><center><a href="/games/yst/"><img src="images/000418head.gif" border="0"></a></center>
+This week: <i>Ally McBeal</i>'s <b>Calista Flockhart</b> and <b>Courtney Thorne-Smith </b> match up. Weigh the evidence and decide!
+			</table>
+		</td>
+		
+		</tr>
+		
+		<tr>
+		
+			<td><br>
+		
+			<!-- SUB-FEATURE TABLE -->
+			<table cellpadding="0" cellspacing="0" border="0">
+				<tr>
+					<td valign="top" rowspan="2"><img src="images/lframe.gif" border="0" WIDTH="9" HEIGHT="85"><a href="/tv/"><img src="images/000418main2.jpg" border="0"></a></td>
+					<!-- END FEATURE IMAGE CELL -->
+					<td valign="top" align="left">
+					
+				<table width="159" cellpadding="0" cellspacing="0" border="0">
+					<tr>
+						<td colspan="2"><a href="/tv/"><img src="images/hd2_tv.gif" border="0" WIDTH="159" HEIGHT="19"></a></td></tr>								
+					<tr>
+						<td><img src="images/common/space.gif" width="5"></td>				
+						 <td>Atlanta Braves pitcher <b>John Rocker</b> ends his suspension with a possible prime-time relief spot.</td>
+
+				</tr></table></td></tr>
+				
+				<tr>
+					<td colspan="3">
+						<table cellpadding="0" cellspacing="0" border="0">
+							<td width="20"> </td>
+							<!-- FEATURE TEXT CELL -->
+							
+							<!-- END FEATURE TEXT CELL -->
+						</table>
+					</td>
+				</tr>
+			</table>
+			<!-- END SUB-FEATURE TABLE -->
+			
+		</td></tr></table>	
+			
+			
+	</td>		
+		<!-- spacer column -->
+		<td valign="top" width="13">
+		</td>
+		
+		<!-- right column -->
+		<td valign="top" width="192">
+			<table cellpadding="0" cellspacing="0" border="0" width="178" align="right">
+				<tr>
+					
+					<td valign="top"><a href="/newsgossip/"><img src="images/000418side1.jpg" border="0" align="right"><img src="images/newsgossip.gif" border="0"></a><br>
+				<b>Ben Stiller</b> measures up to <b>Jenna Elfman</b>. Plus: <b>Anne Heche</b> and more</td>
+			
+				</tr>
+				
+				<tr><td valign="top" colspan="3" height="17"></td></tr>
+				<tr>
+					<td valign="top"><a href="/tv/televisionary/"><img src="images/000418side2.jpg" border="0" align="right"><img src="images/asktelevisionary.gif" border="0"></a><br>Who hid in <i>Get Smart'</i>s mailbox? We deliver the answer.</td>
+				</tr>
+				<tr>
+					<td valign="top" colspan="3"></td>
+				</tr>
+					
+				<tr><td valign="top" colspan="3" height="17"></td></tr>
+				<tr>
+					<td valign="top"><a href="/live/"><img src="images/000418side3.jpg" border="0"  align="right"><img src="images/live.gif" border="0"></a><br>Spend some time with author and TV host <b>Maria Shriver</b> tonight, 7&nbsp;pm/ET.
+</td>
+				</tr>
+				<tr>
+					<td valign="top" colspan="3"></td>
+				</tr>
+				
+			
+			
+				<tr><td valign="top" colspan="3" height="17"></td></tr>
+				<tr>
+					<td valign="top"><a href="javascript:popup('votepopup.asp', 'frontvote', 270, 600, 'no')"><img src="images/000418side4.jpg" border="0" align="right"><img src="images/poll.gif" border="0"></a><br>
+					Should the networks give new shows such as <i>Wonderland</i> more of a chance?</td></tr>
+					<Tr><Td>
+				<Br><a href="javascript:popup('votepopup.asp', 'frontvote', 270, 600, 'no')"><img src="images/vote.gif" border="0"></a></td></tr>
+				<tr>
+					<td valign="top" colspan="3"></td>
+				</tr>
+				
+
+					
+			</table>
+		</td>
+		<!-- end right column -->
+		
+	</tr>
+	
+	<!-- spacer row -->
+
+</table>
+
+<!-- ============================================================================================================================ -->								
+		
+		<br>
+		<!-- FRONT PAGE AD INSERT POINT -->
+
+<a href="http://ads.web.aol.com/link/7014683/63297/tvg" target=_top><img 
+src="http://ads.web.aol.com/image/7014683/63297/tvg" width=468 height=60 border=0 hspace=0 vspace=0></a>
+		<br><br>
+		
+<center><img src="/include/navbar/images/bottomlite.gif" border="0" usemap="#bottomnavmap"></center>
+	
+<br>
+<center>
+<div class="photocredit">Photo Credits: Calista Flockhart courtesy Fox, Ben Stiller courtesy Touchstone Pictures/Spyglass Entertainment, Don Adams by Foto Fantasies, Maria Shriver courtesy Warner Books, Linda Forbes courtesy ABC, John Rocker by AP/Wide World Photos</div>
+</center>
+<map name="bottomnavmap">
+	<AREA SHAPE=RECT COORDS="0,7,56,17" HREF="/about/advertise.asp"  ALT="Advertise"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Advertise'; return true">
+	<AREA SHAPE=RECT COORDS="0,19,47,31" HREF="/about/privacy.asp"  ALT="Privacy"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Privacy'; return true">
+	<AREA SHAPE=RECT COORDS="48,19,132,31" HREF="/about/legalnotice.asp"  ALT="Legal Notices"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Legal Notices'; return true">
+	<AREA SHAPE=RECT COORDS="57,7,129,17" HREF="/about/contact.asp"  ALT="Contact Us"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Contact Us'; return true">
+	<AREA SHAPE=RECT COORDS="130,7,202,17" HREF="/about/newsletter.asp"  ALT="Newsletter"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Newsletter'; return true">
+	<AREA SHAPE=RECT COORDS="133,19,243,31" HREF="/magazine/services/"  ALT="Subscriber Services"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Subscriber Services'; return true">
+	<AREA SHAPE=RECT COORDS="203,7,247,17" HREF="/about/faq.asp"  ALT="Frequently Asked Questions"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Frequently Asked Questions'; return true">
+	<AREA SHAPE=RECT COORDS="247,7,344,17" HREF="/about/staff.asp"  ALT="Staff"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Staff'; return true">
+	<AREA SHAPE=RECT COORDS="244,19,344,31" HREF="http://www.tvguideinc.com"  ALT="TV Guide Inc."  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='TV Guide Inc.'; return true">
+	<AREA SHAPE=RECT COORDS="347,1,390,35" HREF="https://subscriptions.tvguide.com/mag_subscribe/subscribe2.asp?promo=1"  ALT="Subscribe"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Subscribe'; return true">
+	<AREA SHAPE=RECT COORDS="395,0,454,38" HREF="https://subscriptions.tvguide.com/mag_subscribe/subscribe2.asp?promo=1"  ALT="Subscribe"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Subscribe'; return true">
+</map>
+		</td>
+	</tr>
+</table>
+
+<map name="bottomnavmap">
+	<AREA SHAPE=RECT COORDS="0,7,56,17" HREF="/about/advertise.asp"  ALT="Advertise"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Advertise'; return true">
+	<AREA SHAPE=RECT COORDS="0,19,47,31" HREF="/about/privacy.asp"  ALT="Privacy"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Privacy'; return true">
+	<AREA SHAPE=RECT COORDS="48,19,132,31" HREF="/about/legalnotice.asp"  ALT="Legal Notices"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Legal Notices'; return true">
+	<AREA SHAPE=RECT COORDS="57,7,129,17" HREF="/about/contact.asp"  ALT="Contact Us"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Contact Us'; return true">
+	<AREA SHAPE=RECT COORDS="130,7,202,17" HREF="/about/newsletter.asp"  ALT="Newsletter"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Newsletter'; return true">
+	<AREA SHAPE=RECT COORDS="133,19,243,31" HREF="/magazine/services/"  ALT="Subscriber Services"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Subscriber Services'; return true">
+	<AREA SHAPE=RECT COORDS="203,7,247,17" HREF="/about/faq.asp"  ALT="Frequently Asked Questions"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Frequently Asked Questions'; return true">
+	<AREA SHAPE=RECT COORDS="247,7,344,17" HREF="/about/staff.asp"  ALT="Staff"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Staff'; return true">
+	<AREA SHAPE=RECT COORDS="244,19,344,31" HREF="http://www.tvguideinc.com"  ALT="TV Guide Inc."  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='TV Guide Inc.'; return true">
+	<AREA SHAPE=RECT COORDS="347,1,390,35" HREF="https://subscriptions.tvguide.com/mag_subscribe/subscribe2.asp?promo=1"  ALT="Subscribe"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Subscribe'; return true">
+	<AREA SHAPE=RECT COORDS="395,0,454,38" HREF="https://subscriptions.tvguide.com/mag_subscribe/subscribe2.asp?promo=1"  ALT="Subscribe"  OnMouseOut="window.status=''; return true"  OnMouseOver="window.status='Subscribe'; return true">
+</map>
+
+</body>
+</html>

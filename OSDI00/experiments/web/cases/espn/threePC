@@ -1,0 +1,124 @@
+
+
+
+<html>
+<head>
+<title>3Play</title>
+<script language="javascript">
+ns4 = (document.layers)? true:false
+ie4 = (document.all)? true:false
+window.moveTo(450,50);
+</script>
+
+
+<script language="javascript">
+function move(tab) {
+page = tab;
+		if(ns4) {
+        document.card.src = page;
+    	} 
+	else if(ie4) {
+        parent.card.document.location = page;
+    	}
+} 
+</script>
+
+
+<script language="javascript">
+infoCards = new Array ("card0", "card1", "card2");
+blankCards = new Array ("blankCard0","blankCard1","blankCard2")
+</script>
+
+<script language="javascript">
+browser = navigator.appName;
+ie = "Microsoft Internet Explorer";
+netscape = "Netscape";
+
+function show(cardName) {
+	if (browser == netscape) {
+		document.card.document.layers[cardName].visibility = 'visible';
+	}
+	else if (browser == ie) {
+		document.all[cardName].style.visibility = 'visible';
+	}
+}
+function hide(cardName) {
+	if (browser == netscape) {
+		document.card.document.layers[cardName].visibility = 'hidden';
+	}
+	else if (browser == ie) {
+	document.all[cardName].style.visibility = 'hidden';
+	}
+}
+function display(cardIndex) {
+	show(infoCards[cardIndex]);
+	hide(blankCards[cardIndex]);
+}
+</script>
+
+<style type=text/css>
+#date  {visibility: visible; padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 4px; left: 4px;}
+#nav {visibility: visible; padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 4px; left: 247px;}
+#box  {visibility: visible; padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 99; left: 8px; width: 225;}
+</style>
+</head>
+
+<BODY bgcolor=ee9900 background="http://espn.go.com/i/3play/tile4.gif" onLoad="window.focus();">
+
+<div id=box>
+<iframe name=card src="/threeplay/popup" width=225 height=400 marginwidth=0 marginheight=0 scrolling=no frameborder=no></iframe>
+</div>
+
+<div id=nav>
+<table border=0 cellpadding=0 cellspacing=0>
+<tr>
+<td align=center><img src="http://espn.go.com/i/3play/spacer.gif" width=94 height=60 border=0 vspace=10></td>
+</tr>
+<tr>
+<td height=20 width=100><SPACER height="20" width="100" type="block"></td>
+</tr>
+<tr>
+<td><center><a href="http://espn.go.com/" target="_thewindow"><img src="http://espn.go.com/i/3play/espnlogo.gif" border=0 vspace=10></a></center></td>
+</tr>
+<tr>
+<td>
+<a href="javascript:move('/threeplay/popup?display=true&time=956017792260');"><img src="http://espn.go.com/i/3play/nav_1_c.gif" border=0 name=today></a><br>
+<a href="javascript:move('/threeplay/howToPlay?time=956017792260');"><img src="http://espn.go.com/i/3play/nav_2_c.gif" border=0 name=play></a><br>
+
+<p>
+<center>
+
+
+<font size="2" face="verdana">
+Today's Prize<br>
+<b>$1,000</b>
+<br>
+Weekly Prize<br>
+<b>$75,000</b>
+</font>
+
+
+
+</center>
+<script language="JavaScript">
+<!-- hide from JavaScript-challenged browsers
+var cachebuster = parseInt(Math.random() * 100000000);
+document.write("<img height=1 width=1 src='http://switch.avenuea.com/action/espn_popup_cachebuster/" + cachebuster + "'>");
+// end hide --> 
+</script>
+</td>
+</tr>
+</table>
+</div>
+
+<div id=date>
+<TABLE border=0 cellpadding=0 cellspacing=0>
+<tr><td><img src="http://espn.go.com/i/3play/header_left1.gif" width=200 height=74 border=0 vspace=5></td><td align=right><a href="http://transfer.go.com/cgi/atransfer.pl?goto=http://www.att.com/callatt/dialdown.html&name=66342&srvc=sz&context=&guid=47E8E432-14C0-11D4-98ED-0090279A2BC1" target="_new"><img src="http://a8.g.akamaitech.net/f/8/621/12h/adimages.go.com/ad/sponsors/Att/attx-log0002.gif" width=142 height=74 border="0" alt="1 800 CALL ATT" align=><FONT FACE="verdana,arial,helvetica" SIZE="1"><b></b></font></a></td></tr>
+</table>
+</div>
+
+<layer name=card src="/threeplay/popup?time=956017792260&failed=null" top=114 width=225 left=8 height=400></layer>
+
+
+</body>
+</html>

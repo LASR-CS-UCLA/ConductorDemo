@@ -1,0 +1,13 @@
+
+
+<html><head>
+<script language=JavaScript>
+browser = navigator.appName;
+ie = "Microsoft Internet Explorer";
+if (browser == ie) {
+    document.write('<link rel=stylesheet type="text/css" href="/insertfiles/css/main_index.css">');
+}
+</script>
+</head><body bgcolor=#FFFFFF link=#1841B5 vlink=#958765>
+<font class=PLINKScopy>ESPN RADIO: <a href="http://x.go.com/cgi/x.pl?name=4157&SOURCE=4157&srvc=sz&goto=http://espn.go.com/liveradiotv/gamenight.html" target="_top">GameNight</a><a href="http://apps.espn.go.com/cgi/premium/playrbn.pl?swave/espn/live/gamenight.ra%3fswave/espn/demand/next.rm%3fswave/espn/demand/gamenight.ra"><img src="/i/als.gif" width=39 height=7 border="0"></a>&nbsp;<a href="http://apps.espn.go.com/cgi/premium/playrbn.pl?swave/espn/live/gamenight.ra%3fswave/espn/demand/next.rm%3fswave/espn/demand/gamenight.ra"><img src="/i/in.gif" width=12 height=12 border="0"></a></font><br>
+</body></html>

@@ -1,0 +1,157 @@
+
+<html>
+<head>
+<title>3Play</title>
+<script language="javascript">
+infoCards = new Array ("card0", "card1", "card2");
+blankCards = new Array ("blankCard0","blankCard1","blankCard2")
+</script>
+<script language="JavaScript">
+<!--//
+function fetch(url) {
+    window.parent.opener.location = url;
+}
+if (window.focus) {
+	self.focus();
+}
+browser = navigator.appName;
+ie = "Microsoft Internet Explorer";
+netscape = "Netscape";
+
+function show(cardName) {
+	if (browser == netscape) {
+		document.card.document.layers[cardName].visibility = 'visible';
+	}
+	else if (browser == ie) {
+		document.all[cardName].style.visibility = 'visible';
+	}
+}
+function hide(cardName) {
+	if (browser == netscape) {
+		document.card.document.layers[cardName].visibility = 'hidden';
+	}
+	else if (browser == ie) {
+	document.all[cardName].style.visibility = 'hidden';
+	}
+}
+function display(cardIndex) {
+	show(infoCards[cardIndex]);
+	hide(blankCards[cardIndex]);
+}
+//-->
+</script>
+<style type=text/css>
+#date  {visibility: visible;padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 4px; left: 2px;}
+#prize {visibility: visible;padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 2px; left: 5px;}
+#blankCard0 {visibility: hidden;padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 22px; left: 5px;}
+#card0  {visibility: visible;padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 22px; left: 5px; }
+#blankCard1  {visibility: hidden;padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 116px; left: 5px;}
+#card1  {visibility: visible;padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 116px; left: 5px;}
+#blankCard2{visibility: hidden;padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top:210px; left: 5px;}
+#card2{visibility: visible;padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 210px; left: 5px;}
+#link  {visibility: visible;padding: 0px; border-width: 0px; border-style: none; margin: 0px; position: absolute; top: 310px; left: 10px;}
+.bod		{color: #000000;					
+				font-weight: normal;
+				font-size: 8pt;
+				font-family: Verdana, Arial}
+.bod2		{color: #000000;					
+				font-weight: normal;
+				font-size: 8.5pt;
+				font-family: Verdana, Arial}				
+</style>
+
+</head>
+
+<BODY bgcolor=ee9900 background="http://espn.go.com/i/3play//tile4.gif">
+<div id=prize>
+<span class=bod>
+April 17, 2000
+
+</span>
+</div>
+
+<div id=blankCard0>
+<TABLE border=0 cellpadding=0 cellspacing=0>
+<tr>
+<td valign=top width=65><A href="javascript:display(0);" onmouseout="window.status=''; return true" onmouseover="window.status='card one';return true"><img src="http://espn.go.com/i/3play//blank.gif" border=0></a></TD><td valign=top width=8><SPACER height="1" width="8" type="block"></td><td width=175><font face="verdana,Arial,Helvetica,sans-serif" size="1"><b>SAMPLE CARD</b><br><A href="javascript:display(0);" onmouseout="window.status=''; return true" onmouseover="window.status='card one';return true"><b>show me the first card</b></a><br>v. Oakland<br>K = 55 pts <br>Win = 425 pts </font></TD>
+</tr>
+</table>
+</div>
+
+<div id=card0>
+<TABLE border=0 cellpadding=0 cellspacing=0>
+<tr>
+<td valign=top width=65><img src="http://espn.go.com/i/mlb/profiles/players/4639.jpg" border=0></TD><td valign=top width=8><SPACER height="1" width="8" type="block"></td><td width=175><font face="verdana,Arial,Helvetica,sans-serif" size="1"><b>SAMPLE CARD</b><br><b>Jeff Fassero</b><br><a href="http://espn.go.com/mlb/2000/20000417/preview/oakbos.html" target="_thewindow">v. Oakland</a><br>K = 55 pts <br>Win = 425 pts </font></TD>
+</tr>
+</table>
+</div>
+
+<div id=blankCard1>
+<TABLE border=0 cellpadding=0 cellspacing=0>
+<tr>
+<td valign=top width=65><A href="javascript:display(1);" onmouseout="window.status=''; return true" onmouseover="window.status='card two';return true"><img src="http://espn.go.com/i/3play//blank.gif" border=0></a></TD><td valign=top width=8><SPACER height="1" width="8" type="block"></td><td width=175><font face="verdana,Arial,Helvetica,sans-serif" size="1"><b>SAMPLE CARD</b><br><A href="javascript:display(1);" onmouseout="window.status=''; return true" onmouseover="window.status='card two';return true"><b>show me the second card</b></a><br>v. Vancouver<br>Rebound = 25 pts <br>FT Made = 50 pts </font></TD>
+</tr>
+</table>
+</div>
+
+<div id=card1>
+<TABLE border=0 cellpadding=0 cellspacing=0>
+<tr>
+<td valign=top width=65><img src="http://espn.go.com/i/nba/profiles/players/0288.jpg" border=0></TD><td valign=top width=8><SPACER height="1" width="8" type="block"></td><td width=175><font face="verdana,Arial,Helvetica,sans-serif" size="1"><b>SAMPLE CARD</b><br><b>David Robinson</b><br><a href="http://espn.go.com/nba/2000/20000417/preview/vansas.html" target="_thewindow">v. Vancouver</a><br>Rebound = 25 pts <br>FT Made = 50 pts </font></TD>
+</tr>
+</table>
+</div>
+
+<div id=blankCard2>
+<TABLE border=0 cellpadding=0 cellspacing=0>
+<tr>
+<td valign=top width=65><A href="javascript:display(2);" onmouseout="window.status=''; return true" onmouseover="window.status='card three';return true"><img src="http://espn.go.com/i/3play//blank.gif" border=0></a></TD><td valign=top width=8><SPACER height="1" width="8" type="block"></td><td width=175><font face="verdana,Arial,Helvetica,sans-serif" size="1"><b>SAMPLE CARD</b><br><A href="javascript:display(2);" onmouseout="window.status=''; return true" onmouseover="window.status='card three';return true"><b>show me the third card</b></a><br>v. Oakland<br>Run = 200 pts <br>Walk = 130 pts <br>Hit = 100 pts </font></TD>
+</tr>
+</table>
+</div>
+
+<div id=card2>
+<TABLE border=0 cellpadding=0 cellspacing=0>
+<tr>
+<td valign=top width=65><img src="http://espn.go.com/i/mlb/profiles/players/5706.jpg" border=0></TD><td valign=top width=8><SPACER height="1" width="8" type="block"></td><td width=175><font face="verdana,Arial,Helvetica,sans-serif" size="1"><b>SAMPLE CARD</b><br><b>Nomar Garciaparra</b><br><a href="http://espn.go.com/mlb/2000/20000417/preview/oakbos.html" target="_thewindow">v. Oakland</a><br>Run = 200 pts <br>Walk = 130 pts <br>Hit = 100 pts </font></TD>
+</tr>
+</table>
+</div>
+
+
+<div id=link>
+
+
+<form target=_top name=login method="post" action="https://register.go.com/scripts/GoLogin/Request.dll?LoginSvc">
+<input type="hidden" name="failedAttempts" value="2">
+<input type="hidden" name="failedLocation" value="http://games.espn.go.com/threeplay/threePC?failed=true">
+<input type="hidden" name="aff_code" value="THREEPLAY">
+<input type="hidden" name="appRedirect" value="http://games.espn.go.com/threeplay/threePC?time=956017793010">
+<input type="hidden" name="cookieDomain" value=".go.com">
+<input type="hidden" name="multipleDomains" value="true">
+<table width=225 border=0 cellpadding=0 cellspacing=0>
+<TR>
+<TD valign=top>
+<font face=verdana,Helvetica,sans-serif size=1><b>MEMBER NAME:</b><br>
+<input name="username" type=text size=12></font></td><td width=4><SPACER height="1" width="4" type="block">
+</td>
+<td>
+<font face=verdana,Helvetica,sans-serif size=1><b>PASSWORD:</b><br>
+<input name="password" type="password" size="10" maxlength="20" value=""></font>
+</td>
+</tr>
+</table>
+<TABLE border=0 cellpadding=1 cellspacing=0>
+<tr>
+<td><font size=2 face=verdana,Helvetica,sans-serif size=1><input type="submit" value="Log in"></td><td width=8><SPACER height="1" width="8" type="block"></td>
+<td><font face=verdana,Helvetica,sans-serif size=1>Forgot your <a href="https://register.starwave.go.com/cgi/memberservices/Request.dll?PASSWORDRECOVERY&sc=ESPN" target="_thewindow">account info?</a><br><a href="https://register.starwave.go.com/cgi/wglogin/Request.dll?SIGNUP&sc=THREEPLAY&sc=ESPN&appRedirect=http://espn.go.com/index.html" target="_thewindow">Register</a> for an account.</font></td>
+</tr>
+</table>
+</form>
+
+</div>
+
+
+</body>
+</html>
+

@@ -1,0 +1,22 @@
+#!/usr/local/bin/perl
+$_="start";
+
+while ($_ ne "") {
+   while (<STDIN>) {
+      if (/^GET (.*) HTTP.*/) {
+         $file=$1;
+         goto rest;
+      }
+   }
+
+rest:
+
+   while (<STDIN>) {
+      if (/Host: (.*)/) {
+         printf("wget http://%s%s\n", $1, $file);
+         goto done;
+      }
+   }
+
+done:
+}

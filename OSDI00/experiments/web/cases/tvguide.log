@@ -1,0 +1,454 @@
+Intecepted connection from 127.0.0.1 (4109) to 144.198.225.50 (80)
+GET / HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454
+
+Intecepted connection from 127.0.0.1 (4111) to 144.198.225.50 (80)
+Intecepted connection from 127.0.0.1 (4112) to 144.198.225.50 (80)
+Intecepted connection from 127.0.0.1 (4113) to 144.198.225.50 (80)
+GET /include/template/images/bkgnd/front.gif HTTP/1.0
+If-Modified-Since: Mon, 27 Mar 2000 20:37:45 GMT; length=658
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /include/template/images/logo/logo_3.gif HTTP/1.0
+If-Modified-Since: Wed, 01 Mar 2000 03:01:37 GMT; length=5614
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /include/navbar/images/front.gif HTTP/1.0
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /include/navbar/images/frontstore.gif HTTP/1.0
+If-Modified-Since: Tue, 29 Feb 2000 19:31:29 GMT; length=723
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/advertisement.gif HTTP/1.0
+If-Modified-Since: Mon, 06 Mar 2000 22:10:17 GMT; length=595
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/left.gif HTTP/1.0
+If-Modified-Since: Wed, 01 Mar 2000 07:25:16 GMT; length=171
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/common/space.gif HTTP/1.0
+If-Modified-Since: Sat, 26 Feb 2000 21:55:05 GMT; length=43
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/000418main2.jpg HTTP/1.0
+If-Modified-Since: Mon, 17 Apr 2000 22:30:31 GMT; length=4290
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/000418head.gif HTTP/1.0
+If-Modified-Since: Mon, 17 Apr 2000 22:24:30 GMT; length=1486
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/common/space.gif HTTP/1.0
+If-Modified-Since: Sat, 26 Feb 2000 21:55:05 GMT; length=43
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/newsgossip.gif HTTP/1.0
+If-Modified-Since: Tue, 29 Feb 2000 20:37:35 GMT; length=490
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/asktelevisionary.gif HTTP/1.0
+If-Modified-Since: Mon, 06 Mar 2000 22:50:58 GMT; length=469
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/live.gif HTTP/1.0
+If-Modified-Since: Tue, 29 Feb 2000 20:37:35 GMT; length=401
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/right.gif HTTP/1.0
+If-Modified-Since: Wed, 01 Mar 2000 07:25:15 GMT; length=181
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/000418main.jpg HTTP/1.0
+If-Modified-Since: Tue, 18 Apr 2000 13:48:26 GMT; length=14804
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/000418side1.jpg HTTP/1.0
+If-Modified-Since: Mon, 17 Apr 2000 22:10:44 GMT; length=1401
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/000418side3.jpg HTTP/1.0
+If-Modified-Since: Mon, 17 Apr 2000 22:10:49 GMT; length=1510
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /include/navbar/images/related.gif HTTP/1.0
+If-Modified-Since: Mon, 10 Apr 2000 20:24:24 GMT; length=2403
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /include/navbar/images/bottomlite.gif HTTP/1.0
+If-Modified-Since: Wed, 15 Mar 2000 17:37:38 GMT; length=2050
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /include/template/images/search/front.gif HTTP/1.0
+If-Modified-Since: Tue, 29 Feb 2000 19:32:45 GMT; length=452
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+Intecepted connection from 127.0.0.1 (4117) to 205.188.140.249 (80)
+GET /images/hd2_tv.gif HTTP/1.0
+If-Modified-Since: Mon, 28 Feb 2000 21:04:16 GMT; length=449
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /images/000418side4.jpg HTTP/1.0
+If-Modified-Since: Mon, 17 Apr 2000 22:10:34 GMT; length=1313
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+Intecepted connection from 127.0.0.1 (4119) to 205.188.140.249 (80)
+GET /image/7014685/62924/tvg HTTP/1.0
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: ads.web.aol.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /images/poll.gif HTTP/1.0
+If-Modified-Since: Tue, 29 Feb 2000 20:37:54 GMT; length=444
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+Intecepted connection from 127.0.0.1 (4121) to 205.188.140.249 (80)
+GET /image/7014684/62924/tvg HTTP/1.0
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: ads.web.aol.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /images/vote.gif HTTP/1.0
+If-Modified-Since: Sat, 26 Feb 2000 21:55:02 GMT; length=355
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /image/7014683/62924/tvg HTTP/1.0
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: ads.web.aol.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4123) to 205.188.140.249 (80)
+Intecepted connection from 127.0.0.1 (4124) to 205.188.140.249 (80)
+GET /images/lframe.gif HTTP/1.0
+If-Modified-Since: Sat, 26 Feb 2000 21:54:59 GMT; length=197
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /content/B0/0/iBL1O95LGrmfhtey6QEZXed5_17CpaPb3vA4nkXrnfJRrAUw7En0qLPSHHxDIOhLw3TPqtF6Jec8cXNJprgUPvutpbEjkNbkPwVbyXwBIps$/aol HTTP/1.0
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: ads.web.aol.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /content/B0/0/iBL1O95LGrmfhtey6QEZXed5_17CpaPb3vA4nkXrnfJRrAUw7En0qExQMk-VzMZSFME-z5R89LVlzw4vwzfRN599a50Mz25lRLExDbMn5ak$/aol HTTP/1.0
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: ads.web.aol.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4127) to 205.188.140.249 (80)
+GET /content/B0/0/H7pTL2Luf0_kw3xmlj8W1sns8a9RRNke8_SAqLzKBa5VpxFLEy_QX8GZhNo2MzacBU0TYf-SHTRU_RElFPzeBWUylOMGK6OdLLLhObSBF04$/aol HTTP/1.0
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: ads.web.aol.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /images/shadow.gif HTTP/1.0
+If-Modified-Since: Wed, 01 Mar 2000 07:25:13 GMT; length=50
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+Intecepted connection from 127.0.0.1 (4129) to 144.198.225.50 (80)
+GET /images/000418side2.jpg HTTP/1.0
+If-Modified-Since: Mon, 17 Apr 2000 22:10:48 GMT; length=1465
+Referer: http://www.tvguide.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /include/applets/ticker/mflip.class HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /include/applets/ticker/preskey.class HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /include/applets/ticker/occcolor.class HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+GET /include/applets/ticker/ocfontc.class HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.tvguide.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=95f61283034ea9aa42b5796091fef221; Zip=90293; ServiceID=64454; sid=3; cb=TV00; ASPSESSIONIDGGQQGRVN=KIMOHGDBFOCKKCIKJABACKME
+
+Intecepted connection from 127.0.0.1 (4131) to 205.188.140.249 (80)
+GET /content/B0/0/H7pTL2Luf0_kw3xmlj8W1sns8a9RRNke8_SAqLzKBa5VpxFLEy_QX8GZhNo2MzacBU0TYf-SHTRU_RElFPzeBWUylOMGK6OdLLLhObSBF04$/aol HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: ads.web.aol.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+

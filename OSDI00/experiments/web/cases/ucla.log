@@ -1,0 +1,118 @@
+GET / HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.ucla.edu
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=330c3a0d762012fb4ddbb66c6779732a
+
+Intecepted connection from 127.0.0.1 (4218) to 164.67.80.80 (80)
+Intecepted connection from 127.0.0.1 (4219) to 164.67.80.80 (80)
+Intecepted connection from 127.0.0.1 (4220) to 164.67.80.80 (80)
+GET /home/graphics/spacer.gif HTTP/1.0
+Referer: http://www.ucla.edu/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.ucla.edu
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=330c3a0d762012fb4ddbb66c6779732a
+
+GET /home/graphics/section1.jpg HTTP/1.0
+Referer: http://www.ucla.edu/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.ucla.edu
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=330c3a0d762012fb4ddbb66c6779732a
+
+GET /home/graphics/section2.gif HTTP/1.0
+Referer: http://www.ucla.edu/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.ucla.edu
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=330c3a0d762012fb4ddbb66c6779732a
+
+Intecepted connection from 127.0.0.1 (4224) to 164.67.80.80 (80)
+GET /home/graphics/section3.jpg HTTP/1.0
+Referer: http://www.ucla.edu/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.ucla.edu
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=330c3a0d762012fb4ddbb66c6779732a
+
+Intecepted connection from 127.0.0.1 (4226) to 164.67.80.80 (80)
+GET /home/graphics/section5.gif HTTP/1.0
+Referer: http://www.ucla.edu/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.ucla.edu
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=330c3a0d762012fb4ddbb66c6779732a
+
+Intecepted connection from 127.0.0.1 (4228) to 164.67.80.80 (80)
+Intecepted connection from 127.0.0.1 (4229) to 164.67.80.80 (80)
+GET /home/graphics/section777.jpg HTTP/1.0
+Referer: http://www.ucla.edu/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.ucla.edu
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=330c3a0d762012fb4ddbb66c6779732a
+
+Intecepted connection from 127.0.0.1 (4231) to 164.67.80.80 (80)
+GET /home/graphics/section4copy.jpg HTTP/1.0
+Referer: http://www.ucla.edu/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.ucla.edu
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=330c3a0d762012fb4ddbb66c6779732a
+
+GET /home/graphics/access.gif HTTP/1.0
+Referer: http://www.ucla.edu/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.ucla.edu
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=330c3a0d762012fb4ddbb66c6779732a
+
+Intecepted connection from 127.0.0.1 (4234) to 164.67.80.80 (80)
+GET /home/graphics/section6.jpg HTTP/1.0
+Referer: http://www.ucla.edu/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.ucla.edu
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: SITESERVER=ID=330c3a0d762012fb4ddbb66c6779732a
+

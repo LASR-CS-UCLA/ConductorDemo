@@ -1,0 +1,629 @@
+yeager:/home/yarvis/Conductor/Measure 10> sudo ./httpspy -l 80
+Configuring IPcept to intercept port 80
+Waiting for connections
+Intecepted connection from 127.0.0.1 (4865) to 204.202.136.31 (80)
+GET / HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.espn.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4867) to 204.202.129.230 (80)
+GET / HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+Intecepted connection from 127.0.0.1 (4869) to 204.202.129.230 (80)
+GET /insertfiles/css/main_index.js HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+GET /insertfiles/css/main_index_nn.css HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+Intecepted connection from 127.0.0.1 (4871) to 24.130.30.70 (80)
+Intecepted connection from 127.0.0.1 (4873) to 24.130.30.70 (80)
+Intecepted connection from 127.0.0.1 (4875) to 24.130.30.70 (80)
+GET /7/12/621/000/espn.go.com/i/t/index_nba_h.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /7/12/621/000/espn.go.com/i/h.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4877) to 24.130.30.70 (80)
+GET /7/12/621/000/espn.go.com/media/nba/2000/0310/photo/at_doc.jpg HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /7/12/621/000/espn.go.com/i/t/index_nba_c.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /7/12/621/000/espn.go.com/i/vf.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4879) to 204.202.129.230 (80)
+Intecepted connection from 127.0.0.1 (4880) to 204.202.136.31 (80)
+GET /i/3play/logo_promobox.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+GET /i/polls/sportscenter.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /7/12/621/000/espn.go.com/i/t/index_nhl_h.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4883) to 204.202.129.230 (80)
+GET /7/12/621/000/espn.go.com/media/nfl/2000/0416/photo/a_la.jpg HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4885) to 24.130.30.70 (80)
+GET /i/polls/sportscenter.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+GET /7/12/621/000/espn.go.com/media/nfl/2000/0416/photo/a_la.jpg HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /7/12/621/000/espn.go.com/i/t/index_mlb_h.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4887) to 24.130.30.70 (80)
+GET /i/chrome_logo.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+GET /linkedfiles/frontpage/radiopromo.html HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+GET /7/12/621/000/espn.go.com/i/t/index_mlb_h.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4889) to 24.130.30.70 (80)
+GET /7/12/621/000/espn.go.com/media/nhl/2000/0417/photo/st_roy.jpg HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /7/12/621/000/espn.go.com/i/t/index_nfl_h.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4891) to 24.130.30.71 (80)
+GET /f/8/621/12h/adimages.go.com/ad/sponsors/house/espn/icons/espn-but0009.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a8.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /7/12/621/000/espn.go.com/media/mlb/2000/0417/photo/at_thomas.jpg HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4893) to 24.130.30.70 (80)
+GET /7/12/621/000/espn.go.com/i/vc.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /7/12/621/000/espn.go.com/media/mlb/2000/0417/photo/at_thomas.jpg HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4895) to 204.202.129.230 (80)
+Intecepted connection from 127.0.0.1 (4897) to 24.130.30.70 (80)
+GET /i/als.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+GET /7/12/621/000/espn.go.com/i/t/index_nhl_c.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /7/12/621/000/espn.go.com/i/t/index_mlb_c.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /i/chrome_curve.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+Intecepted connection from 127.0.0.1 (4899) to 204.202.129.230 (80)
+GET /7/12/621/000/espn.go.com/i/t/index_nfl_c.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4901) to 24.130.30.70 (80)
+GET /linkedfiles/frontpage/fosz.html HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+GET /7/12/621/000/espn.go.com/i/t/index_nfl_c.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /i/store/store_ad88X31.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+GET /7/12/621/000/espn.go.com/i/tb.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4903) to 24.130.30.70 (80)
+GET /7/12/621/000/espn.go.com/i/tc.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4905) to 24.130.30.70 (80)
+Intecepted connection from 127.0.0.1 (4907) to 24.130.30.71 (80)
+Intecepted connection from 127.0.0.1 (4909) to 24.130.30.71 (80)
+GET /7/12/621/000/espn.go.com/i/tc.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /7/12/621/000/espn.go.com/i/tb.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a12.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /f/8/621/12h/adimages.go.com/ad/sponsors/house/espn/120/espn-til0095.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a8.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /f/8/621/12h/adimages.go.com/ad/sponsors/house/espn/120/espn-til0066.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a8.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4911) to 24.130.30.71 (80)
+Intecepted connection from 127.0.0.1 (4912) to 204.202.129.235 (80)
+GET /f/8/621/12h/adimages.go.com/ad/sponsors/house/espn/icons/espn-but0008.gif HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a8.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /threeplay/check HTTP/1.0
+Referer: http://espn.go.com/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: games.espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+GET /threeplay/threePC HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/check
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: games.espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+Intecepted connection from 127.0.0.1 (4915) to 204.202.129.230 (80)
+Intecepted connection from 127.0.0.1 (4917) to 204.202.129.230 (80)
+Intecepted connection from 127.0.0.1 (4918) to 204.202.129.230 (80)
+Intecepted connection from 127.0.0.1 (4919) to 204.202.129.230 (80)
+GET /i/3play/tile4.gif HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+GET /i/3play/spacer.gif HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+GET /i/3play/espnlogo.gif HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+GET /i/3play/nav_1_c.gif HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+GET /i/3play/nav_2_c.gif HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+GET /i/3play/header_left1.gif HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+Intecepted connection from 127.0.0.1 (4923) to 24.130.30.71 (80)
+Intecepted connection from 127.0.0.1 (4924) to 204.202.129.235 (80)
+GET /f/8/621/12h/adimages.go.com/ad/sponsors/Att/attx-log0002.gif HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a8.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /threeplay/popup?time=955994789948&failed=null HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: games.espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0
+
+GET /i/3play//blank.gif HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+Intecepted connection from 127.0.0.1 (4927) to 216.34.88.202 (80)
+Intecepted connection from 127.0.0.1 (4929) to 204.202.129.230 (80)
+GET /action/espn_popup_cachebuster/16743259 HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: switch.avenuea.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: AA002=949856756-416458/951084540
+
+GET /i/mlb/profiles/players/4639.jpg HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+Intecepted connection from 127.0.0.1 (4931) to 204.202.129.230 (80)
+GET /i/mlb/profiles/players/5706.jpg HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+GET /i/nba/profiles/players/0288.jpg HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+GET /i/3play//tile4.gif HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: espn.go.com
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+Cookie: config=service=&os=&platform=; SWID=527F8EC4-FBAF-11D3-BB12-0008C72877B0; count=1
+
+Intecepted connection from 127.0.0.1 (4933) to 24.130.30.71 (80)
+GET /n/1896/701/0001/image.avenuea.com/images/pixel.gif HTTP/1.0
+Referer: http://games.espn.go.com/threeplay/threePC
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: a1896.g.akamaitech.net
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8

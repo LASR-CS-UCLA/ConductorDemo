@@ -1,0 +1,42 @@
+The purpose of this experiment is to run Conductor in a "realistic"
+scenario.  We want to obtain results for the time it takes to service
+each request and the amount of time the ethernet interface stays up.
+
+The physical setup is as follows:
+
+	       Old Wavelan       Serial           Ethernet (10Mb)
+	Client ----------- node ----------- node ----------- Server
+
+To create the serial link, use the script Conductor/Measure/ppp/serial_ppp.
+It takes one argument, which should be "client" on one side and "server" on
+the other.
+
+The application you will need to run is in CVS under ConductorDemo.
+In ConductorDemo/SOSP99 there should be enough info to build and run
+the program (see the README).  If not, ask Andy.  I recommend using
+my ppp script rather than his.  Also check with Andy on the number of
+runs needed.
+
+** Part 1: w/o conductor
+
+Run once (or as many times as Andy wants) with the above physical setup,
+but without Conductor.  I think the results will be in terms of number
+of requests per second, or the inverse, or something like that.
+
+** Part 2: w/ conductor
+
+Run once (or as many times as Andy wants) with Conductor.
+Use adaptors.cfg.arch and Conductor.properties from this directory.
+
+Make sure you use the "-m" option on Conductor (at least on the client)!
+
+In addition to the results from the application, capture the output
+from the Conductor on the client node.  It should include messages
+like "turning interface on/off" and "planning started" and "planning
+completed".  This will allow us to comput the amount of time the
+ethernet inteface stayed up and the amount of time it takes to do
+"planning".
+
+IMPORTANT: Before measuring anything, do a run in interactive mode.
+Andy can show you who to do this.  Do this after each restart of
+Conductor.

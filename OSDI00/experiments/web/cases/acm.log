@@ -1,0 +1,186 @@
+Intecepted connection from 127.0.0.1 (4237) to 199.222.69.151 (80)
+GET / HTTP/1.0
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png, */*
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4239) to 199.222.69.151 (80)
+Intecepted connection from 127.0.0.1 (4240) to 199.222.69.151 (80)
+Intecepted connection from 127.0.0.1 (4241) to 199.222.69.151 (80)
+GET /images/home2_r.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /images/feedback2_r.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /images/join2_r.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4245) to 199.222.69.151 (80)
+GET /images/shop2_r.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4247) to 199.222.69.151 (80)
+Intecepted connection from 127.0.0.1 (4248) to 199.222.69.151 (80)
+GET /images/home2.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /images/join2.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4251) to 199.222.69.151 (80)
+Intecepted connection from 127.0.0.1 (4252) to 199.222.69.151 (80)
+GET /images/search2.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /images/acm_logo2.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4255) to 199.222.69.151 (80)
+GET /images/button_bl2.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4257) to 199.222.69.151 (80)
+GET /hp/images/ub_logo_small.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4259) to 199.222.69.151 (80)
+GET /images/shop2.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4261) to 199.222.69.151 (80)
+Intecepted connection from 127.0.0.1 (4263) to 199.222.69.151 (80)
+GET /images/tricolor_art.jpg HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4265) to 199.222.69.151 (80)
+GET /images/search2_r.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+Intecepted connection from 127.0.0.1 (4267) to 199.222.69.151 (80)
+Intecepted connection from 127.0.0.1 (4269) to 199.222.69.151 (80)
+GET /images/dot_clear.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /images/main_hed2.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
+GET /images/feedback2.gif HTTP/1.0
+Referer: http://www.acm.org/
+Connection: Keep-Alive
+User-Agent: Mozilla/4.72 [en] (X11; U; Linux 2.2.10 i686; Nav)
+Host: www.acm.org
+Accept: image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, image/png
+Accept-Encoding: gzip
+Accept-Language: en
+Accept-Charset: iso-8859-1,*,utf-8
+
