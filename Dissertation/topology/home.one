@@ -1,5 +1,6 @@
 echo "  Enabling wvlan0 ..."
 ifconfig wvlan0 192.168.1.1 broadcast 192.168.1.255 netmask 255.255.255.0
+$IWCONFIG_CMD
 
 echo "  Setting up routes ..."
 route add -net 192.168.2.0 netmask 255.255.255.0 gw 192.168.1.2 metric 1

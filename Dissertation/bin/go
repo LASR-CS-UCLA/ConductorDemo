@@ -7,6 +7,14 @@ TOPOLOGY=$1
 CASE=$2
 
 ###################
+# params
+###################
+TOPO_DIR=~conductor/ConductorDemo/Dissertation/topology
+PPP_UP=/etc/ppp/ip-up.local
+SERIAL_PPP=~conductor/ConductorDemo/Dissertation/bin/serial_ppp
+IWCONFIG_CMD="iwconfig wvlan0 rate 2M channel 5"
+
+###################
 # make sure I'm root
 ###################
 if [ `whoami` != "root" ]; then
@@ -17,8 +25,6 @@ fi
 # getting started
 ###################
 HOSTNAME=`hostname`
-
-TOPO_DIR=~conductor/ConductorDemo/Dissertation/topology
 
 TOPO_SCRIPT=${TOPO_DIR}/${1}.${HOSTNAME}
 
@@ -39,15 +45,19 @@ for dev in eth1 eth2 wvlan0; do
 done
 
 if ifconfig ppp0 > /dev/null 2>&1; then
-   ~conductor/ConductorDemo/Dissertation/bin/serial_ppp stop
+   $SERIAL_PPP stop
 fi
+
+rm -f $PPP_UP
+touch $PPP_UP
+chmod u+x $PPP_UP
 
 ###################
 # run the topology script
 ###################
 echo "Turning on interfaces ..."
 
-/bin/sh $TOPO_SCRIPT
+. $TOPO_SCRIPT
 
 ###################
 # configure and restart conductor

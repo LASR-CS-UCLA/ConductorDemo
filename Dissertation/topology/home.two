@@ -1,9 +1,9 @@
-echo "route add -net 192.168.3.0 netmask 255.255.255.0 gw 192.168.2.2 metric 1" > /etc/ppp/ip-up.local
-chmod u+x /etc/ppp/ip-up.local
+echo "route add -net 192.168.3.0 netmask 255.255.255.0 gw 192.168.2.2 metric 1" >> $PPP_UP
 
 echo "  Enabling wvlan0 ..."
 ifconfig wvlan0 192.168.1.2 broadcast 192.168.1.255 netmask 255.255.255.0
+$IWCONFIG_CMD
 echo "  Enabling ppp0 ..."
-~conductor/ConductorDemo/Dissertation/bin/serial_ppp start 192.168.2.1
+$SERIAL_PPP start 192.168.2.1
 
 echo "  Setting up routes ..."
