@@ -3,8 +3,8 @@ This demo consists of three nodes connected as follows:
 	      Ethernet        56Kbps
 	crank -------- boone -------- caboose
 
-Crank is the server and runs an apache web serber.  Caboose is the client
-and runs netscape.  The demo is run in three phases.
+Crank is the server and runs an Apache web server.  Caboose is the client
+and runs Netscape.  The demo is run in three phases.
 
 Phase 1: No Conductor
 
@@ -15,7 +15,7 @@ Phase 1: No Conductor
 
 	Step 2: Start the slide show
 
-		On caboose, in netscape, load crank/demo
+		On caboose, in Netscape, load crank/demo
 		Click on "Start the slide show"
 
 		Notice the slides should typically load only half
@@ -41,7 +41,7 @@ Phase 2: Conductor prioritization
 
 	Step 3: Start the slide show
 
-		On caboose, in netscape, load crank/demo
+		On caboose, in Netscape, load crank/demo
 		Click on "Start the slide show"
 
 		Notice the background traffic should stop when slides
