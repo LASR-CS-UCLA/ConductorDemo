@@ -21,7 +21,8 @@
 
 #define SERV_HOST_ADDR  "131.179.192.148"
 
-char *pName;
 extern int ErrDump(char *s);
 
 #endif
+
+

@@ -104,7 +104,6 @@ Reshape(int width, int height) {
   int imageWidth, imageHeight;
   float zoomX, zoomY;
 
-  printf("reshape\n");
   glViewport(0, 0, width, height);
   glMatrixMode(GL_PROJECTION);
   glLoadIdentity();
@@ -148,7 +147,7 @@ Reshape(int width, int height) {
 	  gDisplayTable[i][j].offsetY = 0;
 	}
 
-	printf("q %d i %d w %d h %d f %d z %f x %d y %d (%d %d)\n",
+	/*	printf("q %d i %d w %d h %d f %d z %f x %d y %d (%d %d)\n",
 	       i, j, 
 	       gDisplayTable[i][j].width, 
 	       gDisplayTable[i][j].height, 
@@ -159,7 +158,7 @@ Reshape(int width, int height) {
 	       (int) (gDisplayTable[i][j].zoom
 		      *gDisplayTable[i][j].width),
 	       (int) (gDisplayTable[i][j].zoom
-		      *gDisplayTable[i][j].height));
+	       *gDisplayTable[i][j].height));*/
       }
     }
   }
@@ -170,10 +169,8 @@ Key(unsigned char key, int x, int y) {
    switch (key) {
      case ' ':
        sIsWelcome = FALSE;
-       printf("<space>\n");
        break;
      case 27:  case 'q':  case 'Q':
-       printf("quit\n");
        exit(0);
        break;
    }
@@ -206,9 +203,7 @@ Init() {
 
 static void 
 Usage(void) {
-   printf("Keys:\n");
-   printf("           q  quit\n");
-   printf("         esc  exit\n");
+   printf("Server <port>\n");
 }
 
 static void
@@ -252,7 +247,7 @@ AnswerQuery(int sockId) {
       != strlen(sendLine)) {
     ErrDump("Server:  written error on socket");
   }
-  printf("result info sent\n");
+  /*  printf("result info sent\n");*/
   
   for (j = 0; j < resultCount; j++) {
     /* send images */
@@ -266,16 +261,16 @@ AnswerQuery(int sockId) {
 	!= strlen(sendLine)) {
       ErrDump("Server:  written error on socket");
     }
-    printf("result %d image %d info sent %d %d %d %d\n", i, j,
+    /*    printf("result %d image %d info sent %d %d %d %d\n", i, j,
 	   gDisplayTable[sCurrentQueryIndex + 1][j].width, 
 	   gDisplayTable[sCurrentQueryIndex + 1][j].height, 
-	   gDisplayTable[sCurrentQueryIndex + 1][j].format, n);
+	   gDisplayTable[sCurrentQueryIndex + 1][j].format, n);*/
     
     if (WriteN(newSockFd[sockId], 
 	       gDisplayTable[sCurrentQueryIndex + 1][j].image, n) != n) {
       ErrDump("Server:  written error on socket");
     }
-    printf("result %d image %d sent\n", i, j);
+    /*    printf("result %d image %d sent\n", i, j);*/
   }
 }
 
@@ -289,7 +284,7 @@ ReceiveQuery(int sockId) {
   
   readVal = ReadLine(newSockFd[sockId], line, MAXLINE);
   sscanf(line, "%d %d %d %d\n", &nSample, &shape, &color, &texture);
-  printf("query info received %d %d %d %d\n", nSample, shape, color, texture);
+  /*  printf("query info received %d %d %d %d\n", nSample, shape, color, texture);*/
 
   for (i = 0; i < nSample; i++) {
     readVal = ReadLine(newSockFd[sockId], line, MAXLINE);
@@ -297,10 +292,10 @@ ReceiveQuery(int sockId) {
 	   &gDisplayTable[sCurrentQueryIndex][i].width, 
 	   &gDisplayTable[sCurrentQueryIndex][i].height, 
 	   &gDisplayTable[sCurrentQueryIndex][i].format);
-    printf("image %d info received %d %d %d\n", i,
+    /*    printf("image %d info received %d %d %d\n", i,
 	   gDisplayTable[sCurrentQueryIndex][i].width, 
 	   gDisplayTable[sCurrentQueryIndex][i].height, 
-	   gDisplayTable[sCurrentQueryIndex][i].format);
+	   gDisplayTable[sCurrentQueryIndex][i].format);*/
     
     if (gDisplayTable[sCurrentQueryIndex][i].image) {
       free(gDisplayTable[sCurrentQueryIndex][i].image);
@@ -315,7 +310,7 @@ ReceiveQuery(int sockId) {
 	      gDisplayTable[sCurrentQueryIndex][i].image,
 	      (3*gDisplayTable[sCurrentQueryIndex][i].width*
 	       gDisplayTable[sCurrentQueryIndex][i].height));
-    printf("image %d received\n", 3);
+    /*    printf("image %d received\n", 3);*/
   }
   for (; i < N_QUERY_RESPONSE_IMAGES; i++) {
     if (gDisplayTable[sCurrentQueryIndex][i].image) {
@@ -451,9 +446,16 @@ main(int argc, char *argv[]) {
   int sockId;
   int length;
   int port;
+  struct hostent *hostInfo;
   struct sockaddr_in servAddr;
 
   /* network initializations */
+  if (argc != 2) {
+    Usage();
+    exit(0);
+  }
+  port = atoi(argv[1]);
+
   for (sockId = 0; sockId < MAXLOGIN; sockId++) {
     newSockFd[sockId] = -1;
     shutDownRequest[sockId] = loginList[sockId] = 0;
@@ -464,7 +466,6 @@ main(int argc, char *argv[]) {
   }
 
   bzero((char *) &servAddr, sizeof(servAddr));
-  port = SERV_TCP_PORT;
   servAddr.sin_family = AF_INET;
   servAddr.sin_addr.s_addr = htonl(INADDR_ANY);
   servAddr.sin_port = htons(port);
@@ -491,7 +492,6 @@ main(int argc, char *argv[]) {
   glutCreateWindow(argv[0]);
 
   Init();
-  Usage();
 
   MakeRasterFont();
 

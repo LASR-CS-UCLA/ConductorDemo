@@ -166,9 +166,9 @@ Key(unsigned char key, int x, int y) {
       for (i = 0; i < N_QUERY; i++) {
 	/* load images */
 	Reset();
-	sCurrentDBaseEntry = (sCurrentDBaseEntry + 1) % N_DB_RECORD;
+	sCurrentDBaseEntry = rand() % N_DB_RECORD;
 	while (gDBase[sCurrentDBaseEntry].fileId == 0) {
-	  sCurrentDBaseEntry = (sCurrentDBaseEntry + 1) % N_DB_RECORD;
+	  sCurrentDBaseEntry = rand() % N_DB_RECORD;
 	}
 
 	for (j = 0; j < N_QUERY_RESPONSE_IMAGES; j++) {
@@ -198,7 +198,7 @@ Key(unsigned char key, int x, int y) {
 	if (WriteN(sockFd, sendLine, strlen(sendLine)) != strlen(sendLine)) {
 	  ErrDump("Client:  written error on socket");
 	}
-	printf("query info sent\n");
+	/*	printf("query info sent\n");*/
 
 	for (j = 0; j < N_QUERY_RESPONSE_IMAGES; j++) {
 	  /* send images */
@@ -211,15 +211,16 @@ Key(unsigned char key, int x, int y) {
 	  if (WriteN(sockFd, sendLine, strlen(sendLine)) != strlen(sendLine)) {
 	    ErrDump("Client:  written error on socket");
 	  }
-	  printf("query %d image %d info sent %d %d %d %d\n", i, j,
+
+	  /*	  printf("query %d image %d info sent %d %d %d %d\n", i, j,
 		  gDisplayTable[2*i + eQuery][j].width, 
 		  gDisplayTable[2*i + eQuery][j].height, 
-		  gDisplayTable[2*i + eQuery][j].format, n);
+		  gDisplayTable[2*i + eQuery][j].format, n);*/
 
 	  if (WriteN(sockFd, gDisplayTable[2*i + eQuery][j].image, n) != n) {
 	    ErrDump("Client:  written error on socket");
 	  }
-	  printf("query %d image %d sent\n", i, j);
+	  /*	  printf("query %d image %d sent\n", i, j);*/
 	}
       }
       break;
@@ -258,11 +259,7 @@ Init() {
 
 static void 
 Usage(void) {
-  printf("keys:\n");
-  printf("           c  create a random query\n");
-  printf("           q  quit\n");
-  printf("           s  send query\n");
-  printf("         esc  exit\n");
+  printf("Client <server ip address> <port>\n");
 }
 
 static void
@@ -276,7 +273,7 @@ ReceiveResult(int sockFd) {
   /* get the number of image query images */
   readVal = ReadLine(sockFd, recvLine, MAXLINE);
   sscanf(recvLine, "%d\n", &nSample);
-  printf("result info received %d\n", nSample);
+  /*  printf("result info received %d\n", nSample);*/
 
   for (i = 0; i < nSample; i++) {
     readVal = ReadLine(sockFd, recvLine, MAXLINE);
@@ -284,10 +281,10 @@ ReceiveResult(int sockFd) {
 	   &gDisplayTable[sCurrentQueryIndex*2 + 1][i].width, 
 	   &gDisplayTable[sCurrentQueryIndex*2 + 1][i].height, 
 	   &gDisplayTable[sCurrentQueryIndex*2 + 1][i].format);
-    printf("result image %d info received %d %d %d\n", i,
+    /*    printf("result image %d info received %d %d %d\n", i,
 	   gDisplayTable[sCurrentQueryIndex*2 + 1][i].width, 
 	   gDisplayTable[sCurrentQueryIndex*2 + 1][i].height, 
-	   gDisplayTable[sCurrentQueryIndex*2 + 1][i].format);
+	   gDisplayTable[sCurrentQueryIndex*2 + 1][i].format);*/
 
     gDisplayTable[sCurrentQueryIndex*2 + 1][i].image
       = (GLubyte *) Malloc(sizeof(char)*3*
@@ -299,7 +296,7 @@ ReceiveResult(int sockFd) {
 	      gDisplayTable[sCurrentQueryIndex*2 + 1][i].image,
 	      (3*gDisplayTable[sCurrentQueryIndex*2 + 1][i].width*
 	       gDisplayTable[sCurrentQueryIndex*2 + 1][i].height));
-    printf("result image %d received\n", i);
+    /*    printf("result image %d received\n", i);*/
     Reshape(gWinX, gWinY);
     Display();
   }
@@ -327,15 +324,16 @@ Idle(void) {
       ErrDump("Client:  ReadLine error");
     }
     recvLine[n] = 0;
-    fputs("\n<<<", stdout);
-    fputs(recvLine, stdout);
     
     if (strcmp(endString, recvLine) == 0) {
       close(sockFd);
       exit(0);
     } else if (strcmp(resultCmd, recvLine) == 0) {
       ReceiveResult(sockFd);
-    }     
+    } else {
+      fputs("\n<<<", stdout);
+      fputs(recvLine, stdout);
+    }
   }
 
   if (FD_ISSET(0, &ready)) {
@@ -347,21 +345,35 @@ Idle(void) {
     }
   }
   Display();
+
+  /* benchmark loop */
+  Key(' ', 0, 0);
+  Key('c', 0, 0);
+  Key('s', 0, 0);
 }
 
 int 
 main(int argc, char *argv[]) {
   int n;
   int port;
+  struct hostent *hostInfo;
   struct sockaddr_in servAddr;
+  char str[50];
 
-  /* network initializations */
-  pName = argv[0];
-  
+  /* network initializations */ 
+  if (argc != 3) {
+    Usage();
+    exit(0);
+  }
+ 
+  if ((hostInfo = gethostbyname(argv[1])) == NULL) {
+    ErrDump("Client:  gethostbyname error");
+  }
+  port = atoi(argv[2]);
+
   bzero((char *) &servAddr, sizeof(servAddr));
-  port = SERV_TCP_PORT;
   servAddr.sin_family = AF_INET;
-  servAddr.sin_addr.s_addr = inet_addr(SERV_HOST_ADDR);
+  servAddr.sin_addr.s_addr = inet_addr(argv[1]);
   servAddr.sin_port = htons(port);
   
   if ((sockFd = socket(AF_INET, SOCK_STREAM, 0)) < 0) {
@@ -382,7 +394,6 @@ main(int argc, char *argv[]) {
   glutCreateWindow(argv[0]);
 
   Init();
-  Usage();
 
   MakeRasterFont();
 
