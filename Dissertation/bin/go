@@ -56,3 +56,9 @@ echo "Turning on interfaces ..."
 # add symlink magic here
 
 /etc/rc.d/init.d/conductor restart
+
+###################
+# double check
+###################
+echo '########################################################'
+~conductor/ConductorDemo/Dissertation/bin/check_net
