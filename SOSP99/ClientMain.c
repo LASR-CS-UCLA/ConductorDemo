@@ -196,7 +196,7 @@ Key(unsigned char key, int x, int y) {
       }
       if (sIsBenchMark) {
 	gettimeofday(&tv, NULL);
-	printf("send start time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+	printf("send start time %d.%06d sec\n", tv.tv_sec, tv.tv_usec);
       }
       for (i = 0; i < N_QUERY; i++) {
 	sprintf(sendLine, "query\n");
@@ -238,7 +238,7 @@ Key(unsigned char key, int x, int y) {
       }
       if (sIsBenchMark) {
 	gettimeofday(&tv, NULL);
-	printf("send end time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+	printf("send end time %d.%06d sec\n", tv.tv_sec, tv.tv_usec);
       }
       break;
     case 27:  case 'q':  case 'Q':
@@ -292,7 +292,7 @@ ReceiveResult(int sockFd) {
   
   if (sIsBenchMark) {
     gettimeofday(&tv, NULL);
-    printf("receive start time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+    printf("receive start time %d.%06d sec\n", tv.tv_sec, tv.tv_usec);
   }
 
   /* get the number of image query images */
@@ -327,7 +327,8 @@ ReceiveResult(int sockFd) {
   }
   if (sIsBenchMark) {
     gettimeofday(&tv, NULL);
-    printf("receive end time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+    printf("receive end time %d.%06d sec\n", tv.tv_sec, tv.tv_usec);
+    fflush(stdout);
   }
 }
 
@@ -363,7 +364,7 @@ Idle(void) {
 	sNQuery--;
 	if (sNQuery == 0) {
 	  gettimeofday(&tv, NULL);
-	  printf("end time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+	  printf("end time %d.%06d sec\n", tv.tv_sec, tv.tv_usec);
 	  exit(0);
 	} 
 	Key('c', 0, 0);
@@ -456,7 +457,7 @@ main(int argc, char *argv[]) {
     Key('c', 0, 0);
     if (sIsBenchMark) {
 	gettimeofday(&tv, NULL);
-	printf("start time %d sec %d microseconds\n", tv.tv_sec, tv.tv_usec);
+	printf("start time %d.%06d sec\n", tv.tv_sec, tv.tv_usec);
     }
     Key('s', 0, 0);
   }
