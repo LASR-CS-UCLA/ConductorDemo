@@ -1,0 +1,98 @@
+1.  Introduction
+
+This demonstration implements an visual query system for archaeologists
+to query images remotely.  A user at the client site submits queries
+consisted of shape, color, and texture of artifacts.  The server end 
+will return up to three best matched images.  
+
+
+2.  Compilation
+
+First, you have to install the OpenGL library by doing the following
+steps:
+
+   Copy the Mesa OpenGL/include/ directory to /usr/local/include:
+	cp -r OpenGL/include/* /usr/local/include
+
+   Copy the Mesa library files to /usr/local/lib:
+	cp -d OpenGL/lib/* /usr/local/lib
+
+   Create a few symbolic links so that compiling OpenGL applications is easy:
+	cd /usr/local/lib
+	ln -s libMesaGL.a libGL.a
+	ln -s libMesaGLU.a libGLU.a
+
+Second, type 'make' to generate two executables:  'Client' and 'Server'
+
+
+3.  Execution
+
+For start the server, type 'Server <port number>' to start.  
+
+For the client, type 'Client <IP address of the server> <port number>' 
+to connect to the server.  The IP address is in the numeric form.  
+Currently, a server allows 5 clients to connect to the server.  This 
+setting can be changed by modifying MAXLOGIN in INet.h.
+
+For benchmarking, type 'Client -b <IP address of the server> <port number>.
+
+
+4.  Communication protocol
+
+For each query, the client sends the following information to the server:
+
+	// query command 
+		"query\n"
+
+	// number of samples and cheat code in integers 
+		"#samples #shapeID #colorID #textureID\n"
+
+	// for each sample { 
+		// send the image width, height, and format in integers
+		"#width #height #format\n"
+
+		// send the actual image in (3 x #width x #height) 
+		// unsigned bytes; notice that the image is not 
+		// terminated with a new line
+		"XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+	// }
+
+After processing the query, the server will return the following
+information to the client:
+
+	// result command
+		"result\n"
+
+	// number of matches in integer
+		"#matches\n"
+
+	// for each matched image {
+		// send the image width, height, and format in integers
+		"#width #height #format\n"
+
+		// send the actual image in (3 x #width x #height) 
+		// unsigned bytes; notice that the image is not 
+		// terminated with a new line
+		"XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+	// }
+
+
+5.  Known bugs
+
+Server currently is implemented by using 'select' calls.  If a client hangs,
+all the clients connected to the server will hang.  The fix is to implement
+multi-threaded server.
+
+When the client is in the benchmark mode, quitting the client will
+crash the server.  The quit command at the client site should wait for 
+the completion of the current transaction before quitting.  The server 
+should recovery from the unfinished transaction.
+
+
+6.  Source code structure
+	
+To be added.
+
+
+
+
