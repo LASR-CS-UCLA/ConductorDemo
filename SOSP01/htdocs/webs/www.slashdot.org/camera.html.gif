@@ -1,0 +1,2564 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD><TITLE>Slashdot | Even More Surveillance Cameras For England</TITLE>
+ </HEAD>
+<BODY bgcolor="#000000" text="#000000" link="#006666" vlink="#000000">
+<CENTER>
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0><TR><TD WIDTH=2><SCRIPT LANGUAGE="JAVASCRIPT">
+<!--
+now = new Date();
+tail = now.getTime();
+document.write("<IMG SRC='http://images2.slashdot.org/Slashdot/pc.gif?/articles/01/03/13/020208.shtml,");
+document.write(tail);
+document.write("' WIDTH=1 HEIGHT=1 BORDER=0>");
+document.write("<IMG SRC='http://images.slashdot.org/pagecount.gif?/articles/01/03/13/020208.shtml,");
+document.write(tail);
+document.write("' WIDTH=1 HEIGHT=1 BORDER=0><BR>");
+//-->
+</SCRIPT>
+<NOSCRIPT>
+<IMG SRC="http://images2.slashdot.org/Slashdot/pc.gif?/articles/01/03/13/020208.shtml,984520526" WIDTH=1 HEIGHT=1 BORDER=0>
+<IMG SRC="http://images.slashdot.org/pagecount.gif?/articles/01/03/13/020208.shtml,984520526" WIDTH=1 HEIGHT=1 BORDER=0><BR>
+</NOSCRIPT></TD></TR></TABLE>
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0><TR><TD WIDTH=468><SCRIPT LANGUAGE="JAVASCRIPT">
+<!--
+now = new Date();
+tail = now.getTime();
+AltText = "\"Click here to Test Drive!\"";
+document.write("<A HREF='http://images.slashdot.org/cgi-bin/adlog.pl?articles/01/03/13/020208,tdrv0001en' TARGET=_top>");
+document.write("<IMG SRC='http://images.slashdot.org/banner/tdrv0001en.gif?");
+document.write(tail);
+document.write("' WIDTH=468 HEIGHT=60 BORDER=0 ALT=");
+document.write(AltText);
+document.write("></A><BR>");
+//-->
+</SCRIPT>
+<NOSCRIPT>
+<A HREF="http://images.slashdot.org/cgi-bin/adlog.pl?articles/01/03/13/020208,tdrv0001en" TARGET=_top><IMG SRC="http://images.slashdot.org/banner/tdrv0001en.gif?984520526" WIDTH=468 HEIGHT=60 BORDER=0 ALT="Click here to Test Drive!"></A><BR>
+</NOSCRIPT></TD></TR></TABLE>
+
+</CENTER>
+<P>
+<TABLE bgcolor="#FFFFFF" cellpadding=0 cellspacing=0 border=0 width="99%" align=center>
+ <TR>
+  <TD valign=top align=left valign=top><A HREF="http://slashdot.org/"><IMG
+   src="http://images.slashdot.org/title.gif" width=275 height=72 border=0
+   alt="Welcome to Slashdot"></A></TD>
+   	<TD><A HREF="http://slashdot.org/search.pl?topic=transmeta"><IMG
+		SRC="http://images.slashdot.org/topics/topictransmeta.gif" WIDTH="60" HEIGHT="53"
+		BORDER="0" ALT="Transmeta"></A>
+	</TD>
+
+	<TD><A HREF="http://slashdot.org/search.pl?topic=Privacy"><IMG
+		SRC="http://images.slashdot.org/topics/topicprivacy.gif" WIDTH="71" HEIGHT="53"
+		BORDER="0" ALT="Privacy"></A>
+	</TD>
+
+	<TD><A HREF="http://slashdot.org/search.pl?topic=pilot"><IMG
+		SRC="http://images.slashdot.org/topics/topicpilot.gif" WIDTH="55" HEIGHT="75"
+		BORDER="0" ALT="Handhelds"></A>
+	</TD>
+
+	<TD><A HREF="http://slashdot.org/search.pl?topic=gnome"><IMG
+		SRC="http://images.slashdot.org/topics/topicgnome.gif" WIDTH="64" HEIGHT="80"
+		BORDER="0" ALT="GNOME"></A>
+	</TD>
+
+	<TD><A HREF="http://slashdot.org/search.pl?topic=doj"><IMG
+		SRC="http://images.slashdot.org/topics/topicdoj.jpg" WIDTH="50" HEIGHT="79"
+		BORDER="0" ALT="The Courts"></A>
+	</TD>
+
+
+</TR></TABLE>
+<TABLE width="99%" align=center cellpadding=0 cellspacing=0
+  border=0 bgcolor="#FFFFFF"><TR>
+<TD valign=top rowspan=5><NOBR><FONT size=2><B>
+&nbsp;<A href=/faq/>faq</A> <BR>
+&nbsp;<A href=/code.shtml>code</A> <BR>
+&nbsp;<A href=http://www.osdn.com/>osdn</A> <BR>
+&nbsp;<A href=/awards.shtml>awards</A> <BR>
+&nbsp;<A href=http://osdn.com/privacy.shtml>privacy</A> <BR>
+&nbsp;<A href=http://slashnet.org>slashNET</A> <BR>
+&nbsp;<A href=/search.pl>older stuff</A> <BR>
+&nbsp;<A href=http://cmdrtaco.net>rob's page</A> <BR>
+&nbsp;<A href=/users.pl?op=preferences>preferences</A> <BR>
+&nbsp;<A href=/submit.pl>submit story</A> <BR>
+&nbsp;<A href=/advertising.shtml>advertising</A> <BR>
+&nbsp;<A href=/supporters.shtml>supporters</A> <BR>
+&nbsp;<A href=/pollBooth.pl>past polls</A> <BR>
+&nbsp;<A href=/topics.shtml>topics</A> <BR>
+&nbsp;<A href=/about.shtml>about</A> <BR>
+&nbsp;<A href=/jobs.shtml>jobs</A> <BR>
+&nbsp;<A href=/hof.shtml>hof</A>
+
+</B></FONT></NOBR>
+ <P>
+
+<!-- begin section index block -->
+
+<TABLE border=0 cellpadding=1 cellspacing=0 align=center bgcolor="#CCCCCC"><TR>
+  <TD><FONT size=2 color="#000000"><B> Sections</B></FONT></TD></TR>
+ <TR><TD><TABLE border=0 cellspacing=1 cellpadding=1 bgcolor="#FFFFFF" width="100%"><TR><TD><FONT color="" size=2><NOBR>
+3/1<BR>
+<B><A HREF="http://slashdot.org/index.pl?section=apache">apache</A></B><BR>
+
+3/13 (4)<BR>
+<B><A HREF="http://slashdot.org/index.pl?section=askslashdot">askslashdot</A></B><BR>
+
+1/27<BR>
+<B><A HREF="http://slashdot.org/index.pl?section=awards">awards</A></B><BR>
+
+3/11<BR>
+<B><A HREF="http://slashdot.org/index.pl?section=books">books</A></B><BR>
+
+3/12 (2)<BR>
+<B><A HREF="http://slashdot.org/index.pl?section=bsd">bsd</A></B><BR>
+
+3/13 (2)<BR>
+<B><A HREF="http://slashdot.org/index.pl?section=features">features</A></B><BR>
+
+3/7<BR>
+<B><A HREF="http://slashdot.org/index.pl?section=interviews">interviews</A></B><BR>
+
+1/9<BR>
+<B><A HREF="http://slashdot.org/index.pl?section=radio">radio</A></B><BR>
+
+3/13 (2)<BR>
+<B><A HREF="http://slashdot.org/index.pl?section=science">science</A></B><BR>
+
+3/13 (2)<BR>
+<B><A HREF="http://slashdot.org/index.pl?section=yro">yro</A></B><BR>
+ </NOBR></FONT></TD></TR></TABLE>
+
+<!-- end section index block -->
+
+<TR> <TD><A href=http://www.osdn.com/><FONT size=2 color=#000000><B>OSDN</B></FONT></A></TD></TR><TR><TD><TABLE border=0 cellspacing=1 cellpadding=1 bgcolor=#FFFFFF><TR><TD><FONT color=#000000 size=2><NOBR><A href=http://www.freshmeat.net/>freshmeat</A><BR><A href=http://www.linux.com/>Linux.com</A><BR><A href=http://www.sourceforge.net/>SourceForge</A><BR><A href=http://www.thinkgeek.com/>ThinkGeek</A><BR><A href=http://www.questionexchange.com/>Question<BR>&nbsp;Exchange</A><BR><A href=http://www.newsforge.com/>NewsForge</A><BR><A href=http://slashcode.com/>SlashCode</A><BR></NOBR></FONT></TD></TR></TABLE></TD></TR></TABLE></P>
+ <P><!-- andovermenu --></P>
+</TD><TD valign=top align=left><FONT color="#000000">
+<TABLE width="100%" cellpadding=0 cellspacing=0 border=0><TR><TD
+    valign=top bgcolor="#006666"><IMG
+    src="http://images.slashdot.org/slc.gif" width=13 height=16 alt="" align=top><FONT 
+    size=4 color="#FFFFFF" face="arial,helvetica"><B>Even More Surveillance Cameras For England</B></FONT></TD>
+</TR></TABLE><A HREF="http://slashdot.org/search.pl?topic=Privacy"><IMG SRC="http://images.slashdot.org/topics/topicprivacy.gif" WIDTH="71" HEIGHT="53"
+	BORDER="0" ALIGN="RIGHT" HSPACE="20" VSPACE="10" ALT="Privacy">
+</A> <B>Posted by <A HREF="http://www.monkey.org/~timothy">timothy</A>  on  Tuesday March 13, @03:51AM</B><BR>
+<FONT size=2><B>from the well-lookie-lookie dept.</B></FONT><BR>
+An unidentified reader writes that a <I>"new type of camera to allow the police to monitor from a laptop has been developed. Cheaper, and with G3 about to come in, faster data transmission,"</i> and points to this <A HREF="http://www.sunday-times.co.uk/news/pages/sti/2001/03/11/stinwenws02016.html">story in the UK Sunday Times</a>. Unnamed experts in that story say that in Britain "an individual is already likely to be filmed by up to 300 cameras a day." 
+<P> &lt;&nbsp; <A HREF="http://slashdot.org/yro/01/03/13/0256226.shtml">ACLU & EPIC  Will Challenge CIPA</A> | <A HREF="http://slashdot.org/articles/01/03/13/1248219.shtml">Nautilus 1.0 Released Unto The World</A> &nbsp;&gt;  <P>&nbsp;</TD><TD>&nbsp;</TD><TD VALIGN="TOP">
+<TABLE cellpadding=1 cellspacing=0 border=0 width="200" align=center>
+<TR bgcolor="#006666">
+ <TD valign=top><FONT size=4 color="#FFFFFF" face="arial,helvetica"><B>Slashdot Login</B></FONT></TD>
+</TR><TR><TD bgcolor="#CCCCCC"><FONT color="#000000" size=2><FORM action=/users.pl METHOD=POST>
+<B>Nickname:</B><BR>
+<INPUT type=text name=unickname size=20 value=""><BR>
+<B>Password:</B><BR>
+<INPUT type=hidden name=returnto value=article.pl?sid=01/03/13/020208>
+<INPUT type=password name=upasswd size=20><BR>
+<INPUT type=submit name=op value=userlogin>
+</FORM>
+Don't have an account yet?  <A href=/users.pl>Go
+Create One</A>.  A user account will allow you to
+customize all these <A href=/cheesyportal.shtml>nutty little boxes</A>,
+tailor the stories you see, as well as remember your comment viewing
+preferences.</FONT></TD>
+</TR>
+</TABLE><P>
+<TABLE cellpadding=1 cellspacing=0 border=0 width="200" align=center>
+<TR bgcolor="#006666">
+ <TD valign=top><FONT size=4 color="#FFFFFF" face="arial,helvetica"><B>Related Links</B></FONT></TD>
+</TR><TR><TD bgcolor="#CCCCCC"><FONT color="#000000" size=2><LI><A HREF="http://www.sunday-times.co.uk/news/pages/sti/2001/03/11/stinwenws02016.html">story in the UK Sunday Times</A></LI>
+<LI><A HREF="http://slashdot.org/search.pl?topic=Privacy">More on Privacy</A></LI>
+<LI><A HREF="http://slashdot.org/search.pl?author=timothy">Also by timothy</A></LI>
+</FONT></TD>
+</TR>
+</TABLE><P>
+</TD></TR><TR><TD COLSPAN="3">
+<TABLE WIDTH="100%" BORDER="0" CELLSPACING="1" CELLPADDING="2">
+	<TR><TD BGCOLOR="#006666" ALIGN="CENTER"><FONT SIZE="2" COLOR="#FFFFFF">'<A HREF="http://slashdot.org/articles/01/03/13/020208.shtml"><FONT COLOR="#FFFFFF">Even More Surveillance Cameras For England</FONT></A>' | <A HREF="http://slashdot.org/users.pl"><FONT COLOR="#FFFFFF">Login/Create an Account</FONT></A>  | <B>394</B> comments  | <A HREF="http://slashdot.org/search.pl?op=comments&sid=01/03/13/020208">
+<FONT COLOR="#FFFFFF">Search Discussion</FONT></A></FONT>
+	</TD></TR>
+
+	<TR><TD BGCOLOR="#CCCCCC" ALIGN="CENTER"><FONT SIZE="2">
+		<FORM ACTION="http://slashdot.org/comments.pl">
+		<INPUT TYPE="HIDDEN" NAME="sid" VALUE="01/03/13/020208">
+		<INPUT TYPE="HIDDEN" NAME="cid" VALUE="">
+		<INPUT TYPE="HIDDEN" NAME="pid" VALUE="0">
+		<INPUT TYPE="HIDDEN" NAME="startat" VALUE="">
+Threshold: <SELECT NAME="threshold">
+	<OPTION VALUE="-1">-1: 394 comments
+	<OPTION VALUE="0">0: 377 comments
+	<OPTION VALUE="1" SELECTED>1: 294 comments
+	<OPTION VALUE="2">2: 97 comments
+	<OPTION VALUE="3">3: 22 comments
+	<OPTION VALUE="4">4: 9 comments
+	<OPTION VALUE="5">5: 3 comments
+</SELECT>
+<SELECT NAME="mode">
+<OPTION VALUE="nocomment">No Comments</OPTION>
+<OPTION VALUE="thread" SELECTED>Threaded</OPTION>
+<OPTION VALUE="nested">Nested</OPTION>
+<OPTION VALUE="flat">Flat</OPTION>
+</SELECT><SELECT NAME="commentsort">
+<OPTION VALUE="0" SELECTED>Oldest First</OPTION>
+<OPTION VALUE="1">Newest First</OPTION>
+<OPTION VALUE="3">Highest Scores First</OPTION>
+<OPTION VALUE="4">Oldest First (Ignore Threads)</OPTION>
+<OPTION VALUE="5">Newest First (Ignore Threads)</OPTION>
+</SELECT>		<INPUT TYPE="submit" NAME="op" VALUE="Change">
+		<INPUT TYPE="submit" NAME="op" VALUE="Reply">
+	</TD></TR>
+	<TR><TD BGCOLOR="#006666" ALIGN="CENTER">
+		<FONT COLOR="#FFFFFF" SIZE="2">
+<FONT size=1>
+<B>The Fine Print:</B>
+The following comments are owned by whoever posted them.  
+Slashdot is not responsible for what they say.
+</FONT></FONT></FORM></TD></TR>	<TR><TD BGCOLOR="#CCCCCC" ALIGN="CENTER"><FONT SIZE="2">
+		<A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">1</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&startat=50&pid=0">2</A>
+ (Slashdot Overload: CommentLimit 50)
+	</FONT></TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="2"><B>Hmm</B></A>  (Score:1)<BR>
+by whanau on Tuesday March 13, @03:55AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=2">#2</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=whanau">User #315267 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff><I>An individual is likely to be filmed by 300 cameras a day</I>
+<P>
+This is obviously bs. And even if it was true, you would have nothing to fear from 99% of them as long as you are not trying to shoplift.<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=2">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=2#13">Re:Hmm</A> by GrafZahl <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:02AM EST </FONT>
+
+
+	<UL>
+<TABLE><TR><TD bgcolor=cccccc>
+<A name="106"><B>Re:Hmm</B></A>  (Score:4, Funny)<BR>
+by dr_labrat on Tuesday March 13, @05:34AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=106">#106</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=dr_labrat">User #15478 Info</A>)
+ <A HREF="http://interrorem.com">http://interrorem.com</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>You mean I should be afraid of 3 cameras a day???<BR><BR>Crap. Which ones??<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=106">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&cid=13">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD></TABLE>		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=13#248">Re:Hmm</A> by IainMH <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:08AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=13#359">Re:Hmm</A> by Eviltar <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:28AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=359#375">Of course not</A> by vallee <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:14PM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=13">2 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=2#37">Re:Hmm</A> by Anonymous Coward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:22AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=37#204">Re:Hmm</A> by grammar nazi <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:03AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=204#228">Re:Hmm</A> by kraig <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:36AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=2#117">Re:Hmm</A> by Shanep <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:49AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=2#123">Re:Hmm</A> by salgo <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:58AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=123#145">Re:Hmm</A> by Anonymous Coward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:36AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=145#196">Re:Hmm</A> by eastMike <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:53AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=145#238">Re:Hmm</A> by cyber-vandal <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:52AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=2#215">Or untill YOU are the criminal</A> by Bakajin <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:14AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=2#221">Re:Hmm</A> by _14k4 <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:28AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="9"><B>Let's hear from the Brits</B></A>  (Score:2, Interesting)<BR>
+by <A HREF="mailto:gunner800@yahoo.spamisbad.com">gunner800</A>
+<B><FONT SIZE="2">(gunner800@yahoo.spamisbad.com)</FONT></B>
+ on Tuesday March 13, @03:59AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=9">#9</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=gunner800">User #142959 Info</A>)
+ <A HREF="http://www.asomethingiknownotwhat.com">http://www.asomethingiknownotwhat.com</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>I know for a fact a lot of people from the U.K. frequent Slashdot.  Let's hear from them...
+
+<P>How do you feel about these cameras?  Is all this surveillance actually wanted by the citizens, or is it being shoved down your throats by the Evil Empire?  Does it effect your daily lives?  Any stories of when the surveillance goes wrong, or is used for something especially good?<BR><BR> <BR>My mom is not a Karma whore!<BR>Bored? Low standards? Go <A HREF="http://www.asomethingiknownotwhat.com">here</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=9">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#29">Re:Let's hear from the Brits</A> by garethwi <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:15AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=29#81">Re:Let's hear from the Brits</A> by Jon Peterson <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:01AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=81#133">Re:Let's hear from the Brits</A> by garethwi <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:14AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=133#201">Re:Let's hear from the Brits</A> by mr breakfast <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:57AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=133#367">Re:Let's hear from the Brits</A> by Anonymous Coward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:05PM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=29#190">Re:Let's hear from the Brits</A> by Sciamachy <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:43AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=190#207">Re:Let's hear from the Brits</A> by pallex <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:08AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=207#244">Re:Let's hear from the Brits</A> by cyber-vandal <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:03AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=244#342">Re:Let's hear from the Brits</A> by Asikaa <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:54AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=342#382">Re:Let's hear from the Brits</A> by Petrophile <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:22PM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=29#192">Re:Let's hear from the Brits</A> by Anonymous Coward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:45AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=192">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=29#368">Re:Let's hear from the Brits</A> by Pig Hogger <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:05PM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=29">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#36">Re:Let's hear from the Brits</A> by MonkeyMagic <FONT SIZE="-1">(Score:3)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:19AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#47">Re:Let's hear from the Brits</A> by Anonymous Coward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:25AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=47#59">Re:Let's hear from the Brits</A> by dingbat_hp <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:37AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+<TABLE><TR><TD bgcolor=cccccc>
+<A name="49"><B>Re:Let's hear from the Brits</B></A>  (Score:4, Insightful)<BR>
+by Anonymous Coward on Tuesday March 13, @04:26AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=49">#49</A>)<BR>
+ </TD></TR>
+<TR><TD bgcolor=ffffff>OK, you want to hear from someone from Britain ?  Allow me to give my 2p.  Personally, I welcome extra CCTV cameras.  I come from Brighton which many people will think is a great thing because of the nightlife - which is fair enough - but there's the underside that I really hate which has made me want to get out ASAP.
+<P>There are two, no three, estates in Brighton that you DON'T want to walk alone in.  Crime is high, people get beaten up and the police can't do much about it.  The suburb my parents live in have steadily declined over the last few years.  A reason for this is the fact that the bus company made a single bus route serve us and the worst estate in Brighton.  Now all the little brats hop on a bus and cause mayhem where things used to be OK.
+<P>There is CCTV but that's in the town center, places of retail and the shit estate I have mentioned.  I would welcome more especially as I have had members of my own family attacked.  My father has been attacked by groups of youths on two occasions now.  He didn't know who they were so what chance is there of prosecution.  Now that I have moved away (albeit only for a year before my final year of uni), my father has got a job teaching in Japan and my little brother has got a scholorship over there too.  They can handle themselves in a fight - they are both blackbelts in karate.  But what of my mum and sister.  I do worry that anything could happen - especially to my sister.
+<P>I'd feel safer knowing that I was being watched.  the police aren't stupid - they know who to look for and there are statistics to show that crime is reduced by CCTV.  I ask the people who feel that their personal privacy is being invaded "How would you feel if you, a member of your family, or a friend were attacked ?".
+<P>I was in two minds whether to post this anonymously or not but I thought I'd better had to preserve my privacy.
+<P>Me<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=49">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&cid=9">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD></TABLE>
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=49#103">Re:Let's hear from the Brits</A> by AliasTheRoot <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:31AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=103#130">Re:Let's hear from the Brits</A> by Claric <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:11AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=130">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=49#199">Re:Let's hear from the Brits</A> by EnnaH <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:54AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=49#241">Re:Let's hear from the Brits</A> by Afrosheen <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:00AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=49#299">Re:Let's hear from the Brits</A> by sheldon <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:11AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=49">2 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#61">We're not citizens! (significant point)</A> by fantomas <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:38AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=61#77">Bzzzt! Wrong</A> by vallee <FONT SIZE="-1">(Score:3)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:58AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=61#79">Re:We're not citizens! (significant point)</A> by Stephen <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:01AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=79#230">Re:We're not citizens! (significant point)</A> by Phillip2 <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:40AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=230#249">Re:We're not citizens! (significant point)</A> by cyber-vandal <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:11AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=249#380">Re:We're not citizens! (significant point)</A> by Phillip2 <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:21PM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=79#362">Re:We're not citizens! (significant point)</A> by McFarlane <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:30AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=362#363">Re:We're not citizens! (significant point)</A> by Stephen <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:40AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=362">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=61#112">Re:We're not citizens! (significant point)</A> by mustrum_ridcully <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:44AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=112">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=61#122">Re:We're not citizens! (significant point)</A> by Beowulf_Boy <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:57AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=61#275">Re:We're not citizens! (significant point)</A> by madprof <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:50AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#63">Re:Let's hear from the Brits</A> by _Shad0w_ <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:41AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#80">Re:Let's hear from the Brits</A> by Voxol <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:01AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=80">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+<TABLE><TR><TD bgcolor=cccccc>
+<A name="89"><B>Re:Let's hear from the Brits</B></A>  (Score:4, Insightful)<BR>
+by Psiren on Tuesday March 13, @05:09AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=89">#89</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Psiren">User #6145 Info</A>)
+ <A HREF="http://www.hibernaculum.demon.co.uk">http://www.hibernaculum.demon.co.uk</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>Show me a new piece of technology and I'll show you a way it can be abused. This is pretty much the case for anything that may be used by the police/government, so I don't think this is any different. Personally I couldn't give two hoots that they are filming me picking my nose and scratching my arse whilst walking down the street. I have nothing to hide, and neither should any other law abiding citizen.<BR><BR>The fact that so few people I've spoken to even really care about it shows that the vast majority of people are happy for these to be in place. Those that aren't are either just your average kick-up-a-fuss arseholes, or criminals themselves.<BR><BR> <I>My interest is in the future, because that's where I'll be spending the rest of my life.</I></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=89">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&cid=9">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD></TABLE>
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=89#198">Soviet point of view</A> by Anonymous Coward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:54AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=198#273">Re:Soviet point of view</A> by madprof <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:46AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=89#317">Re:Let's hear from the Brits</A> by Muttonhead <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:26AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=317#331">It's funny really</A> by vallee <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:43AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=89">2 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#90">Re:Let's hear from the Brits</A> by The Trinidad Kid <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:11AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=90#194">Re:Let's hear from the Brits</A> by Sciamachy <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:51AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=90#377">Re:Let's hear from the Brits</A> by Pig Hogger <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:14PM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=90#383">Customs Officials</A> by twinpot <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:22PM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#93">Re:Let's hear from the Brits</A> by slim <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:15AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#100">Re:Let's hear from the Brits</A> by Martin Spamer <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:28AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#216">Re:Let's hear from the Brits</A> by AlexH <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:17AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#337">Re:Let's hear from the Brits</A> by Woglet <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:50AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#338">Re:Let's hear from the Brits</A> by FTL <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:50AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#351">Since when was Britain = England?</A> by shin0r <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:10AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#370">Re:Let's hear from the Brits</A> by WolfDeusEx <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:06PM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=9#376">Re:Let's hear from the Brits</A> by cosmo7 <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:14PM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=9">6 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="10"><B>What sort of fail-safes are in place?</B></A>  (Score:1)<BR>
+by <A HREF="mailto:quantum_pixie@nightmail.com">qpt</A>
+<B><FONT SIZE="2">(quantum_pixie@nightmail.com)</FONT></B>
+ on Tuesday March 13, @03:59AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=10">#10</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=qpt">User #319020 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>A system such as this has a massive potential for abuse.  Is there any guarantee that the video won't fall into the hands of the wrong people?<BR> <BR>
+The police (particularly the British police) are notoriously corrupt.  Even though a surveillance system may have expressed goals of reducing crime does not mean it couldn't be adapted to more personal ends.<BR> <BR>
+It would be a great boon to organized crime and stalkers to have information such as will be provided by these cameras.  How much (or little) will this information cost them?
+<BR><BR>- qpt<BR>
+<I>thanks for your time</I></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=10">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=10#14">Re:What sort of fail-safes are in place?</A> by seizer <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:04AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=10#137">Re:What sort of fail-safes are in place?</A> by TheOutlawTorn <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:28AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=10">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="15"><B>Bulk images</B></A>  (Score:1)<BR>
+by <A HREF="mailto:nneellssoonn@remove_this_and_the_next_dot.icqmail.">necio_online</A>
+<B><FONT SIZE="2">(nneellssoonn@remove_this_and_the_next_dot.icqmail.)</FONT></B>
+ on Tuesday March 13, @04:04AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=15">#15</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=necio_online">User #260138 Info</A>)
+ <A HREF="http://www.geocities.com/arhuaco/neo">http://www.geocities.com/arhuaco/neo</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff><EM>"An individual is already likely to be filmed by up to 300 cameras a day, according to expert"</EM> <BR> <BR>
+
+Is that's true, they will need to design <STRONG>software agents.</STRONG> <BR>
+I Think it's not possible nowadays.<BR> <BR>
+
+¿How many will they need in order to watch such amount of *bulk* information? ...<BR>
+
+<EM>The more might not be the better</EM><BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=15">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=15#45">Re:Bulk images</A> by imipak <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:25AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=15#104">Re:Bulk images</A> by TomV <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:31AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="16"><B>big brother....</B></A>  (Score:1)<BR>
+by GaCRuX on Tuesday March 13, @04:07AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=16">#16</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=GaCRuX">User #324607 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>If you're not a criminal then you've probably got nothing to worry about. Still, this combined with a technique I saw on the TV news the other week where they can get a computer to scan a picture of a face (from a video for example) and determine their identity - it's maybe getting a little out of hand. Sure its good for stopping crime, but having big bro watching you whenever you step outside isn't a nice thought....
+
+300? nah, couldn't be! more like 50 maybe?<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=16">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=16#121">Re:big brother....</A> by Salsaman <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:54AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=16#153">BIG BROTHER – 1984 – by George Orwell</A> by Teun <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:47AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=16">2 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="18"><B>Oh dear</B></A>  (Score:1)<BR>
+by <A HREF="mailto:mark@mycookbook.takethisout.uklinux.net">MonkeyMagic</A>
+<B><FONT SIZE="2">(mark@mycookbook.takethisout.uklinux.net)</FONT></B>
+ on Tuesday March 13, @04:08AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=18">#18</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=MonkeyMagic">User #118319 Info</A>)
+ <A HREF="http://www.mycookbook.uklinux.net">http://www.mycookbook.uklinux.net</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff><I>Unnamed experts in that story say that in Britain "an individual is already likely to be filmed by up to 300 cameras a day."</I> <BR> <BR>That individual must be pretty pissed off. Unless they're talking about Carol Vorderman who's filmed by more cameras than that on an average day (Note for the non-British on Slashdot: Carol Vorderman is constantly on British TV).<BR><BR> <BR>DILBERT: But what about my poem?<BR>DOGBERT: Three monkeys, ten minutes.</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=18">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=18#32">Re:Oh dear</A> by garethwi <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:17AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="19"><B>CCTV, Mark Thomas and the Data Protection Act</B></A>  (Score:4, Interesting)<BR>
+by Cabby on Tuesday March 13, @04:09AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=19">#19</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Cabby">User #39912 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>Whatever your take on CCTV and the whole privacy issue, Mark Thomas' (British comic, bit like Michael Moore for all you State-side folks) recent take on the issue was interesting.<BR>Seems CCTV footage is now covered by the UK Data Protection Act, which means that, for a nominal fee (ten pounds in most cases) the owners/operators of the cameras have to release any footage they might have of you.  <BR><BR>Mark's taken this to the obvious conclusion by hosting a competition for the most creative short film captured via CCTV and obtained via the DPA.  Details <A HREF="http://www.fnord.demon.co.uk/mt/fifth/cctv.html"> here</A>. <BR><BR>As to whether CCTV is a good thing or not, I'm still sitting on the fence on the issue I must admit.  Key point seems to be how the use/availability of any captured film is regulated and policed, but you're probably looking at cases on a site by site basis, which naturally makes it very hard to administrate.<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=19">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=19#98">But creative works are excluded from the UK DPA</A> by evilandi <FONT SIZE="-1">(Score:3)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:23AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=98#108">Actually, they're not...</A> by YuppieScum <FONT SIZE="-1">(Score:3)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:38AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=108#125">Re:Actually, they are</A> by evilandi <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:00AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=125#234">Re:Actually, they are</A> by aileon <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:45AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=234">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=98#126">Re:But creative works are excluded from the UK DPA</A> by Jahad <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:02AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=126#150">Re:But creative works are excluded from the UK DPA</A> by evilandi <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:41AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=150#157">Re:But creative works are excluded from the UK DPA</A> by iainl <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:55AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="20"><B>The goal of all these cameras...</B></A>  (Score:2, Interesting)<BR>
+by bacchus612 on Tuesday March 13, @04:09AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=20">#20</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=bacchus612">User #168559 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>From the article:<BR>"Our plan is not to tackle crime as such but to reduce the fear of crime - and to that end this system was ideal," said PC Harry Wilkinson, crime prevention officer in Hexham. <BR><BR>So in other words, they make white people feel safe, but they don't really lower the actual crime rate.  <BR><BR>On an unrelated note, in the US, the fine line between legal and illegal surveilance has to do with 'expectations of pricavy' (eg in the recent florida - superbowl thing, florida's argument was that people going to a public sporting event could have no expectation of privacy, and therefore could legally be recorded without notification) , so if video cams became this prevalent in the US, would we ever have any "expectation of privacy"?  What I mean is, could increased surveillance support its own legality?<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=20">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=20#160">Re:The goal of all these cameras...</A> by iainl <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:00AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=20#379">Re:The goal of all these cameras...</A> by WolfDeusEx <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:17PM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=20">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="21"><B>Candid Camera</B></A>  (Score:1)<BR>
+by <A HREF="mailto:deran9ed@hushmail.com">deran9ed</A>
+<B><FONT SIZE="2">(deran9ed@hushmail.com)</FONT></B>
+ on Tuesday March 13, @04:09AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=21">#21</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=deran9ed">User #300694 Info</A>)
+ <A HREF="http://www.antioffline.com">http://www.antioffline.com</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff><BR> <BLOCKQUOTE> <I>The new system is a wireless application which employs mobile phone technology.
+</I> </BLOCKQUOTE>
+I'm not too crazy about wireless and its <A HREF="http://www.zdnet.com/eweek/stories/general/0,11011,2597657,00.html">insecurities</A>, nevertheless I guess its possibly the only means to have this work while the cops are out on patrol.<BR> <BR>
+<BLOCKQUOTE> <I>
+Police forces, struggling to maintain patrol levels outside city centres, have welcomed the development as it will allow them to keep an eye on rural and suburban areas at low cost. 
+</I> </BLOCKQUOTE>
+Out here in New York City there was mention of "secretive" cameras around the city area which did the same and there was a slight uproar from privy groups.<BR> <BR>
+<BLOCKQUOTE> <I>
+"It means that we can get cameras into more difficult and isolated areas without having to spend loads of money or digging up the neighbourhood." </I> </BLOCKQUOTE>
+Sounds to me like Britain is or has become(ing) a police state. I can see the "want" for authorities to have these cameras but are so many neccessary, and the way the article is written, "struggling to maintain patrol levels", one would think Britain is filled with dark-ages-like criminals roaming everywhere.<BR> <BR>
+
+<BLOCKQUOTE> <I>"Our plan is not to tackle crime as such but to reduce the fear of crime - and to
+that end this system was ideal," said PC Harry Wilkinson, crime prevention officer in Hexham.</I> </BLOCKQUOTE>
+Ouch I know I'm going to be bitched at for saying this but it sounds to me like British officials are flat out saying "ALL YOUR PRIVACY ARE BELONG TO US" (I had to so sue me)<BR> <BR>
+<BLOCKQUOTE> <I>
+police officers to spot crimes as they ahppen 
+</I> </BLOCKQUOTE>
+<B> <I>Why look here</I> </B>... George Bush wrote this story. ISPELL!@!<BR> <BR>
+
+Ok so this post was off base what can I say, its 4am do you know where your privacy is?<BR> <BR>
+<A HREF="http://www.antioffline.com/">Protecting the privacy of (l)users worldwide<BR></A><BR>access-list 102 deny tcp any any established</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=21">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=21#288">Re:Candid Camera</A> by jgarry <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:01AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=21">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="24"><B>It works</B></A>  (Score:4, Interesting)<BR>
+by vallee on Tuesday March 13, @04:12AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=24">#24</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=vallee">User #2192 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff><P>Sure we have a hell of a lot of cameras over here, but just making the film easier to view isn't going to further "erode" the rights of UK citizens. As the article says, CCTV cameras are already everywhere in the UK, and you can't walk through a major urban metropolis without being caught every 50 yards or so.
+
+<P>This is a good thing, because it has worked in keeping levels of crime in our cities down, and making them safer for people to walk late at night. CCTV footage has led to convictions for many people committing acts of violence, and I, and many other UK citizens feel safer for having them around.
+
+<P>Considering that the police already have access to all of the footage, it's hardly going to change much for them to be able to access it on the move. Rather, it will enable them to respond more quickly to criminal acts, and hopefully mean they can be stopped quicker. By piping them through a computer, face and car number plate recognition technology can be used to further aid identification of criminals and their vehicles.
+
+<P>The police need every bit of help they can get in their fight against crime. This development is something that can help, whilst at the same time causing no further decrease in our freedom or privacy.<BR><P></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=24">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=24#40">Does it ?</A> by dingbat_hp <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:23AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=40#65">Re:Does it ?</A> by vallee <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:45AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=65#318">Re:Does it ?</A> by dingbat_hp <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:27AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=40#265">Re:Does it ?</A> by madprof <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:37AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=24#66">what about misuse</A> by Barbarian <FONT SIZE="-1">(Score:3)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:47AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=66#148">Re:what about misuse</A> by Thackeri <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:38AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=188#208">Re:what about misuse</A> by Uerige <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:09AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=148">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=66#320">Re:what about misuse</A> by MSBob <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:28AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=320">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=24#91">Re:It works</A> by Amanset <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:13AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=91#144">Re:It works</A> by dswan69 <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:36AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=24#250">Re:It works</A> by Rogerborg <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:11AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=24#251">Re:It works</A> by MattBurke <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:14AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=24">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="25"><B>Paranoia</B></A>  (Score:5, Interesting)<BR>
+by imipak on Tuesday March 13, @04:12AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=25">#25</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=imipak">User #254310 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>I live <A HREF="http://www.streetmap.co.uk/streetmap.dll?grid2map?x=530750&y=174750&zoom=1&isp=187&ism=500&arrow=y?178,89">here</A>. We're getting CCTV over the entire estate; the closest camera is about twenty yards from my front door. I'm actually quite pleased about this. A friend was recently killed in a hit-and-run road accident - it looks likely that the guilty party will get caught eventually, but with CCTV it'd be as simple as reading off the license plate and going to the perp's house to make arrests.
+
+<P>
+The other reason I'm in favour is that Brixton (in South London) has a bad (but deserved) reputation for aggro between the police and the local black population, going back beyond 
+<A HREF="http://www.met.police.uk/history/brixton_riots.htm">
+the riots in 1981</A> (that's the London police's site, by the way - more realistic stuff <A HREF="http://www.cwrl.utexas.edu/~benjamin/316kfall/316kunit4/studentprojectsspring/group3/history%20repeats.html">here</A>.) With CCTV, allegations of brutality can be more easily verified and rascist / thuggish cops thrown in jail, where they belong.
+
+ <P>
+The only negative consequence I can think of is that it's going to increase the price of dope... :(<BR>-- 
+<BR>
+If the good lord had meant me to live in Los Angeles<BR>
+He'd have given me a machine gun (Divine Comedy)</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=25">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=25#31">Re:Paranoia</A> by imipak <FONT SIZE="-1">(Score:3)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:17AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=25#70">reading license plates?</A> by Barbarian <FONT SIZE="-1">(Score:3)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:50AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=70#256">Re:reading license plates?</A> by Erasmus Darwin <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:24AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=70">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=25#151">Best spot in Brixton !</A> by GreenEggsAndHam <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:42AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=151#161">Re:Best spot in Brixton ! *(WAAY OT)</A> by imipak <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:01AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=161#163">Re:Best spot in Brixton ! *(WAAY OT)</A> by GreenEggsAndHam <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:08AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=163#183">Re:Best spot in Brixton ! *(WAAY OT)</A> by imipak <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:38AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=151">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+<TABLE><TR><TD bgcolor=cccccc>
+<A name="162"><B>A small rebuttal</B></A>  (Score:5, Insightful)<BR>
+by <A HREF="mailto:w00ly_mammoth@yahoo.com.NOSPAM">w00ly_mammoth</A>
+<B><FONT SIZE="2">(w00ly_mammoth@yahoo.com.NOSPAM)</FONT></B>
+ on Tuesday March 13, @07:08AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=162">#162</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=w00ly_mammoth">User #205173 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff><I> The only negative consequence I can think of is that it's going to increase the price of dope... :(<BR><BR></I><BR><BR>That's the only negative thing you can think of? <BR><BR>Here, let me add a few more...<BR><BR>1) If you are willing to let the cops film you, you are giving up your civil rights to walk around freely without someone monitoring you. This is possibly the very definition of freedom. If you give that up, you don't have a lot left...<BR><BR>2) Police states DO have lower rates of crime. Nobody disputes that. Saudi Arabia and Singapore monitor practically everything you do, and there's almost no crime. There's almost no innovation, art, or human expression of any kind either. If you want that kind of society, you're welcome to it.<BR><BR>3) Software is a global market. People don't realise it, but $$$ aren't the only thing that programmers, scientists and engineers look at. I can work in Singapore any time I want to, but I don't ever want to go back there because the only thing I remember is clean streets and deadly dull govt. propaganda on TV. The only free expression I encountered was hastily written on restroom walls. <BR><BR>4) You can't have the govt. surgically monitor the "bad guys" and let the "good guys" run around happily inventing things. <BR><BR>5) Britain already has a really bad image - an inbred monarchy, a racist class driven society, slow technology, foot-and-mouth-disease, and mad cow disease. Trust me, surveillance cameras aren't going to make anyone want to go there. <BR><BR>6) If the cops monitor you, who monitors the cops? Abuse is inevitable. <BR><BR>Britain is already leading the charge towards a monitored society, and satisfying bureaucratic deadweights. In contrast, libertarian places such as California are attracting all the talent. It's your choice. <BR><BR>w/m<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=162">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&cid=25">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD></TABLE>
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=162#178">Re:A small rebuttal</A> by BradleyUffner <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:29AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=162#179">Re:A small rebuttal</A> by Vanders <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:30AM EST </FONT>
+
+</LI>
+<TABLE><TR><TD bgcolor=cccccc>
+<A name="209"><B>Re:A small rebuttal</B></A>  (Score:5, Interesting)<BR>
+by <A HREF="mailto:joss@supportwizard.ignorethisbit.com">joss</A>
+<B><FONT SIZE="2">(joss@supportwizard.ignorethisbit.com)</FONT></B>
+ on Tuesday March 13, @08:10AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=209">#209</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=joss">User #1346 Info</A>)
+ <A HREF="http://www.supportwizard.com">http://www.supportwizard.com</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>> In contrast, libertarian places such as California are attracting all the talent.<BR><BR>You had me up to there, I hate cameras too, but you don't really know what you're talking about. What the hell is libertarian about Ca ? I lived in Ca for 5 years, the weather was great and people were friendly (but vacant, especially in SoCal) but:<BR><BR>You can get arrested for walking down the street drinking a can of beer.<BR><BR>You can get arrested for crossing the street.<BR><BR>You can get arrested for going to the beach at night.<BR><BR>I came close to getting done on all three of these. <BR><BR>One more thing - there are police *EVERYWHERE*. It is enormously striking to a brit how overpoliced Ca is. I don't like cameras but I prefer them to a bunch of neanderthal ex-high school bullies with guns cruising around looking for somewhere to throw their weight around. The police in UK are wonderful in comparison.<BR><BR>Another striking thing is how racially segregated life is. Black people are mostly confined to ghettos or fast food counters, you hardly ever meet any socially. It's hard to quantify, but CA *feels* more racist to me, it seems like race is just less of an issue here. <BR><BR>The proportion of the population kept in jail at any time is a huge in CA. There is no more meaningful judge of freedom than to check how many people are locked up. England is bad by European standards, but CA is in a different league.<BR><BR>In short: England may suck, but lose the complacancy. <BR>I used to have a decent sig, but I got bored of it</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=209">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&cid=162">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD></TABLE>
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=209#261">Re:A small rebuttal</A> by w00ly_mammoth <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:28AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=261#282">Re:A small rebuttal</A> by brianvan <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:57AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=261#286">Re:A small rebuttal</A> by vallee <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:59AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=296#321">Re:A small rebuttal</A> by vallee <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:32AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=286">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=209#267">Re:A small rebuttal</A> by micromoog <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:41AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=267#289">Re:A small rebuttal</A> by sheldon <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:04AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=267#300">FYI</A> by vallee <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:11AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=209#392">Re:A small rebuttal</A> by Ender7A <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @01:00PM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=209">4 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=162#255">Re:A small rebuttal</A> by madprof <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:24AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=162#293">Re:A small rebuttal</A> by imipak <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:05AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=162#297">Stoopid Stoopid yanks</A> by MSBob <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:11AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=297#335">Stoopid Stoopid Brits</A> by ChristTrekker <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:49AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=335#346">Re:Stoopid Stoopid Brits</A> by vallee <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:03AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=346#386">Re:Stoopid Stoopid Brits</A> by ChristTrekker <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:34PM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=346#387">more ridiculous statements</A> by Loundry <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:41PM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=297#385">stupid stupid ad hominems</A> by Loundry <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:27PM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=162">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=25#181">Re: Hit & Run</A> by dorward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:30AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=25#187">Re:Paranoia</A> by Rogerborg <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:39AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=25#225">You can watch me, if I can watch you watching me..</A> by xtal <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:32AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=25#369">Re:Paranoia</A> by modemboy <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:06PM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=25#372">Re:Paranoia</A> by PD <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:10PM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=41#52">Re:CRACKHEAD</A> by imipak <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:31AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=25">2 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="27"><B>So What</B></A>  (Score:1)<BR>
+by evil_roy on Tuesday March 13, @04:14AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=27">#27</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=evil_roy">User #241455 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>Potential for abuse - so what]
+Film me - so what
+Watch me doing sfa - so what
+Ohh , my rights are violated - so what
+whatever I feel precious about I'll call a right - so what
+I feel I'm justified in my angst - so what
+I like to feel intellectual - so what
+But it's the nasty government - so what
+But I don't understand - so what
+But it's my right to steal - so what
+But they might see me - so what
+
+etc etc etc ....so what.<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=27">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=27#30">Re:So What</A> by sydb <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:16AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="28"><B>Is thie really different than in the US?</B></A>  (Score:1)<BR>
+by janpod66 on Tuesday March 13, @04:14AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=28">#28</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=janpod66">User #323734 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>Despite sensational headlines like these, altogether, I'd still bet that people are protected against invasion of privacy and unreasonable police prosecution better in the UK than in the US.
+<P>
+There are lots of surveillance cameras everywhere in the US, often coupled to various forms of recording devices: in convenience stores, supermarkets, shopping malls, highways, toll plazas, parking lots, etc.  US prosecutors can and will track down these cameras and use them as evidence in court. So, I'm not convinced that the situation in the UK is really all that different from the US when it comes to surveillance cameras and their uses by the police.  
+<P>
+In fact, because surveillance cameras in the US are mostly private, they probably are subject to less scrutiny and regulations.  Keep in mind that Europe's privacy laws are pretty strong and restrict what companies can do quite severely.
+<P>
+The police, prosecutorial, and court system in the UK is also quite different from the US.  In the UK, prosecutors are not rewarded for cases they win in the same way they are in the US; they actually have much less of an incentive to try to convict people if there is some doubt.
+<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=28">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=28">2 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="34"><B>What's the real problem?</B></A>  (Score:1)<BR>
+by self righteous on Tuesday March 13, @04:18AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=34">#34</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=self%20righteous">User #260543 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>UK has the highest public surveillance (stress: <B>NOT COVERT</B>) due to a high profile and sustained terrorist bombing campaign in England & Ireland.
+
+Largest majority of cameras are in shops=private property. We are capitalists, so theft of merchandise is bad!
+
+Other cameras are speed cameras on roads - nothing to fear if you are law abiding.
+
+I admit I don't like the cameras, but that's only because they may witness me/people like me transgressing the <B>archaic</B> laws that contravene my personal liberty. That is what Liberty and similar groups should be targetting.
+
+With the greatest respect, the invasions of privacy people on all sides of the Atlantic could do with checking their priorities. As someone who was minutes away from the biggest carbomb in England, I can see the use of surveillance.
+<BR>Don't bother, he's not worth it...</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=34">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=34#53">Re:What's the real problem?</A> by dingbat_hp <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:31AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=34#62">Re:What's the real problem?</A> by imipak <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:39AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=62#158">Re:What's the real problem?</A> by cainem <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:59AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=158#218">Re:What's the real problem?</A> by imipak <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:23AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=218#257">Re:What's the real problem?</A> by cainem <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:26AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=34#68">Re:What's the real problem?</A> by palmersperry <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:48AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=68#86">Re:What's the real problem?</A> by sydb <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:06AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=86#358">Re:What's the real problem?</A> by palmersperry <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:26AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=34#124">Re:What's the real problem?</A> by Salsaman <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:00AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=124">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=34#339">Re:What's the real problem?</A> by HeghmoH <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:50AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="38"><B>Germany</B></A>  (Score:1)<BR>
+by <A HREF="mailto:kruczkowski@SPAMFREEhotmail.com">kruczkowski</A>
+<B><FONT SIZE="2">(kruczkowski@SPAMFREEhotmail.com)</FONT></B>
+ on Tuesday March 13, @04:22AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=38">#38</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=kruczkowski">User #160872 Info</A>)
+ <A HREF="http://www.kruczkowski.com">http://www.kruczkowski.com</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>I don't know about England but here in Germany it's bad.  The police cameras are every ware.  I don't know how many really do work but there are a lot of boxes.  I don't know how effective are the photos, I heard that some people wait 2-3 months for the ticket in the mail, But I got one in a week.  Also I have been flashed a few times and never heard about them (could be in the mail). <BR> I think that we are moving into a point in age where privacy is no longer available.  One thing is that the surveillance technology is still a bit primitive, until OCR, speech recognition and photo recognition becomes better then we will worry.  The NSA already has entire centers that monitor phone conversations.  Say boom 3 times and a human will listen on.  Now when computers will be able to take the place of expensive humans it will get ugly.  Ever wonder how sometimes the police finds a terrorist far away a few days later?<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=38">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=132#167">Re:Germany</A> by iainl <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:14AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=167#303">Re:Germany</A> by jgarry <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:15AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=38">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="39"><B>Mark Thomas Comedy Product</B></A>  (Score:1)<BR>
+by sam_doshi on Tuesday March 13, @04:22AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=39">#39</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=sam_doshi">User #132520 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff><P>In the UK we have a television programme called the Mark Thomas Comedy Product that made a very interesting and funny point. In the UK we have something called the data protection act, which gives us the right to access any data held about us from any company (with the exception of MI5/6,etc) for an administrative fee of ~£25.</P>
+<P>
+This includes digital CCTV footage.
+</P>
+<P>
+He gave us several examples of himself on various CCTV cameras (including the police, and several other government organisations), he’s now running a competition for the best short film recorded on CCTV and obtained by the data protection act.
+</P>
+<P>
+He has a website <A HREF="http://www.mtp2001.co.uk">www.mtp2001.co.uk</A> but it's a bit thin, does anyone know of any better links. This Guardian link explains some of his other escapades (scroll down to the bottom) <A HREF="http://www.guardianunlimited.co.uk/politics/story/0,3604,419212,00.html">Guardian Unlimited</A>
+</P>
+<P>Better get filming - Sam</P>
+<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=39">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=39#74">Re:Mark Thomas Comedy Product</A> by Claric <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:54AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=39#127">Re:Mark Thomas Comedy Product</A> by Salsaman <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:03AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=39#235">Re: Good Gracious. I thought this was fiction</A> by weston <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:48AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="42"><B>freedom from and freedom to</B></A>  (Score:2)<BR>
+by <A HREF="mailto:ben.hammersley@SPAMMENOTthe-times.co.uk">BenHmm</A>
+<B><FONT SIZE="2">(ben.hammersley@SPAMMENOTthe-times.co.uk)</FONT></B>
+ on Tuesday March 13, @04:24AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=42">#42</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=BenHmm">User #90784 Info</A>)
+ <A HREF="http://www.the-times.co.uk">http://www.the-times.co.uk</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>I live in the UK, in central London, and between now and the end of the day will probably be on a good forty cameras. This is in no way a limit on my rights or freedoms. In fact it increases them:<BR><BR>I don't have a right to steal, or break the law in any way, so I'm not losing any rights if I'm filming doing so. But I do have a right to Freedom From other people breaking the law with me as the victim. The CCTVs around here have certainly cut down on street crime, and petty violence, and for that increase in my own personal freedom I am thankful.<BR><BR>Actually, the concept of positive and negative freedoms is one most slashdotters should know. Life isn't just made of Freedom To. Many people - the RIAA for one (uh oh, asbestos trousers on) - also quite like Freedom From.<BR><BR><BR>::::::::::My body is a temple. Virgin sacrifices at 11.</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=42">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=42#129">Re:freedom from and freedom to</A> by Salsaman <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:09AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=42#135">Re:freedom from and freedom to</A> by Tim C <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:20AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=135#182">Re:freedom from and freedom to</A> by iainl <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:35AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=135#281">Re:freedom from and freedom to</A> by madprof <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:57AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=174#180">Re:freedom from and freedom to</A> by iainl <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:30AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=180">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=42">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="46"><B>The real danger of CCTV</B></A>  (Score:1)<BR>
+by <A HREF="mailto:michaelatwd21dotcodotukdotspamproof">sydb</A>
+<B><FONT SIZE="2">(michaelatwd21dotcodotukdotspamproof)</FONT></B>
+ on Tuesday March 13, @04:25AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=46">#46</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=sydb">User #176695 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>I've read posts suggesting that CCTV is OK as long as your not shoplifting, etc. Sounds reasonable, while we have a reasonable government (I'm in the UK).<BR><BR>However, the problem arises when your government is not reasonable. I'm thinking of China or Afghanistan, for example. And to all those that think we could never end up with opressive regimes in the west, well, all I need to say is DMCA.<BR> sig</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=46">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="50"><B>Cameras everywhere in Brisbane.</B></A>  (Score:1)<BR>
+by <A HREF="mailto:RatzMilk at RatzMilk.org">ratzmilk</A>
+<B><FONT SIZE="2">(RatzMilk at RatzMilk.org)</FONT></B>
+ on Tuesday March 13, @04:29AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=50">#50</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=ratzmilk">User #137380 Info</A>)
+ <A HREF="http://www.ratzmilk.org">http://www.ratzmilk.org</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>In <A HREF="http://www.brisbane.qld.gov.au/">Brisbane</A>, where I live, we have quite a large network of cameras in the city centre that are monitored by police.  There is also a network of cameras at all the train stations as well as on the trains.<BR> <BR>  
+
+They have overwhelmingly been accepted.  They where installed as a deterrent to the ‘rising crime rate’, but, have proven to be very effective in reducing crime in the areas that are monitored .  To date, that I know of, there hasn’t been any abuse of the system.<BR> <BR>
+
+Sometimes I do think that people can overreact when it comes to this type of surveillance.  It’s not like every monitor has some zealot steadfastly examining ever person looking for the slightest indiscretion.  There is not much else you can do with this sort of monitoring other then watch out for the sort of crime your trying to stop.<BR> <BR>  
+
+Seems like an ok system to me.<BR>
+<BR>------------------------------------------
+I thought, therefor I was......</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=50">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=50#78">Re:Cameras everywhere in Brisbane.</A> by Barbarian <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:58AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="51"><B>Nothing to fear, except fear itself</B></A>  (Score:1)<BR>
+by <A HREF="mailto:drskwid@yahoo-co-uk">DrSkwid</A>
+<B><FONT SIZE="2">(drskwid@yahoo-co-uk)</FONT></B>
+ on Tuesday March 13, @04:30AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=51">#51</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=DrSkwid">User #118965 Info</A>)
+ <A HREF="http://www.hardlight.couk.com">http://www.hardlight.couk.com</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>Plenty of people think that camaeras are ok and that it's only the guilty who should be scared.<BR><BR>Wold you like one in every room of your house?<BR>Watched by the police.<BR><BR>Or how about instead of mounting them on poles in the street they were carried by a policeman on foot and as you walked down the street there he was pointing it in your face.<BR><BR>Or there were some in your car, one pointing at the speedo, one at the road, and one at your face - with sound so they could monitor what you say too.<BR><BR>When people say "the innocent have nothing to fear" what they are referring to is that "the innocent will not be prosecuted" which is clearly not the same as not being in fear. There are enough law in the UK for most people to break them during the course of most days. <BR><BR>Here's some examples :<BR>1. Swearing in public.<BR>2. Illegal gathering : more than 2 poeple stood together (I kid you not - Public Order Act 1985 - enacted in 24hours to strengthen the police during the miners strike).<BR>3. Public consumption of alcohol (geographically dependent)<BR>4. Playing soccer (Scotland only).<BR><BR>It's the erosion of autonomy that we fear not the prosecution for our so called crimes. CCTV street cameras were introduced "to combat street crime" and they are heralded as a success because street crime does fall.<BR><BR>The 300 cameras per day figure is very reasonable for a day out shopping. Big stores must have about 20 each, they are spaced out every 100 yards or so by the police in the city, speed cameras to and from town are every 500 yards, they are omunted in traffic police cars of which you will see at least two during your journey.<BR><BR>Where would you like this to go? One per person?<BR><B>.</B>o<B>O</B>0<B>O</B>o<B>.</B> <BR>Politics is life. Vote with your self. 
+</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=51">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=51#73">Re:Nothing to fear, except fear itself</A> by imipak <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:54AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=73#114">Re:Nothing to fear, except fear itself</A> by DrSkwid <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:47AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=73#116">Re:Nothing to fear, except fear itself</A> by DrSkwid <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:48AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=73#315">Re:Nothing to fear, except fear itself</A> by jgarry <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:23AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=51#164">Re:Nothing to fear, except fear itself</A> by Vanders <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:09AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=164">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=51#203">Re:Nothing to fear, except fear itself</A> by shogun <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:03AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="56"><B>From a laptop?</B></A>  (Score:1)<BR>
+by <A HREF="mailto:dest@spam-to-/dev/null.syd.eastlink.ca">DestructioN</A>
+<B><FONT SIZE="2">(dest@spam-to-/dev/null.syd.eastlink.ca)</FONT></B>
+ on Tuesday March 13, @04:34AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=56">#56</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=DestructioN">User #163267 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>That's nothing new. The people I work for (<A HREF="http://www.trakonic.com/">Trakonic</A>) already have software for streaming video to Palm Pilots and visors. We sell all sorts of security related stuff, we can broadcast video to web clients (live or recorded), to a specific client, or just record. The video also has software motion detection, and can trigger devices upon motion being detected. All from a single server that handles 8 cameras (16 soon). It's not slow either, over network we get 30fps with two cameras, and 20fps per camers with four.
+
+Laptops aren't a big deal, but if they can do better than streaming video to wireless palm pilots, then I'm interested. ;)<BR>---<BR>
+www.stallman.org is running Apache/1.3.6 (Unix) on FreeBSD<BR>
+Be like RMS, use FreeBSD!</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=56">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=56#205">Re:From a laptop?</A> by thenerd <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:07AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="57"><B>And America doesn't have CCTV, I suppose?</B></A>  (Score:1)<BR>
+by JimPooley on Tuesday March 13, @04:35AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=57">#57</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=JimPooley">User #150814 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>So where the hell do all these shite "Police's funniest home videos" programmes they show on Sky come from?<BR><BR> <I>Hacker: A criminal who breaks into computer systems<BR>Cracker: Type of savoury biscuit eaten with cheese</I></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=57">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="58"><B>I'm delighted</B></A>  (Score:1)<BR>
+by GruffDavies on Tuesday March 13, @04:35AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=58">#58</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=GruffDavies">User #257448 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>Last Thursday evening on the way home from work one of my colleagues was assualted by a man with an iron bar.  He was hit in the face and has had many stitches and possibly suffered damage to one eye.  The attack was apparently motiveless.<P>
+
+The man was caught, and thanks to the fact that the whole event was captured on camera the court will be able to prosecuted with the least amount of problem.<P>
+
+We are told by police that the man is suffering from a mental disorder, but the presence cameras on the streets of London is a huge positive as far as most citizens are concerned.  Certainly everyone in my company is grateful for their existence.  Especially now.<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=58">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=58">2 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="60"><B>G3</B></A>  (Score:1)<BR>
+by <A HREF="mailto:duvin@duvin-spamfree.org">duvin</A>
+<B><FONT SIZE="2">(duvin@duvin-spamfree.org)</FONT></B>
+ on Tuesday March 13, @04:38AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=60">#60</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=duvin">User #40343 Info</A>)
+ <A HREF="http://www.duvin.org/">http://www.duvin.org/</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>G3? Is this yet another new, hyped up, mobile data transfer technology? Who's specifying it? Why haven't we heard of it? Is <I>this</I> Ericsson's revenge?<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=60">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=60#69">Re:G3</A> by INSSOMNIAK <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @04:50AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="64"><B>We are watching you ......</B></A>  (Score:1)<BR>
+by Savage-Rabbit on Tuesday March 13, @04:45AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=64">#64</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Savage-Rabbit">User #308260 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>I'd be interested in hearing what the Brits think about this issue them selves.<BR> <BR>
+
+This system can be a bused and it has been. There have been instances of the people opereating it selling tapes with "amusing highlights" on the internet. Another point is that this system can be used to monitor people and keep track of them. Be it for governmental business or just because you like to keep track of your hated neighbour so that you can spread nasty rumours about him/her.<BR> <BR>
+
+On the other hand it was also camaras like these who solved the Bulger case. If it was not for them the Police would never have hit on him being murdered by a couple of ten year olds and would still be looking for an adault murderer.<BR> <BR>
+So are these cameras more trouble they are worth?<BR> <BR>
+The British government certainly seems more bent on monitoring its subjects than other governments are. Last I knew they were also testing systems that scans peoples passports when they enter/exit the UK and logs their travelstatistics in a database. Another intersting development is a system of cameras on Highway bridges that scan liscence plates and can be used to keep track of certain cars by simply entering the possible liscense plate numbers into a database. These systems are useful for their intended function of finding terrorists and keeping track of stolen cars. But also offer some "interesting" possibilities for abuse.<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=64">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=64#152">Re:We are watching you ......</A> by Caid Raspa <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:43AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=152#193">Re:We are watching you ......</A> by Savage-Rabbit <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:47AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=64">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="67"><B>Not a solution</B></A>  (Score:1)<BR>
+by <A HREF="mailto:orlando at mindless dot com">Orlando</A>
+<B><FONT SIZE="2">(orlando at mindless dot com)</FONT></B>
+ on Tuesday March 13, @04:47AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=67">#67</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Orlando">User #12257 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>I've lived in britain for the last 20 years, watching with more than a little concern as these things have been introduced.<BR><BR>The British government's (Jack Straw) rational behind installing so many cameras (and believe me they really are everywhere) is to reduce the cost of policing.  This is all too visible by the complete lack of the 'bobby on the beat' that used to be so much a part of the landscape.  The irony of course is that this aproach is doing nothing to reduce the cime figures.<BR><BR>Apart from the civil liberty infringements (a whole topic in itself), nobody can argue that they are in any way effective at crime prevention.  Instead what you have is a way of POSSIBLY finding and punishing criminals AFTER the event, thus filling already crammed prisons even more yet still not doing very much to PREVENT the crime happening in the first place.<BR><BR>If I'm walking down a street at night and I see some threatening guys coming towards me, I would be much happier knowing that there was a policeman nearby than a camera to watch me being mugged.<BR><BR>Police state? I can't remember the last time I saw a policeman.  Attack the problem at its core, don't try and paper over the cracks.<BR><BR>orlando...<BR>-=So where was the Donkey in Donkey Kong?=-</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=67">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="71"><B>A future vision</B></A>  (Score:2, Funny)<BR>
+by Caid Raspa on Tuesday March 13, @04:51AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=71">#71</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Caid%20Raspa">User #304283 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>Perhaps the money should be spent on hiring
+new policemen instead of cameras. It really
+does not help you when someone watches a film where you are being mugged, and this one week after you were bleeding to death.
+<P>
+London, 2084. MicroCop(tm) software is scanning the city, detecting crimes and filing them.<BR>
+Crimes are also displayed on-screen at the local police station. <BR>
+On screen, a man is stabbed to death.<BR>
+MicroCop(tm) status is "orange"<BR>
+Copper 1: Ouch! That really must hurt.<BR>
+Copper 2: I'm getting tired of this. Switch the channel.<BR>
+The screen shows a pickpocket<BR>
+MicroCop(tm) status drops to "yellow"<BR> 
+Copper 1: Sheesh, this is not even a real crime.<BR>
+Copper 2: Next channel, please.<BR>
+On the screen, a young girl is getting raped.<BR>
+MicroCop status is "orange"
+Copper 1 (Drools)<BR>
+Copper 2 (to coppers 3-8): Hey, guys, look at this!<BR>
+A few minutes later the MicorCop(tm) lauches the
+"red alert sequence". <BR>
+On another channel, it has detected a "real" crime: UNLICENSED SOFTWARE<BR>
+Copper 2 (picks his gun): Damn! <BR>
+Copper 1: Lets beat the shit out of 'em.<BR><BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=71">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="72"><B>Harry Harrison</B></A>  (Score:1)<BR>
+by The Man on Tuesday March 13, @04:54AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=72">#72</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=The%20Man">User #684 Info</A>)
+ <A HREF="http://foobazco.org">http://foobazco.org</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>If you are, as I am, a fan of the stainless steel rat series, you'll recall that DiGriz very often encountered ridiculous numbers of bugs, with incredible capabilities.  Yet he always got around them.  And in one particular instance, he based his reasoning on the sound idea that "the entire city could not be bugged, and indeed, there was no reason to do so."  On that same planet (a very paranoid planet indeed), he later noted that the hotel he was staying in was *too* well bugged - there was no possible way for anyone to use all the data being collected.  In fact the monitoring facilities were entirely inadequate and he escaped easily.
+<P>
+There's something to be learned here - overbugging does little good.  From a purely physical standpoint, there are limits both to how much one camera can capture and to how densely they can be packed.  If you have enough cameras, all anybody does is stand around watching each other...QCIC indeed.
+<P>
+Cameras as used in Britain play to people's longing for a sense of security.  The security that was once provided by strong family and community ties, honest work, and common decency is now sought from government.  Big shocker there...you want freedom, accept the diminished security.  It's not a simple tradeoff, of course, get it right and you maximize both simultaneously.  Take the approach people in most countries take today, and you end up with none of either.  Scared little mice scurrying around in search of a few crumbs left behind by the cat and praying to a God they forgot long ago that said cat doesn't come around and kill them all.<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=72">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="76"><B>NYT article on privacy</B></A>  (Score:2)<BR>
+by gargle on Tuesday March 13, @04:57AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=76">#76</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=gargle">User #97883 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>By sheer coincidence, William Safire has a column on the invasion of privacy through relentless monitoring in the NYT.<BR><BR><A HREF="http://www.nytimes.com/2001/03/12/opinion/12SAFI.html">http://www.nytimes.com/2001/03/12/opinion/12SAFI.h tml</A><BR><BR><BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=76">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="83"><B>300 cameras!?  NOT A CHANCE!</B></A>  (Score:3, Funny)<BR>
+by <A HREF="mailto:fuse AT jacefuse DOT com">Jace of Fuse!</A>
+<B><FONT SIZE="2">(fuse AT jacefuse DOT com)</FONT></B>
+ on Tuesday March 13, @05:03AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=83">#83</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Jace%20of%20Fuse!">User #72042 Info</A>)
+ <A HREF="http://www.jacefuse.com">http://www.jacefuse.com</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff><I>"an individual is already likely to be filmed by up to 300 cameras a day."</I><BR><BR>Anybody who <I>really knows what's going on out there</I> doesn't ever step outside!<BR><BR>Even if I lived in Britian (which I don't of course!), and even if I <I>did</I> go out side (which I don't of course!) <B>they</B> still wouldn't be able to get a good look at me because of my Groucho Marx glasses, full-body ape suit, and leather overcoat!<BR><BR><B>They</B> can put up all the cameras they want!  <B>They</B> will NEVER find me!<BR><BR>"Everything you know is wrong. (And stupid.)"<BR> <BR> <B>Moderation Totals</B>: Wrong=2, Stupid=3,<B> Total=5</B>.
+</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=83">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=83#197">Re:300 cameras!? NOT A CHANCE!</A> by Anonymous Coward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:53AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=83#348">Re:300 cameras!? NOT A CHANCE!</A> by Bassthang <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:06AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=83">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="84"><B>Which would you prefer: Cameras or Guns?</B></A>  (Score:3, Insightful)<BR>
+by evilandi on Tuesday March 13, @05:04AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=84">#84</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=evilandi">User #2800 Info</A>)
+ <A HREF="http://www.andrew.oakley.net">http://www.andrew.oakley.net</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff><P>
+As a deterent to crime, which would you prefer:
+<P> <UL>
+<LI>Everyone has cameras
+<LI>Everyone has guns
+</UL>
+<P>
+We Britons find it offensive that the US criticises us for having too many cameras whilst at the same time the US is repeatedly mopping the brains of their schoolchildren off the floor.
+<BR><P>
+--
+<BR>
+  <A HREF="http://www.andrew.oakley.net">Andrew Oakley</A>
+  <A HREF="mailto:andrew@oakley.net">andrew@o</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=84">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#109">Re:Which would you prefer: Cameras or Guns?</A> by BeerSlurpy <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:39AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=109#115">Re:Which would you prefer: Cameras or Guns?</A> by davidmb <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:48AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=109#143">Re:Which would you prefer: Cameras or Guns?</A> by cyberdonny <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:34AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=109#146">Re:Which would you prefer: Cameras or Guns?</A> by biggygiant <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:37AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=109#391">Re:Which would you prefer: Cameras or Guns?</A> by twinpot <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:57PM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#128">Re:Which would you prefer: Cameras or Guns?</A> by Tim C <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:04AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=128#159">Re:Which would you prefer: Cameras or Guns?</A> by GreenEggsAndHam <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:59AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=159#322">Re:Which would you prefer: Cameras or Guns?</A> by Amanset <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:32AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=322#345">Re:Which would you prefer: Cameras or Guns?</A> by GreenEggsAndHam <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:59AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=128#219">Re:Which would you prefer: Cameras or Guns?</A> by Gonoff <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:27AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=128#260">Re:Which would you prefer: Cameras or Guns?</A> by madprof <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:28AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#172">Umm....neither</A> by Anonymous Coward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:20AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=172#262">Re:Umm....neither</A> by ethereal <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:32AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=262">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#173">Re:Which would you prefer: Cameras or Guns?</A> by shogun <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:21AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#175">Re:Which would you prefer: Cameras or Guns?</A> by ozbird <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:24AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=175#263">Re:Which would you prefer: Cameras or Guns?</A> by ethereal <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:34AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#220">Re:Which would you prefer: Cameras or Guns?</A> by Sarin <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:28AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#224">Re:Which would you prefer: Cameras or Guns?</A> by Anonymous Coward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:32AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#232">Re:Which would you prefer: Cameras or Guns?</A> by Anonymous Coward <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:43AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#268">Re:Which would you prefer: Cameras or Guns?</A> by grappler <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:41AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#278">Re:Which would you prefer: Cameras or Guns?</A> by Hard_Code <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:54AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=278#394">Re:Which would you prefer: Cameras or Guns?</A> by cpt kangarooski <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @01:05PM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=84#341">Re:Which would you prefer: Cameras or Guns?</A> by Isaac-Lew <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:51AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=189#227">Re:Which would you prefer: Cameras or Guns?</A> by Gonoff <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:35AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=227#302">Sorry, but guns are HIGHLY Democratic.</A> by Salgak1 <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:12AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=302#329">Re:Sorry, but guns are HIGHLY Democratic.</A> by vallee <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:40AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=270#291">Are you really that stupid?</A> by vallee <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:04AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=304#328">ROFL</A> by vallee <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:38AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=291">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=84">2 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="87"><B>You're in public!</B></A>  (Score:3, Insightful)<BR>
+by <A HREF="mailto:sret1@cam.ac.uk">Stephen</A>
+<B><FONT SIZE="2">(sret1@cam.ac.uk)</FONT></B>
+ on Tuesday March 13, @05:07AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=87">#87</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Stephen">User #20676 Info</A>)
+ <A HREF="http://www.statslab.cam.ac.uk/~sret1/">http://www.statslab.cam.ac.uk/~sret1/</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>There seems to be a lot of confusion about this. How can it be an invasion of privacy to be seen or recorded when you're in public?
+<P>
+If you're walking down a public street, you can expect to be seen by anyone. If you're on someone else's property, you can expect to be seen by them.
+<P>
+If the police started recording me in my home, that would be different. But no-one would stand for that. In fact, such evidence isn't even admissible in court.<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=87">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=87#171">Re:You're in public!</A> by lovebyte <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:18AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=87#222">Re:You're in public!</A> by hey! <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:29AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=87#246">Re:You're in public!</A> by MattBurke <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:05AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=87#283">Re:You're in public!</A> by eris_crow <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:57AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=87#292">Re:You're in public!</A> by Muttonhead <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:05AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=87#390">Re:You're in public!</A> by rfmuller <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:55PM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=206#229">Re:You're in public!</A> by vallee <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:37AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=87">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="94"><B>Dark times are these.... again</B></A>  (Score:1)<BR>
+by BeerSlurpy on Tuesday March 13, @05:18AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=94">#94</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=BeerSlurpy">User #185482 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>One thing that disturbs me a little is the underlying assumption of all these "big brother in the UK" articles. There seems to be a general impression that UK and the USA are very much the same, and that what happens in one country is sure to follow quickly in the other. This could not be further from the truth. Despite our shared language and our shared hatred of the french and germans (joking of course, haha), we are very different people. I will draw upon my experiences as a person of English descent with many english relatives. <BR> <BR>
+The english have a long history as a strictly hierarchical society with very little vertical movement permitted to its citizenry. This is mostly due to the fact that they were once a monarchy (the queen is mostly window dressing these days). As anyone who has watched Monty Python and the Holy Grail will tell you, the Brits are very different from us. Without touching on the miserably boring history of the English, lets see how we are different <I>today</I>. <BR>
+<BR>-Freedom of speech is curtailed by very restrictive libel and slander laws. The burden of proof is on the producer of the speech. If you say GM makes shitty cars over here, they have to prove you wrong. If you say "British Telecom is ripping off consumers... again" they can sue you and easily win. ISPs and newspapers routinely bend over for big business in the UK, its 10 times worse than over here. <I>Moral: dont step out of line</I>
+<BR>-Guns. The citizenry dont defend themselves. <I>The crown watches over its subjects.</I> Guns are for the hunting of waterfowl on one's estate and the military. End of story. 
+<BR>-Privacy. The crown is watching over you and will decide what is good for you. Give us your passwords and don't talk back peasant! Witness the RIP act and numerous other things more recently passed or in the process of passing. Forced handing over of private keys, etc etc etc. 
+<BR>-Cars. The brits have an insane traffic and speed system that is designed to a)inconvenience car owners and b) generate revenue with speed cameras. This is part "Green" legislation, part greed, part stupidity. 
+<BR> <BR>
+I could go on for years about all the things that are differnet about the UK, but I havent been there in a while and I think ive made my point anyway. The british arent moving closer to 1984, they are just making well-intentioned mistakes that place freedom last (what would they do with it if they had it?). I think that eventually they will wise up. A good portion of the populace doesnt think any higher of these things than you and I, they are just outnumbered right now. 
+<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=94">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=94#120">Re:Dark times are these.... again</A> by seizer <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:52AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=120#140">Re:Dark times are these.... again</A> by SnowDog_2112 <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:33AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=140#155">How is the US more free?</A> by vallee <FONT SIZE="-1">(Score:3)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:53AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=155#309">Re:How is the US more free?</A> by beanyk <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:18AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=155#344">Re:How is the US more free?</A> by SnowDog_2112 <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:58AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=344#360">Re:How is the US more free?</A> by vallee <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:28AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=140#210">Re:Dark times are these.... again</A> by Afty0r <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:11AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=210#350">Re:Dark times are these.... again</A> by SnowDog_2112 <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:10AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=350#361">ROFLMAO!!!</A> by vallee <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:30AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=210#356">Re:Dark times are these.... again</A> by tdye <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @11:23AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=253#334">Re:Dark times are these.... again</A> by Afty0r <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:44AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=210">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=120#326">US deaths by firearm information</A> by mc6809e <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @10:35AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=120">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=94#149">Re:Dark times are these.... again</A> by vallee <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:39AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=94#166">Re:Dark times are these.... again</A> by launcap <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @07:09AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=94">2 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="97"><B>Where ever you may roam ...</B></A>  (Score:1)<BR>
+by <A HREF="mailto:gerddie@gmx.net">gerddie</A>
+<B><FONT SIZE="2">(gerddie@gmx.net)</FONT></B>
+ on Tuesday March 13, @05:23AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=97">#97</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=gerddie">User #173963 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>... we can track you with those cameras, and an <I>automatic face detection system</I> as introduced by the <A HREF="http://www.iis.fhg.de/pub_rel/presse/2001/cebit/spiegel.html">Frauenhofer Institute at the CeBIT</A> . <BR> <BR>
+You think it is 2001, but in fact we are near to 1984.<BR> <BR>
+BTW: in east germany we also had a lot of cameras. They served the STASI. Now there are new cameras  - I wonder who is watching us now.
+<BR> <BR>
+With cameras you do not fight crime, it only moves to other places.
+
+<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=97">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="99"><B>Strange, but true.</B></A>  (Score:2)<BR>
+by dr_labrat on Tuesday March 13, @05:27AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=99">#99</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=dr_labrat">User #15478 Info</A>)
+ <A HREF="http://interrorem.com">http://interrorem.com</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>In the UK you have the right to demand a copy of any surveillance tape made of you.<BR><BR>I.e. if you see that you are being recorded in a department store, you are within your rights to demand a copy of that tape!<BR><BR>(see Mark Thomas Comedy Product for more info)<BR><BR>Obvious uses for this would be to get videos of youself getting it on with a hot chick at a christmas party...<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=99">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=99#105">Re:Strange, but true.</A> by dr_labrat <FONT SIZE="-1">(Score:2)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @05:32AM EST </FONT>
+
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="101"><B>Privacy & Cameras</B></A>  (Score:2, Insightful)<BR>
+by Jasonv on Tuesday March 13, @05:28AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=101">#101</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Jasonv">User #156958 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>I'm a Canadian living in London - I found seeing cameras around odd for the first little while, but soon learned to appreciate them. I can't see how this is a privacy issue at all...<BR><BR>The thing that really changed my mind were a few violent crimes that made the newspaper.  Shortly afterwards the police could release pictures of the people they thought were involved.  This right away struck me as a wonderful thing.  In Canada all we would get would be a description along the lines of "White male, 5'9" wearing a red jacket"...  Eye witnesses would then report if they saw someone like that in the area...<BR><BR>Basically, I'd much rather have to refer to a picture on an impartial camera than the generally biased/impressionable eyewitness account.<BR><BR>How quickly can a black person be remembered as hispanic when the only person in the area was hispanic?  Cameras won't make that kind of a mistake.<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=101">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="102"><B>Cameras everywhere?</B></A>  (Score:4, Insightful)<BR>
+by Savage-Rabbit on Tuesday March 13, @05:29AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=102">#102</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Savage-Rabbit">User #308260 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>1) Your wife goes to a departments store.<BR> <BR>
+2) She goes into a dressing cabin to try on a new dress.<BR> <BR>
+3) She unknowingly gets caught on a camera in the dressing cabin installed there to prevent shoplifting.<BR> <BR>
+4) The camera operator gets a boner and saves the tape for his collection.<BR> <BR>
+5) Camera operator needs cash and sells his private coolection to porn-mongerer.
+<BR> <BR>
+6) You accidentally walk in on a colleague in the men's room at work. And find that he is wankinig him self off over a vidcap of your wife's naked tittes that he downloaded from www.amateur-sluts.com.<BR> <BR>
+
+Hahaha funny? Or maybe not!<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=102">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=170#212">Re:Cameras everywhere?</A> by Savage-Rabbit <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:12AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=102">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="110"><B>An argument against cameras</B></A>  (Score:1)<BR>
+by olivieradam on Tuesday March 13, @05:43AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=110">#110</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=olivieradam">User #162258 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>Those UK's citizens who not dare of those cameras simply assume their government is law full good.<BR>But sometimes it isn't.<BR>Thats why cameras are dangerous, yes, how high can you trust someone for who, e.g., you don't vote ?<BR>And if your gov' turn to become facist. Spying you in order to know your dates with other syndicalists ...<BR>You have not to be criminal to suffer from it.<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=110">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=110#141">Re:An argument against cameras</A> by JimPooley <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:33AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=141#236">Ignorant .sig</A> by Gonoff <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:48AM EST </FONT>
+
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=236">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="111"><B>3G or G3?</B></A>  (Score:1)<BR>
+by Anonu on Tuesday March 13, @05:43AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=111">#111</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Anonu">User #233018 Info</A>)
+ <A HREF="http://www.crappa.com">http://www.crappa.com</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>Have I missed something or did u just mean 3G?<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=111">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=111#147">Re:3G or G3?</A> by Pace3000 <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @06:38AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=147#240">Re:3G or G3?</A> by wangi <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:56AM EST </FONT>
+
+</LI>
+
+	</UL>
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="118"><B>Two good links</B></A>  (Score:2)<BR>
+by <A HREF="mailto:gabriel@DIE.SPAMMERS.DIE.pixle.demon.co.uk">Salsaman</A>
+<B><FONT SIZE="2">(gabriel@DIE.SPAMMERS.DIE.pixle.demon.co.uk)</FONT></B>
+ on Tuesday March 13, @05:49AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=118">#118</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Salsaman">User #141471 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff><A HREF="http://www.wired.com/wired/archive/4.12/fftransparent.html"> Chapter one of 'Transparent Society" </A> by David Brin.<P> <P>Also <A HREF="http://www.notbored.org/the-scp.html"> these guys </A>, the surveillance camera players.
+<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=118">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="138"><B>Be Realistic people....</B></A>  (Score:1)<BR>
+by biggygiant on Tuesday March 13, @06:29AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=138">#138</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=biggygiant">User #323507 Info</A>)
+ <A HREF="http://www.bigfriendlygiant.net">http://www.bigfriendlygiant.net</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>Everybody sounds like CCTV cameras are a precursor to Big Brother and 1984.<BR><BR>Let's be realistic here people. Your privacy is not threatened by having cameras dotted around the streets. Think of each camera as a policeman, keeping guard on your street/corner all day and night without breaks. This is a good thing!! This means that our Police Forces can do so much more with their time and training.<BR><BR>You can have all the privacy you want, but the second you get violated by crime or terrorism, you will wish that there had been a camera on your attacker...<BR><BR>Besides, its not like you have one in your living room/bathroom/bedroom...<BR><BR>Get Real! You do not have a right to commit crimes!<BR><BR>rrrrrrrr....<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=138">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=138#381">Re: Be Realistic people....</A> by 3247 <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @12:21PM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=138">2 replies</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="139"><B>Hardly surprising</B></A>  (Score:1)<BR>
+by dswan69 on Tuesday March 13, @06:30AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=139">#139</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=dswan69">User #317119 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>The UK has been an abusive police state since the days of their own Reagan impersonator, Thatcher.  And abuse of the public by the police goes back even further - your chances of being harassed, beaten up and then arrested for not co-operating in your beating are extremely high if you're not white or not English (i.e. Scottish or Irish).  They also have a long history of suppressing protest as does the US.
+<BR> <BR>
+I wonder though how easy it would be to damage or interfere with these cameras without actually touching them directly?<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=139">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="142"><B>Recognition software</B></A>  (Score:1)<BR>
+by <A HREF="mailto:bp_blackshaw@yahoodotcom">bigbird</A>
+<B><FONT SIZE="2">(bp_blackshaw@yahoodotcom)</FONT></B>
+ on Tuesday March 13, @06:34AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=142">#142</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=bigbird">User #40392 Info</A>)
+ <A HREF="http://www.enterprisedt.com">http://www.enterprisedt.com</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>I'm an Aussie who's lived in London for a few years. The cameras everywhere do freak me out a little, and didn't help when I was mugged by a gang of youths in north London.
+<P>But what would scare me is if digital cameras with good recognition software was installed everywhere. Currently, the camera situation is a bit like scanning emails - too much film to search unless there is a pressing need to do so.
+<P>
+If some dude could search for my image on all of London's cameras just by clicking a mouse, then it gets too easy to abuse the situation. The more accessible and searchable information is, the more it has the potential to get abused.
+
+<BR><A HREF="http://www.enterprisedt.com/downloads/ftp.html">Free Java FTP Client</A></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=142">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="177"><B>Cellphone Jammers.</B></A>  (Score:3, Informative)<BR>
+by <A HREF="mailto:Reach me: Follow web link.">Domini</A>
+<B><FONT SIZE="2">(Reach me: Follow web link.)</FONT></B>
+ on Tuesday March 13, @07:27AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=177">#177</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Domini">User #103836 Info</A>)
+ <A HREF="http://e.co.za/marius">http://e.co.za/marius</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>The answer is simple. Get a Cellphone jammer, and you can walk around undetected.<BR><BR>If the picture on the site is anything to go by, the cameras are lowish quality, and look mosly down, and thus can not see people at long distances.<BR><BR>Just call me MR invisible.<BR><BR>They will have to outlaw jammers if they want to succeed.<BR><BR>(But I do agree... I'd rather be photographed in the UK than go to a US school)<BR>:)<BR><BR>-- 
+Domini @ Slashdot.</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=177">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=177#217">Re:Cellphone Jammers.</A> by swb <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @08:19AM EST </FONT>
+
+
+	<UL>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=217#242">Utter C**P!!!</A> by Gonoff <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:00AM EST </FONT>
+
+</LI>
+		<LI><A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=217#254">Re:Cellphone Jammers.</A> by MasterOfMuppets <FONT SIZE="-1">(Score:1)</FONT>  <FONT SIZE="-1"> Tuesday March 13, @09:18AM EST </FONT>
+
+</LI>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=217">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+</LI>
+
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="186"><B>Police cameras in the uk</B></A>  (Score:1)<BR>
+by himself indeed on Tuesday March 13, @07:39AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=186">#186</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=himself%20indeed">User #325528 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>Re the cameras in the UK.
+
+I am astounded that they cost £3000 each. Why not use £20 Taiwanland CCD cameras with zoom function & build them into street lights? The data can be carried by the mains. Put them everywhere. Then grant unlimited public access to all cameras via the web. 
+
+This way the Public is Big Brother, & recent TV show indicates that the public love it. 
+
+The Police get far less work.
+
+Criminals get caught.
+
+The scheme costs peanuts.
+
+himself@321.org.uk
+
+
+
+
+
+<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=186">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="191"><B>lets revisit this a year from now</B></A>  (Score:3, Insightful)<BR>
+by Wansu on Tuesday March 13, @07:44AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=191">#191</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Wansu">User #846 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>By then the brits will have had enough cameras in place to make a difference. The question will be whether street crime has dropped dramatically and whether there have been abuses of civil liberties of non-criminals.<BR><BR>I can certainly see how this could cut down on gang violence but I also know that police and companies can't resist the opportunity to get in your mess. So, lets hold off for a year and see what shakes out.<BR><BR><BR>Wansu, th' chinese sailor</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=191">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+	<TR><TD>
+
+	<UL>
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=191">1 reply</A>
+ beneath your current threshold.</B></FONT>
+	</UL>
+
+	</TD></TR>
+<TR><TD bgcolor=cccccc>
+<A name="223"><B>Doubleplus good!</B></A>  (Score:1)<BR>
+by SecurityGuy on Tuesday March 13, @08:30AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=223">#223</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=SecurityGuy">User #217807 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>What's more to say, really?<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=223">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="231"><B>Geography 101</B></A>  (Score:1)<BR>
+by Rem0teNemes1s on Tuesday March 13, @08:43AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=231">#231</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Rem0teNemes1s">User #318763 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>For all you Johny-Foreigners out there...
+
+England is <EM>part of</EM> the United Kingdom (along with Wales, Scotland, Northern Ireland and some other bits). Actually it's even more complicated than this but the net effect is the same.<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=231">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="239"><B>All the more reason to perfect that Silly Walk</B></A>  (Score:1)<BR>
+by <A HREF="mailto:afrosheen@afrosheen.virtualave.net">Afrosheen</A>
+<B><FONT SIZE="2">(afrosheen@afrosheen.virtualave.net)</FONT></B>
+ on Tuesday March 13, @08:55AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=239">#239</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=Afrosheen">User #42464 Info</A>)
+ <A HREF="http://afrosheen.virtualave.net">http://afrosheen.virtualave.net</A><BR></TD></TR>
+<TR><TD bgcolor=ffffff>Need I say more? You've gotta entertain the robots that watch these cameras.<BR> <BR>I was thinking about this the other day after I finished reading All Tomorrow's Parties. I bet you could come up with an interesting movie about someone if you could cobble together all the footage all these cameras take of one person. A year in the life.... or whatever. Bet you could hem up some important people cheating on their wives, getting drunk after that AA meeting, etc. Possibilities are limitless. Maybe sometime all this random footage will be behind some IIS servers that get haxored and hit the public domain.<BR><BR> <BR>Linux. More popular than jesus...among computer geeks.</TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=239">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD><TR><TD bgcolor=cccccc>
+<A name="243"><B>Reboot!</B></A>  (Score:1)<BR>
+by <A HREF="mailto:tonydotarklesatskdotsympaticodotca">|<amikaze</A>
+<B><FONT SIZE="2">(tonydotarklesatskdotsympaticodotca)</FONT></B>
+ on Tuesday March 13, @09:01AM EST
+(<A href="http://slashdot.org/comments.pl?sid=01/03/13/020208&cid=243">#243</A>)<BR>
+(<A HREF="http://slashdot.org/users.pl?op=userinfo&nick=%7C%3Camikaze">User #155975 Info</A>)
+ </TD></TR>
+<TR><TD bgcolor=ffffff>Has anybody seen the episode of Reboot where Megabyte has actually gotten some power?  This may sound off-topic, but bear with me.  Megabyte decided that the best way to keep his "people" (read slaves) under control, would be to have cameras everywhere and barcode them all?  Is this what the UK is coming to?  Maybe try to watch some re-runs of the show, and you'll get lucky and see the one I'm talking about... I guarantee it's not a pretty picture, and it seems to me that that's where the UK (and then the rest of the World) is going towards... I don't like it one bit!<BR></TD></TR>
+
+	<TR><TD><FONT SIZE="2">
+[ <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&op=Reply&threshold=1&commentsort=0&mode=thread&pid=243">Reply to This</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">Parent</A>
+ ]
+	</FONT></TD></TR>
+<TR><TD>
+<TR><TD BGCOLOR="#CCCCCC">
+<LI><FONT SIZE="2"><B> <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=-1&commentsort=0&mode=thread&pid=0">15 replies</A>
+ beneath your current threshold.</B></FONT>
+	</TD></TR>
+	<TR><TD BGCOLOR="#CCCCCC" ALIGN="CENTER"><FONT SIZE="2">
+		<A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&pid=0">1</A>
+ | <A HREF="http://slashdot.org/comments.pl?sid=01/03/13/020208&threshold=1&commentsort=0&mode=thread&startat=50&pid=0">2</A>
+ (Slashdot Overload: CommentLimit 50)
+	</FONT></TD></TR>
+</TABLE>
+</FONT></TD>
+         </TR>
+        </TABLE><TABLE cellpadding=0 cellspacing=0 border=0 width="99%"
+                align=center    bgcolor="ffffff">
+            <TR>
+             <TD colspan=4 align=center><IMG src="http://images.slashdot.org/greendot.gif"
+                alt="" width="80%" height=1 hspace=10 vspace=30></TD>
+            </TR><TR>
+             <TD align=center><FONT size=2 face="arial,helvetica">
+  <FORM method=GET action="http://slashdot.org/search.pl">
+         <INPUT type=name name=query value="" width=20 size=20 length=20>
+        <INPUT type=submit value="Search">
+  </FORM>
+  </FONT>
+  </TD>
+  <TD bgcolor="#ffffff" width=25>  &nbsp; </TD>
+  <TD align=center>
+    <FONT size=2 face="arial,helvetica"><I>Only a fool has no doubts.</I></FONT>
+    </FONT>
+  </TD></TR>
+  <TR><TD colspan=4 align=center>
+  <FONT size=1 color="#006666" face="arial,helvetica">
+
+ All trademarks and copyrights on this
+  page are owned by their respective owners.  Comments
+  are owned by the Poster.
+  The Rest © 1997-2001 <A href="http://www.osdn.com/">OSDN</A>.
+</FONT></CENTER>
+             </TD>
+            </TR>
+           </TABLE>
+        <CENTER>
+          <FONT size=2 color="#006666">
+
+         [ <A href="http://slashdot.org/"><Font color="#ffffff">home</FONT></A> |
+         <A href="http://slashdot.org/awards.shtml"><Font color="#ffffff">awards</FONT></A> |
+         <A href="http://slashdot.org/supporters.shtml"><FONT color="#ffffff">supporters</FONT></A> |
+         <A href="http://CmdrTaco.net"><FONT color="#ffffff">rob's homepage</FONT></A> |
+         <A href="http://slashdot.org/submit.pl"><FONT color="#ffffff">contribute story</FONT></A> |
+         <A href="http://slashdot.org/search.pl"><FONT color="#ffffff">older articles</FONT></A> |
+         <A href="http://www.osdn.com/"><FONT color="#ffffff">OSDN</FONT></A> |
+         <A href="http://slashdot.org/advertising.shtml"><FONT color="#ffffff">advertising</FONT></A> |
+         <A href="http://slashdot.org/pollBooth.pl"><FONT color="#ffffff">past polls</FONT></A> |
+         <A href="http://slashdot.org/about.shtml"><FONT color="#ffffff">about</FONT></A> |
+         <A href="http://slashdot.org/faq/"><FONT color="#ffffff">faq</FONT></A> ]
+           </FONT>
+          </CENTER>
+</BODY>
+</HTML>
