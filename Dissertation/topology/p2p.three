@@ -1,8 +1,7 @@
-echo "  Enabling eth1 ..."
-ifconfig eth1 192.168.2.2 broadcast 192.168.2.255 netmask 255.255.255.0
+echo "  Enabling ppp0 ..."
+~conductor/ConductorDemo/Dissertation/bin/serial_ppp start 192.168.2.2
 echo "  Enabling eth2 ..."
 ifconfig eth2 192.168.3.1 broadcast 192.168.3.255 netmask 255.255.255.0
 
 echo "  Setting up routes ..."
-route add -net 192.168.1.0 netmask 255.255.255.0 gw 192.168.2.1 metric 1
 route add -net 192.168.4.0 netmask 255.255.255.0 gw 192.168.3.2 metric 1
