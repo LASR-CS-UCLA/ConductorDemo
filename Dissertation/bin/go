@@ -64,16 +64,24 @@ echo "Turning on interfaces ..."
 # configure and restart conductor
 ###################
 
-for FILE in UserPrefs NodeInfo LinkInfo; do
+for FILE in UserPrefs NodeInfo LinkInfo templates Conductor.properties capture_ports; do
    rm -f /usr/local/Conductor/config/$FILE
    f1=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${HOSTNAME}.${CASE}
    f2=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${HOSTNAME}
-   if [ -f $f1 ]; then
+   f3=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}.${CASE}
+   f4=/usr/local/Conductor/config/${TOPOLOGY}/${FILE}
+   if [ -e $f1 ]; then
       ln -s $f1 /usr/local/Conductor/config/$FILE
       echo "Linking $f1 for $FILE"
-   elif [ -f $f2 ]; then
+   elif [ -e $f2 ]; then
       ln -s $f2 /usr/local/Conductor/config/$FILE
       echo "Linking $f2 for $FILE"
+   elif [ -e $f3 ]; then
+      ln -s $f3 /usr/local/Conductor/config/$FILE
+      echo "Linking $f3 for $FILE"
+   elif [ -e $f4 ]; then
+      ln -s $f4 /usr/local/Conductor/config/$FILE
+      echo "Linking $f4 for $FILE"
    else
       echo "No $FILE found for this topology, case, and host"
    fi
