@@ -10,6 +10,9 @@
 #include "Routine.h"
 #include "Util.h"
 
+static char isBenchMark = FALSE;
+static char isQuerySet = FALSE;
+
 /* network variables */
 int sockFd;
 char sendLine[MAXLINE], recvLine[MAXLINE + 1];
@@ -182,9 +185,13 @@ Key(unsigned char key, int x, int y) {
 	  Display();
 	}
       }
+      isQuerySet = TRUE;
       break;
     case 's':  case 'S':
       /* send query information */
+      if (!isQuerySet) {
+	break;
+      }
       for (i = 0; i < N_QUERY; i++) {
 	sprintf(sendLine, "query\n");
 	if (WriteN(sockFd, sendLine, strlen(sendLine)) != strlen(sendLine)) {
@@ -259,7 +266,8 @@ Init() {
 
 static void 
 Usage(void) {
-  printf("Client <server ip address> <port>\n");
+  printf("Client <option> <server ip address> <port>\n");
+  printf("     options:  -b for benchmarking\n");
 }
 
 static void
@@ -347,9 +355,11 @@ Idle(void) {
   Display();
 
   /* benchmark loop */
-  Key(' ', 0, 0);
-  Key('c', 0, 0);
-  Key('s', 0, 0);
+  if (isBenchMark) {
+    Key(' ', 0, 0);
+    Key('c', 0, 0);
+    Key('s', 0, 0);
+  }
 }
 
 int 
@@ -359,21 +369,33 @@ main(int argc, char *argv[]) {
   struct hostent *hostInfo;
   struct sockaddr_in servAddr;
   char str[50];
+  char *hostname, *portNum;
 
-  /* network initializations */ 
-  if (argc != 3) {
-    Usage();
-    exit(0);
+  /* quick hack on parsing the input options */
+  switch (argc) {
+    case 4:
+      hostname = argv[2];
+      portNum = argv[3];
+      isBenchMark = TRUE;
+      break;
+    case 3:
+      hostname = argv[1];
+      portNum = argv[2];
+      break;
+    default:
+      Usage();
+      exit(0);
   }
- 
-  if ((hostInfo = gethostbyname(argv[1])) == NULL) {
+
+  /* network initializations */  
+  if ((hostInfo = gethostbyname(hostname)) == NULL) {
     ErrDump("Client:  gethostbyname error");
   }
-  port = atoi(argv[2]);
+  port = atoi(portNum);
 
   bzero((char *) &servAddr, sizeof(servAddr));
   servAddr.sin_family = AF_INET;
-  servAddr.sin_addr.s_addr = inet_addr(argv[1]);
+  servAddr.sin_addr.s_addr = inet_addr(hostname);
   servAddr.sin_port = htons(port);
   
   if ((sockFd = socket(AF_INET, SOCK_STREAM, 0)) < 0) {
